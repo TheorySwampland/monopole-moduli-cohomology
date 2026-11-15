@@ -139,3 +139,5 @@ dK+Kd=\alpha_{\zeta^g}^*-1.
 On character \(p\), division by \(\zeta^{pg}-1\) gives the desired contraction whenever \(k\nmid pg\). The geometric normalization and exact endpoint do not alter the resonance criterion.
 
 The remaining global qualification is substantial. A local diffeomorphism with a controlled derivative does not automatically give an injective phase-saturated chart, a finite covering of such charts, or compatible inverse reconstruction on their overlaps. Those conclusions must come from the reconstruction and uniqueness argument. The present lemma supplies the centering and deck transfer once that chart statement is established; it does not supply the chart statement itself.
+
+The fifth-batch [phase-chart argument](phase-chart.md) supplies a proposed fixed-partition injectivity result for one gauge-natural gluing prescription. The [overlap argument](cluster-overlap.md) compares resolved nested prescriptions and uses a universal pairwise phase bundle for the exact cocycle. These results address the local chart premises above. Global assembly remains separate.

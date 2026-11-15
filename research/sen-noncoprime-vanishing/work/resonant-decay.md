@@ -2,6 +2,8 @@
 
 Status on 2026-11-15, fourth research batch: the exact normal-operator mechanism permitting compact fibers to be replaced by a restricted, fully elliptic noncompact fiber is identified below. A spectral gap alone is insufficient. A uniform mixed parametrix or the stated weighted Schur-complement estimate remains to be proved before this extension can bridge weighted cohomology and harmonic forms. This note does not assert an extension of KR's published theorem as an established result.
 
+Fifth-batch continuation: [mixed-parametrix.md](mixed-parametrix.md) supplies a proposed terminal-face construction, with rapid inner residuals and the low-energy continuation. It addresses the specific missing construction recorded here. The new argument retains the announced geometry and awaits review; the fourth-batch discussion below records why the additional theorem is needed.
+
 The full [entry](../ENTRY.md) and [status](../STATUS.md) were reread. The question concerns the character \(p\) of charge \(k=dq\), with \(p=dp_0\) and \(\gcd(q,p_0)=1\). The maximal resonant partition is \((q,\ldots,q)\), with \(d\) parts. Its fiber contains primitive charge-\(q\) factors and a relative phase torus, although that face need not be maximal in the full geometric boundary poset.
 
 ## Source location

@@ -4,6 +4,8 @@ Status on 2026-11-15: the published cluster results inspected here do not remove
 
 The subsequent [transition calculation](transition.md) supplies a compensated excision lemma. It shows that separate bounds on conformal cutoff gradients in the sufficient package below can be replaced by bounds on the cutoff derivative composed with the phase homotopy. The missing uniform phase action itself remains necessary.
 
+The later physical-space construction is recorded in [minimum-separation.md](minimum-separation.md), [gluing-differential.md](gluing-differential.md), [reconstruction.md](reconstruction.md), and [chart-recovery.md](chart-recovery.md). The fifth batch adds proposed [fixed-partition phase charts](phase-chart.md), [nested overlap estimates](cluster-overlap.md), and a [bounded descent lemma](bounded-descent.md) that permits different phase actions on different intersections. These are new derivations awaiting review, not stronger published scope for the sources below. The outstanding task is global assembly or the direct finite-cover implementation.
+
 ## Source scope
 
 ### Kottke and Singer

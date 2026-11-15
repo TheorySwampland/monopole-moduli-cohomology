@@ -6,6 +6,8 @@ This note develops a closed induction for common-conformal-factor weighted cohom
 
 For a nontrivial noncoprime character, the weighted result does not yet imply harmonic vanishing: the printed weak two-dimensional-link exception in the KR decay theorem applies to an actually maximal face, whereas the maximal resonant face need not be maximal in the original compactification. That remaining analytic distinction is retained explicitly.
 
+Fifth-batch continuation: [mixed-parametrix.md](mixed-parametrix.md) supplies a proposed terminal noncompact-fiber extension, and [conditional-vanishing.md](conditional-vanishing.md) assembles the resulting harmonic induction in every character. That assembly checks the general QFB assumptions directly and retains the global geometric hypothesis. The discussion below records the scope of the fourth-batch proof and why the extension was needed.
+
 The entry and current status were read in full at the start of this batch. The calculations here extend [weight-recalculation.md](weight-recalculation.md), [product-fiber.md](product-fiber.md), and [charge-four.md](charge-four.md). The general angular coefficient calculation is in [angular-extension.md](angular-extension.md). The induction and its application await independent review.
 
 ## Geometric and coefficient hypothesis

@@ -59,3 +59,9 @@ The product calculation additionally uses [Kottke–Rochon, Products of manifold
 The [weighted induction](weighted-induction.md) uses the existing local cone and product results to derive a new conditional product formula; it is not a newly located published proof. The [resonant-decay analysis](resonant-decay.md) inspects [Kottke–Rochon, QFB pseudodifferential operators, v3](https://arxiv.org/abs/2103.16650v3), particularly the proof of Theorem 17.5 and its vertical kernel-decay assumption. It records why the printed maximal-face exception cannot simply be applied to a maximal resonant face.
 
 The physical-space [gluing differential](gluing-differential.md), [reconstruction](reconstruction.md), and [chart recovery](chart-recovery.md) are proposed derivations from the specific standard gauge, weak-field, and compact-core inputs listed in those notes. Their local conclusions do not constitute a located global compactification theorem. No repeated broad literature-status search was undertaken in this batch.
+
+## Fifth-batch source use
+
+The [terminal resonant-face construction](mixed-parametrix.md) uses the QFB calculus in arXiv:2103.16650v3, especially Proposition 6.7, Corollary 6.9, Theorem 7.10, the suspended normal maps, and the general hypotheses of Theorem 9.18. Its proposed extension of the compact-fiber theorem is new work. The published source is not cited as already proving that extension. The two-cluster indicial strip is treated separately from the larger strip available in higher gcd.
+
+The [nested overlap note](cluster-overlap.md) checks FKS Theorem `cpct.conj` in Section 4.4 and its following deferral paragraph. The actual manifold-with-corners and iterated-boundary-fibration realization is still announced there. The new physical-space estimates and the exact model phase cocycle do not by themselves establish that realization. This batch did not repeat the unchanged broad publication-status search.
