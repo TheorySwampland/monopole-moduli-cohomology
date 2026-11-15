@@ -1,0 +1,290 @@
+# Finite quotient angular extension
+
+## Status
+
+This note proves a statement about an explicit finite quotient of a sphere. It identifies the natural extension of each exterior-power permutation local system, computes its cohomology and collision stalk, and matches its discarded link classes with the degree shift in cluster compact-support cohomology.
+
+These are results about the angular model. No identification with the full monopole QFC complex is established. The varying QFC cutoff and the critical nonclosed-range phenomenon remain explicit obstacles to that identification.
+
+The entry was reread in full for this batch. The standard Deligne construction used below is described in [Goresky, *Lecture Notes on Sheaves and Perverse Sheaves*, §12](https://www.math.ias.edu/~goresky/pdf/all.pdf). The finite quotient calculation and local induction are given here directly; no complex-algebraic small-map theorem is invoked for the real quotient. Related work in this unit is recorded in [the critical-mode note](critical.md) and [the cluster note](cluster.md).
+
+## Model
+
+Let `d ≥ 2`, let `G=S_d`, and let
+
+\[
+V_d=\{(z_1,\ldots,z_d)\in\mathbb C^d:\textstyle\sum_i z_i=0\}
+\]
+
+be the complex standard representation. Use its real form to define
+
+\[
+E=\mathbb R^3\otimes (V_d)_{\mathbb R},\qquad
+S=S(E)\cong S^{N},\qquad N=3d-4,
+\qquad Y=S/G.
+\]
+
+The open stratum consists of normalized configurations of `d` distinct points after removing translation. Its ordered cover is the complement in `S` of all collision diagonals. The quotient map is denoted `π:S→Y`.
+
+For `0 ≤ a ≤ d−1`, set
+
+\[
+\rho_a=\Lambda^a V_d,\qquad
+\mathscr E_a=(\pi_*\mathbb C_S\otimes\rho_a)^G.
+\tag{1}
+\]
+
+This is an ordinary constructible sheaf in cohomological degree zero, with the regular-stratum coefficient system determined by `ρ_a`. It is not Chen–Ruan orbifold cohomology, and no degree shift is hidden in the notation.
+
+## Cohomology of the finite quotient sheaf
+
+For a finite-dimensional complex representation `ρ`, the sheaf
+
+\[
+\mathscr E_\rho=(\pi_*\mathbb C_S\otimes\rho)^G
+\]
+
+has a concrete resolution: to an open `U⊂Y`, assign the equivariant `ρ`-valued differential forms on `π⁻¹U`.
+
+Near a point with stabilizer `H`, a sufficiently small inverse image is a disjoint union of translates of a ball. Averaging the ordinary Poincaré homotopy over `H` gives a local resolution whose degree-zero cohomology is `ρ^H` and whose positive-degree cohomology vanishes. Averaged partitions of unity show that this resolution is fine. Exactness of finite-group averaging over `C` then gives
+
+\[
+H^b(Y;\mathscr E_\rho)
+\cong \left(H^b(S;\mathbb C)\otimes\rho\right)^G.
+\tag{2}
+\]
+
+This proves the required finite-pushforward cohomology identity without assuming that the quotient is an oriented rational homology manifold.
+
+The action on `H⁰(S)` is trivial. The action on `Hᴺ(S)` is the orientation character of `E`, namely
+
+\[
+\det(\mathbb R^3\otimes V_d)
+=(\det V_d)^3=\operatorname{sgn}.
+\]
+
+The standard exterior powers have no invariant vector except in degree zero. One elementary proof starts from the permutation representation `Cᵈ`: an invariant alternating tensor cannot use two coordinates from the same orbit, because their transposition would negate it. Thus the invariant exterior algebra of the transitive permutation representation has dimensions one in degrees zero and one, and zero otherwise. Splitting `Cᵈ=C⊕V_d` gives the assertion for `V_d`.
+
+Exterior duality and `det V_d=sgn` also give
+
+\[
+(\operatorname{sgn}\otimes\Lambda^aV_d)^G\ne0
+\quad\Longleftrightarrow\quad a=d-1.
+\]
+
+Consequently
+
+\[
+H^b(Y;\mathscr E_a)\cong
+\begin{cases}
+\mathbb C,&(a,b)=(0,0),\\
+\mathbb C,&(a,b)=(d-1,3d-4),\\
+0,&\text{otherwise}.
+\end{cases}
+\tag{3}
+\]
+
+In particular, the desired angular degree vanishes for every exterior degree, not only those below the strict QFC cutoff:
+
+\[
+H^{\,2d-2-a}(Y;\mathscr E_a)=0,
+\qquad 0\le a\le d-1.
+\tag{4}
+\]
+
+Indeed, the two nonzero total degrees `a+b` in (3) are `0` and `4d−5`, neither of which equals `2d−2` for an integer `d≥2`.
+
+## Local collision stalk
+
+A collision configuration determines a partition into `n` blocks of sizes
+
+\[
+m_1+\cdots+m_n=d.
+\]
+
+Its point stabilizer is
+
+\[
+H=S_{m_1}\times\cdots\times S_{m_n}.
+\]
+
+Equal-size blocks at distinct spatial positions are not interchanged by a point stabilizer. They can nevertheless contribute monodromy along the collision stratum; the formulas below are equivariant under that block permutation.
+
+The restricted standard representation decomposes as
+
+\[
+V_d|_H\cong T\oplus\bigoplus_{j=1}^n V_{m_j},
+\qquad T\cong\mathbb C^{n-1},
+\]
+
+where `T` is the space of block-constant vectors satisfying the total weighted-sum constraint. Taking invariants of the exterior powers gives
+
+\[
+(\Lambda^aV_d)^H\cong\Lambda^aT.
+\tag{5}
+\]
+
+For completeness, in the full permutation representation `Cᵈ`, the invariant exterior algebra is generated by the `n` block sums: an invariant alternating tensor can contain at most one coordinate from each block. Removing the global constant line gives (5). Equivalently, the only invariant exterior power of each internal `V_{m_j}` is its zeroth power.
+
+Thus the stalk at this collision is
+
+\[
+(\mathscr E_a)_y\cong\Lambda^a\mathbb C^{n-1},
+\qquad \dim(\mathscr E_a)_y=\binom{n-1}{a}.
+\tag{6}
+\]
+
+This is the exterior algebra of the residual phase torus of `n` grouped clusters, including its natural block-permutation action.
+
+## Why this is a middle extension
+
+The quotient has no codimension-one or codimension-two collision stratum: a partition into `n` blocks has normal codimension
+
+\[
+c=3(d-n).
+\]
+
+At a singular point, `c≥3`. Its normal representation is
+
+\[
+N_y\cong\bigoplus_j\mathbb R^3\otimes(V_{m_j})_{\mathbb R},
+\]
+
+and its normal link is `S(N_y)/H`. The group `H` has no fixed vector in `N_y`, and each point of the normal sphere has a proper stabilizer in `H`.
+
+We can therefore identify the Deligne extension by induction on stabilizer size. On the normal link, suppose the assertion has already been proved at every proper stabilizer. The extension on the punctured normal neighborhood is then the finite-pushforward coefficient sheaf on the normal sphere quotient. Formula (2), applied to the link, shows that its cohomology is concentrated in degrees zero and `c−1`:
+
+\[
+\begin{aligned}
+H^0(S(N_y)/H;\mathscr E_\rho)&=\rho^H,\\
+H^{c-1}(S(N_y)/H;\mathscr E_\rho)
+&=(\rho\otimes\operatorname{or}N_y)^H.
+\end{aligned}
+\tag{7}
+\]
+
+Every traditional perversity satisfies `0≤p(c)≤c−2`. The Deligne truncation at this stratum therefore retains degree zero and discards degree `c−1`. Its stalk is exactly `ρ^H`, with the same attachment map as the sheaf in (1). This completes the induction, starting from the free locus.
+
+It follows that `𝓔_ρ` is the unshifted Deligne extension of the regular-stratum local system for both lower and upper middle perversity. In fact the same argument works for any traditional perversity. The proof uses local normal spheres and finite averaging, not an algebraic decomposition theorem.
+
+There is no omitted orientation condition. Odd permutations reverse the orientation of the ambient sphere, and normal orientation characters occur explicitly in (7). The construction and the local truncation do not require a global orientation. For an even-dimensional normal link, its positive middle degree lies strictly between zero and top, where (7) vanishes. Thus there is no middle-link Witt obstruction for these coefficient extensions.
+
+This conclusion concerns the Deligne sheaf and the domain coming from smooth equivariant forms upstairs. It does not identify an arbitrary incomplete-edge domain, or the coupled monopole QFC domain, with that sheaf.
+
+## Pair collision
+
+At a collision of exactly two labels,
+
+\[
+V_d|_{S_2}\cong T\oplus\operatorname{sgn},
+\qquad \dim T=d-2.
+\]
+
+Hence
+
+\[
+\rho_a|_{S_2}
+\cong \Lambda^aT
+\oplus(\Lambda^{a-1}T\otimes\operatorname{sgn}).
+\]
+
+The normal link is `RP²`. The first summand contributes link degree zero, while the second contributes link degree two. Middle extension removes the second and leaves
+
+\[
+(\mathscr E_a)_y=\Lambda^a\mathbb C^{d-2}.
+\]
+
+For `d=3,a=1`, this reproduces the calculation in [the critical-mode note](critical.md): the ordinary degree-two coefficient class has a nonzero sign-valued collision residue, and the middle extension removes that residue.
+
+## The discarded link term and compact support
+
+Write `t=d−n`. The normal orientation character is
+
+\[
+\chi_N=\operatorname{or}N_y
+=\bigotimes_j\operatorname{sgn}_{S_{m_j}}.
+\]
+
+In the exterior decomposition of `V_d|_H`, twisting by `χ_N` forces every internal standard factor to occur in its top exterior degree `m_j−1`. Their total exterior degree is `t`. Therefore
+
+\[
+(\Lambda^aV_d\otimes\chi_N)^H
+\cong\Lambda^{a-t}\mathbb C^{n-1},
+\tag{8}
+\]
+
+with a zero right side when `a−t` is outside `[0,n−1]`. This is the top-link coefficient term discarded by the middle truncation.
+
+Now set `k=qd`, `p=rd`, and `gcd(q,r)=1`. In the cluster partition `q(m₁,…,mₙ)`, the selected character of the charge-`qm_j` factor has gcd `m_j`. Segal–Selby ordinary cohomology occurs in degree
+
+\[
+2qm_j-2m_j.
+\]
+
+Summing gives a degree independent of the grouping:
+
+\[
+I=2(k-d).
+\tag{9}
+\]
+
+The selected compact-support degree of that factor is `2qm_j+2m_j−4`, higher by `4(m_j−1)`. The combined compact-support shift is consequently `4t`.
+
+This matches the upper normal-link term exactly. Its normal-sphere degree is `c−1=3t−1`; the forced internal exterior degree is `t`; and the relative connecting homomorphism adds one. Their total is
+
+\[
+(3t-1)+t+1=4t.
+\tag{10}
+\]
+
+Equations (8)–(10) identify the correct degree and residual phase representation for a collision residue mapping to merged-cluster compact-support cohomology. They do not by themselves construct the analytic connecting map, but they give a precise compatibility condition for it.
+
+For charge-one factors, the same formula gives degree zero and shift zero, as expected for a point.
+
+## A sufficient filtered comparison
+
+The angular calculation supplies a uniform target for a future comparison theorem. For example, suppose an effective boundary complex admitted a finite filtration with associated graded terms
+
+\[
+\operatorname{gr}_a\mathscr K
+\simeq\mathscr E_a[-(I+a)],
+\qquad 0\le a\le d-1,
+\tag{11}
+\]
+
+with the convention that the shift places the coefficient sheaf in total degree `I+a`. The hypercohomology spectral sequence would then have nonzero entries only in total degrees
+
+\[
+I\quad\text{and}\quad I+4d-5.
+\]
+
+In particular, its degree `h=I+2d−2=2k−2` would vanish, regardless of the curvature differential between filtration levels. Any subcollection of the graded terms has the same target-degree vanishing.
+
+To use this for monopoles, the filtered model must compute the relevant analytic cohomology or receive the harmonic kernel injectively, and extra terms supported on collision strata must be accounted for. These requirements are part of the comparison, not consequences of the spherical representation calculation.
+
+This explains how the six-cluster candidates in the open-configuration calculation could disappear: the groups computed using the open coefficient system can be nonzero, whereas their extension `𝓔₂` over the full sphere quotient has zero cohomology in every degree. The needed cancellation is supplied by collision extension data, rather than by the outgoing curvature map alone.
+
+## Why the QFC comparison is unfinished
+
+At a face with `n` clusters, the QFC fiber has dimension
+
+\[
+f_n=4k-3n-1.
+\]
+
+For the ordinary internal degree `I` in (9), the strict zero-weight cone cutoff on a residual torus degree `a` is
+
+\[
+I+a<f_n/2
+\quad\Longleftrightarrow\quad
+a<2d-\frac{3n+1}{2}.
+\tag{12}
+\]
+
+At the finest face `n=d`, this becomes `a<(d−1)/2`. At coarser faces, the threshold increases. Consequently a fixed exterior degree can be excluded or critical on the open finest-cluster stratum while being allowed on a collision stratum. A global direct sum of the same exterior degrees with one fixed cutoff cannot reproduce this behavior automatically.
+
+For example, at `d=3` the finest-face torus degree one is critical, while at the two-cluster face degrees zero and one are strictly allowed. This is precisely where boundary-supported terms and the radial range defect can intervene. For larger gcd, failed fiber injections can introduce additional extension classes as well.
+
+The agreements of the ordinary stalk in (6) and the compact-support residue in (10) are therefore evidence for a filtered derived comparison, not a proof of (11). Such a comparison must retain the varying cutoff, the closed versus nonclosed range at critical weight, and the trace-extension classes identified in the critical-mode note.
+
+The exact mathematical result of this note is the finite-quotient middle-extension theorem and the cohomology formula (3), with the target-degree vanishing (4). The open research task is to show which part of the actual QFC boundary complex is governed by this extension and how its additional collision terms interact.

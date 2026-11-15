@@ -2,6 +2,8 @@
 
 The bounded-torus argument isolates the unresolved boundary channels by the integer $d=\gcd(k,p)$. Its surviving integer partitions are exactly the partitions of $d$, multiplied by $q=k/d$. In particular, $d=2$ has one surviving face, $(q,q)$, and no surviving proper refinement. An explicit phase quotient shows that the product of its two primitive internal harmonic forms is exchange-even, whereas adjoining the relative circle one-form makes it exchange-odd. These are algebraic statements about the cluster model; their application to the actual $L^2$ complex retains the metric and gluing hypotheses announced in Fritzsch–Kottke–Singer (FKS).
 
+The proposed general-$d$ coefficient calculation at the end of this note has now been carried out in [configuration.md](configuration.md). It has nonzero strict-cutoff terms starting at $d=6$, so permutation symmetry and that cutoff alone do not prove vanishing. [critical.md](critical.md) identifies the role of collision residues in the first critical case.
+
 ## Source and status
 
 * [FKS, §4.1 and §6](../input/arxiv-1811.00601v2/source/mcasc.tex) fixes the strongly centered cover through the resultant, the deck action, and the group $G_a$ used below. The exact locations are the resultant description around source lines 1565–1585 and the group and homotopy argument around lines 2410–2420.

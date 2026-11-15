@@ -6,6 +6,8 @@ This note develops a proposed conditional vanishing argument for every character
 
 The useful change of viewpoint is to use the conformally related QFC metric at exactly middle degree. This avoids requiring the general harmonic-decay theorem, whose hypotheses are too restrictive at the surviving two-cluster face.
 
+The next batch gives two more specific implementations: [compensated excision](transition.md) removes the separate conformal-cutoff problem once a bounded transition homotopy is available, and [the symmetry route](symmetry.md) constructs a bounded primitive on the retained relative model. These do not establish the actual transition homotopy, but reduce the remaining analytic requirements beyond the original formulation below.
+
 ## Source
 
 * Fritzsch–Kottke–Singer, [local source](../input/arxiv-1811.00601v2/source/mcasc.tex), §4.1 for the resultant and deck action, §4.3 for the Gibbons–Manton bundle, and §6, especially lines 2411–2419, for the bounded torus homotopy.

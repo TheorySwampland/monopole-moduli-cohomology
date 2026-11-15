@@ -2,6 +2,8 @@
 
 Status on 2026-11-15: exploratory reduction. The relative heat identity below isolates a sufficient analytic statement for noncoprime vanishing. The boundary flux has not been computed for the actual monopole metric, and this note does not prove any new vanishing sector. A coprime comparison kernel of dimension one is an explicit additional input; obtaining it from Fritzsch–Kottke–Singer retains their geometric hypothesis.
 
+The next batch computes the [free cluster heat flux](heat-model.md) exactly, including the circle and permutation action. It gives a model value of \(-1\) for every number of identical primitive clusters. Transfer of that value to the actual metric remains the missing statement here. The [relative link calculation](resolvent.md) identifies a possible low energy analytic tool and its remaining applicability conditions.
+
 ## Scope
 
 Let

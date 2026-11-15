@@ -2,6 +2,8 @@
 
 Status on 2026-11-15: the published cluster results inspected here do not remove the geometric hypothesis from [the proposed gcd-two argument](gcd-two.md). They supply the metric near fixed interior data of the surviving face. Uniform control near its noncompact fibre end and across the discarded region remains to be established. This is a scope finding and a proposed weaker replacement lemma, not a proof that the replacement is impossible.
 
+The subsequent [transition calculation](transition.md) supplies a compensated excision lemma. It shows that separate bounds on conformal cutoff gradients in the sufficient package below can be replaced by bounds on the cutoff derivative composed with the phase homotopy. The missing uniform phase action itself remains necessary.
+
 ## Source scope
 
 ### Kottke and Singer

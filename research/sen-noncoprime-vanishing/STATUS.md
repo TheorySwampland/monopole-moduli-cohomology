@@ -1,8 +1,8 @@
 # Noncoprime Sen vanishing research status
 
-Updated 2026-11-15. The exploration has begun and the full [entry](ENTRY.md) has been read. The specified proposition remains unresolved: this batch provides no unconditional vanishing theorem for the requested high-charge sectors and no counterexample. The original scope remains every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\).
+Updated 2026-11-15 after the second research batch. The specified proposition remains unresolved: no unconditional vanishing theorem for the requested high-charge sectors and no counterexample has been obtained. The original scope remains every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\). The full [entry](ENTRY.md) was reread on resumption.
 
-## Main result of this batch
+## Current reduction
 
 The cluster-phase argument admits a useful refinement beyond the coprime case. Set
 
@@ -20,16 +20,55 @@ k\mid p g_\lambda
 
 Thus the partitions not eliminated by this argument are precisely the proper partitions of \(d\), with every part multiplied by \(q\). The group arithmetic is proved directly; its use for the monopole \(L^2\) complex requires the controlled cluster action. A surviving partition is a possible analytic channel, not an assertion that a harmonic state exists there.
 
-When \(d=2\), only \((q,q)\) remains. [The gcd-two note](work/gcd-two.md) develops a proposed conditional vanishing argument for this entire family, including \((k,p)=(4,2)\). It uses middle-degree conformal invariance, the character-projected QFC local complex, and the triviality of a rank-one local system on \(\mathbb{RP}^2\). Its explicit geometric and uniform homotopy hypotheses have not been established for the actual monopole metric. The argument awaits independent review; it is not a proof of the original proposition.
+When \(d=2\), only \((q,q)\) remains. [The original gcd-two note](work/gcd-two.md) gives a proposed conditional QFC argument. The second batch supplies a more explicit bounded-primitive implementation, described below. Both retain an unproved uniform geometric estimate on the actual transition region. The proposed arguments await independent review; neither proves the original proposition.
+
+## New analytic mechanism
+
+[Compensated excision](work/transition.md) shows that a bounded character contraction \(K\) on the region to be discarded can be combined with a cutoff \(\rho\) through
+
+\[
+B=\rho K,\qquad
+\Pi=1-dB-Bd=(1-\rho)-d\rho\wedge K.
+\]
+
+The conformal factors in the cutoff derivative and contracting vector field cancel. Consequently the construction can localize the graph complex to a compact internal core without requiring separately bounded QFC cutoff gradients. This removes one technical obstacle from the first batch, subject to the actual bounded phase action.
+
+[The symmetry calculation](work/symmetry.md) then removes the entire internal-harmonic, relative-circle-zero component of an invariant middle-degree form on the two-cluster model. The remaining relative degree is two; every rotationally invariant circle-zero relative two-form is exchange-odd, while the internal line is exchange-even. Relative Hodge contraction on the compact core and Fourier contraction on the circle give a bounded primitive directly. Uniform metric equivalence suffices; no harmonic expansion or exponential-decay argument is required for this model step.
+
+For \((k,p)=(4,2)\), the internal charge-two input is established. The unresolved application is now sharply specified: realize the phase contractions and equivariant bundle transfer with uniform bounds on the actual \(2+2\to2+1+1\) transition, including its overlap with further splitting. The formal interaction-matrix model satisfies the bound; the actual gluing estimate is still missing.
+
+## Higher gcd and heat model
+
+[The exact configuration calculation](work/configuration.md) disproves the proposed shortcut that ordinary configuration cohomology and the lowest-half torus cutoff always vanish. The first surviving term is
+
+\[
+\dim\left(H^8(\operatorname{Conf}_6(\mathbb R^3))\otimes\Lambda^2V_6\right)^{S_6}=3.
+\]
+
+After the incoming torus-degree-three term is discarded, the outgoing curvature map has target dimension one, leaving at least two unexplained candidates. The degree-two family has an elementary formula; exact rational computation through \(d=24\) is retained with its [program](work/configuration/character.py) and [output](work/configuration/result.json). These are ordinary model cohomology computations, not monopole harmonic dimensions.
+
+[The critical-mode calculation](work/critical.md) identifies the three-cluster coefficient classes as collision residues. A spherical middle extension removes those classes, but the actual QFC domain has not yet been identified with that extension. A zero-weight radial complex can have dense, nonclosed range and nonzero unreduced cohomology while its reduced cohomology vanishes; this distinction must survive localization.
+
+[The angular-extension theorem](work/angular-extension.md) gives a general target for that comparison. On \(Y=S^{3d-4}/S_d\), the finite-quotient middle extensions \(\mathscr E_a\) of the coefficient systems \(\Lambda^aV_d\) satisfy
+
+\[
+H^{2d-2-a}(Y;\mathscr E_a)=0
+\qquad(0\le a\le d-1).
+\]
+
+Their collision stalks match the residual phase-torus representations, and the discarded link terms have exactly the degree shift of merged-cluster compact-support cohomology. This is an abstract angular result with a derivation, not a monopole comparison theorem. The QFC cutoff varies across collision strata, so a filtered analytic identification is still required.
+
+[The free heat model](work/heat-model.md) now has an exact integrated outer flux of \(-1\) for every number of identical primitive clusters, including the circle and permutation action. The transfer to the actual monopole operator remains unproved: convergence on rescaled annuli does not settle the limiting core domain or the large-time tail. [The resolvent note](work/resolvent.md) verifies the angular spectral criterion of a candidate compact-fiber low energy theorem, while retaining its metric-order and operator-reduction assumptions.
 
 ## Result and limitation
 
 | Route | Established or derived here | Remaining issue |
 | --- | --- | --- |
-| [Cluster](work/cluster.md) | Exact resonance criterion, scaled partition structure, and the phase/exchange model for two equal clusters | Uniform realization on the actual metric and control of interacting resonant strata |
-| [Gcd two](work/gcd-two.md) | A detailed conditional argument reducing the middle-degree boundary contribution to \(H^2(\mathbb{RP}^2;\mathbb C)=0\) | Announced geometry, saturated-chart homotopy bounds, and compatible QFC localization |
+| [Cluster](work/cluster.md) | Exact resonance criterion, scaled partition structure, and the phase/exchange model | Uniform realization on the actual metric and control of interacting resonant strata |
+| [Gcd two](work/gcd-two.md), [transition](work/transition.md), [symmetry](work/symmetry.md) | Conditional QFC argument, compensated excision, and a direct bounded primitive on the relative model | Uniform phase action and equivariant transfer on the actual multiscale region |
 | [Primitive](work/primitive.md) | Ordinary exactness in every target sector; a proved annular primitive estimate sufficient for vanishing | Constructing a primitive with that estimate on the monopole space |
-| [Index](work/index.md) | A relative localized heat identity that cancels the bulk contribution before exhaustion | Proving a relative boundary flux of \(-1\), including long-time and nested-cluster estimates |
+| [Configuration](work/configuration.md), [critical mode](work/critical.md), [angular extension](work/angular-extension.md) | Explicit ordinary obstructions and a finite-quotient middle extension with target-degree vanishing for every \(d\) | A filtered comparison respecting the varying QFC cutoff, trace defects, and reduced domain |
+| [Index](work/index.md), [heat model](work/heat-model.md) | Relative bulk cancellation and exact free outer flux \(-1\) | Transfer to the actual operator, including the shrinking core, long-time tail, and nested clusters |
 | [Geometry](work/geometry.md) | Existing partial metric results control fixed compact sets of cluster data | Uniformity when a cluster itself degenerates; a weaker bounded-contraction theorem may suffice |
 
 The [source record](work/source.md) preserves the literature refresh and local source locators. The inspected references still leave the announced compactification as an assumption. Kottke–Rochon's charge-4 obstruction is not merely a missing estimate: their Lemma 6.6 gives a noninjective weighted-to-ordinary map. The character \(p=2\) removes the offending \((3,1)\) face at charge four; \(p=0\) does not.
@@ -58,8 +97,8 @@ No such primitive estimate has yet been proved uniformly for the target spaces.
 
 ## Next research step
 
-1. Develop the minimal geometry needed by the gcd-two argument: use the proved partial compactification on a compact truncation of the \((q,q)\) fiber, and establish a bounded character contraction on the nonresonant complement with compatible overlap control. This may avoid proving every feature of the full announced compactification, but the required uniform estimate is still missing.
-2. Extend the character-projected local calculation to the resonant partition structure for \(d>2\). Track the relative phase-torus cohomology, permutation local systems, exceptional radial degrees, and the connecting maps between strata. In particular, retain \(p=0\) as part of the main objective.
-3. Keep the relative heat-flux route as a distinct alternative. The immediate model calculation is the \(2+2\) channel with its actual exchange action; the decisive transfer estimate must hold for heat times comparable to separation squared, not merely fixed time.
+1. Prove the actual transition estimate isolated in [transition.md](work/transition.md): a uniform metric comparison, or directly uniform phase-pullback and generator bounds, for internal separation \(r\ge r_0\) and outer separation \(R\ge4r\). Fixed-\(r\) asymptotics do not supply this. Compensated excision and the symmetry primitive explain precisely how the estimate would be used.
+2. Establish the filtered angular comparison specified in [angular-extension.md](work/angular-extension.md), beginning with the three-cluster residue map and the varying cutoff. For \(k=4,p=0\), determine which classes in KR's failed fiber comparison extend radially and how they connect to neighboring strata. The finite-quotient model shows a possible cancellation of the \(d=6\) candidates; the actual analytic domain must supply it.
+3. For the heat alternative, establish the projected limiting operator and an integrable bound for its rescaled flux. The free calculation is complete; the next work is the operator/domain comparison and uniform tail control.
 
 Do not restart the baseline search or recheck unchanged input without a concrete new reason. On resumption, reread the full entry as it requires, then continue from these specific gaps. The notes preserve failed shortcuts and hypothesis boundaries so future work can advance without assuming that the original proposition has been settled.
