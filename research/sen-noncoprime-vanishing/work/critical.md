@@ -8,6 +8,8 @@ The entry was reread in full for this batch. The geometric and uniformity hypoth
 
 The spherical extension developed here for three clusters is generalized to every number of primitive clusters in [angular-extension.md](angular-extension.md). That note proves the finite-quotient extension theorem and identifies the still-missing filtered analytic comparison.
 
+The subsequent [weight-threshold calculation](weight-threshold.md) and [small-charge recalculation](weight-recalculation.md) revise the use of KR Lemma 6.6 below: its stated nonzero fiber kernel is a source claim under reconsideration, not an established input to the continuing argument. The abstract trace injection and critical half-line calculations remain independent of that claim. [trace-extension.md](trace-extension.md) adds a concrete norm estimate for a modeled trace class.
+
 The main source is [Kottke–Rochon](../input/arxiv-2103.16655v3/source/QFBL2.tex), particularly the radial inverse `wl2.27`, Lemmas `sa.1`–`sa.3`, the trace calculation `cs.1`, the ordinary-class vanishing `cs.2`, and the obstruction `ce.1`. The torus arithmetic and phase model are in [the cluster note](cluster.md). The calculations below retain the distinction between unreduced cohomology and the reduced cohomology represented by harmonic forms.
 
 ## The critical half-line
@@ -83,7 +85,7 @@ Indeed, if the trace class is zero, choose a weighted fiber primitive `η`. The 
 
 The map in (1) should not be declared surjective without an extension estimate. A fiber class in `K^j` is ordinarily exact, but its ordinary primitive may grow too quickly to produce a form on the truncated product. The image consists of kernel classes that admit the required radial extension. This identifies an explicit analytic question: characterize the extendable part of `K^j` and its restriction to neighboring faces.
 
-For charge four and the trivial character, the `(3,1)` fiber is the setting of KR Lemma 6.6: `f=9`, `j=5`, and `K^5(N₃,+ε)` has dimension at least two. Formula (1) isolates where an additional local cohomology sheaf could occur. It does not assert that all those kernel classes extend, or that an extending class survives the global boundary complex. Treating the kernel as zero is unjustified; treating it as a monopole harmonic kernel is equally unjustified.
+For charge four and the trivial character, the `(3,1)` fiber is the setting of KR Lemma 6.6: `f=9` and `j=5`. The source asserts that `K^5(N₃,+ε)` has dimension at least two; the corrected weight calculation linked above instead gives a proposed zero group under the compactification hypothesis. Formula (1) remains a general description of where an additional local cohomology sheaf could occur. Neither automatic radial extension nor survival as a monopole harmonic class follows from a nonzero fiber kernel in a model where one is present.
 
 ## Three primitive clusters
 

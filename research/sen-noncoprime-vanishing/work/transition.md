@@ -2,6 +2,8 @@
 
 Status on 2026-11-15: this note proves abstract estimates and a compensated excision lemma, then applies them to the formal `2+2 → 2+1+1` model. It does not establish the required uniform phase action for the actual charge-four monopole metric. The main improvement over [the geometry note](geometry.md) is that separately bounded cutoff gradients in the conformal metric are unnecessary: the cutoff derivative can be paired with the contracting homotopy. The resulting compact-fibre cone uses relative cohomology, which agrees with absolute cohomology in the selected character.
 
+The subsequent [minimum-separation construction](minimum-separation.md) derives a uniform physical-space inverse, an explicit small-defect gluing family, and controlled phase velocities. [coverage.md](coverage.md) separates its still-missing global reconstruction from the elementary adaptive cover. These advances do not yet identify a globally controlled phase action on the actual end.
+
 ## Scale and phase
 
 Let `r` be the separation of the two charge-one constituents of one charge-two cluster, and let `R` be the distance to the remaining charge-two cluster. Consider

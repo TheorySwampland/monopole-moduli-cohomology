@@ -31,7 +31,7 @@ Line numbers refer to the unchanged author sources supplied with this unit. TeX 
 | Local QFC cohomology and the exceptional-degree injection requirement | [KR source](../input/arxiv-2103.16655v3/source/QFBL2.tex), labels `sa.1`, `sa.2`, `sa.3`, `wl2.26` |
 | Unweighted QFC comparison when fibers have odd dimension | KR, label `l2qfc.1` |
 | Conditional charge-3 result | KR Theorem 6.5, label `mms.30` |
-| Concrete obstruction to an unfiltered charge-4 extension | KR Lemma 6.6, labels `ce.1` and `ce.2` |
+| Claimed obstruction to an unfiltered charge-4 extension | KR Lemma 6.6, labels `ce.1` and `ce.2`; now subject to the specific weight recalculation below |
 
 ## Additional primary source
 
@@ -41,3 +41,15 @@ Line numbers refer to the unchanged author sources supplied with this unit. TeX 
 * [Kottke–Singer, Partial compactification of monopoles and metric asymptotics](https://arxiv.org/abs/1512.02979): fixed-compact-data geometric input. Its precise uniformity scope is recorded in [geometry.md](geometry.md), and the weaker estimate still needed is developed in [transition.md](transition.md).
 * [Hersh–Reiner, Representation stability for cohomology of configuration spaces in Euclidean space](https://arxiv.org/abs/1505.04196): the higher Lie representation and cycle-index formulas used in [configuration.md](configuration.md). The theorem and equation locators are recorded there.
 * [Kottke–Rochon, Low energy limit for the resolvent of some fibered boundary operators, v3](https://arxiv.org/abs/2009.10108v3): the compact-fiber low energy theorem inspected for [resolvent.md](resolvent.md). Its product-type metric, kernel-bundle, and indicial hypotheses are retained explicitly.
+
+## Specific issue found during the third batch
+
+[weight-threshold.md](weight-threshold.md) derives a degree-zero integrability threshold \(a<1/2\) directly from the weighted norm and the charge-two cusp volume. This disagrees with the full range in the supplied equation “mms.1”. The subsequent weight shifts therefore require recalculation.
+
+[weight-recalculation.md](weight-recalculation.md) gives the corrected charge-two table and a proposed conditional zero result for the centered charge-three degree-five group, disagreeing with the source's Lemma 6.6. [product-fiber.md](product-fiber.md) and [charge-four.md](charge-four.md) continue the calculation under explicitly retained compactification hypotheses. These derivations await independent review and do not establish the original all-charge theorem.
+
+[coverage.md](coverage.md) also records a specific invalid configuration implication in the proof labeled “thm:convergence.alternatives” in FKS: a positive lower bound on the sum of inverse pair distances does not bound every pair distance. The adaptive finite-cover construction does not rely on that implication.
+
+The supplied input files and their authority hierarchy are unchanged. These findings affect how the cited arguments may be used; they do not change the mathematical question.
+
+The product calculation additionally uses [Kottke–Rochon, Products of manifolds with fibered corners](https://arxiv.org/abs/2206.07262), with exact locators in the product note. The static index alternative uses [Carron, Un théorème de l'indice relatif](https://www.numdam.org/item/TSG_1996-1997__15__193_0.pdf), with its extended-domain conditions retained in [regulated-index.md](regulated-index.md).

@@ -4,6 +4,8 @@ Status on 2026-11-15: exploratory reduction. The relative heat identity below is
 
 The next batch computes the [free cluster heat flux](heat-model.md) exactly, including the circle and permutation action. It gives a model value of \(-1\) for every number of identical primitive clusters. Transfer of that value to the actual metric remains the missing statement here. The [relative link calculation](resolvent.md) identifies a possible low energy analytic tool and its remaining applicability conditions.
 
+A third-batch [relative-index route](regulated-index.md) gives a static alternative through nonparabolicity and control of extended zero modes. Its explicit regulator examples show why a zero regulated index and convergence of operators do not by themselves imply vanishing of the unregulated harmonic kernel.
+
 ## Scope
 
 Let

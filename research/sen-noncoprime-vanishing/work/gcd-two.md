@@ -8,13 +8,15 @@ The useful change of viewpoint is to use the conformally related QFC metric at e
 
 The next batch gives two more specific implementations: [compensated excision](transition.md) removes the separate conformal-cutoff problem once a bounded transition homotopy is available, and [the symmetry route](symmetry.md) constructs a bounded primitive on the retained relative model. These do not establish the actual transition homotopy, but reduce the remaining analytic requirements beyond the original formulation below.
 
+The third batch found a [weight-threshold mismatch](weight-threshold.md) in the supplied KR small-charge table. A [proposed recalculation](weight-recalculation.md) removes its claimed degree-five centered-charge-three obstruction, conditional on the same geometry. The gcd-two argument below does not use that disputed invariant degree-zero table; references to the KR obstruction should now be read as a source claim under recalculation.
+
 ## Source
 
 * Fritzsch–Kottke–Singer, [local source](../input/arxiv-1811.00601v2/source/mcasc.tex), §4.1 for the resultant and deck action, §4.3 for the Gibbons–Manton bundle, and §6, especially lines 2411–2419, for the bounded torus homotopy.
 * Kottke–Rochon, [local source](../input/arxiv-2103.16655v3/source/QFBL2.tex), equations with labels `wl2.2`, `wl2.13`, and `wl2.14` for conformal change; `wl2.21`–`wl2.26d` for the local sheaf and truncated product model; Theorem `wl2.26` for the local cone calculation; Corollary `l2qfc.1` for the unweighted odd-fiber case.
 * Segal–Selby’s character cohomology formula and middle-degree compact-support comparison are used as literature inputs. Their implications for the present problem are recorded in the unit’s topology note. No new proof of those results is attempted here.
 
-The obstruction in Kottke–Rochon Lemma 6.6, source label `ce.1`, is specifically the noninjectivity of
+The obstruction asserted in Kottke–Rochon Lemma 6.6, source label `ce.1`, is specifically the noninjectivity of
 
 \[
 \operatorname{WH}^{5}_{\mathrm{QFC}}(\mathcal N_3,+\epsilon)
@@ -210,7 +212,7 @@ In particular, the degree needed for the local cone theorem is injective:
 \hookrightarrow H^{s+1}(Z)_p.
 \]
 
-This is the comparison property which fails for `N₃` in KR Lemma 6.6. It is obtained here after the character projection, for a different fiber.
+This is the comparison property asserted to fail for `N₃` in KR Lemma 6.6; that assertion is now subject to the weight recalculation linked above. The property needed here is obtained after the character projection, for a different fiber.
 
 ## Local QFC calculation
 
