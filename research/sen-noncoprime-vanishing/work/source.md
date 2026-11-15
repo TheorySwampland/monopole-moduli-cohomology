@@ -53,3 +53,9 @@ Line numbers refer to the unchanged author sources supplied with this unit. TeX 
 The supplied input files and their authority hierarchy are unchanged. These findings affect how the cited arguments may be used; they do not change the mathematical question.
 
 The product calculation additionally uses [Kottke–Rochon, Products of manifolds with fibered corners](https://arxiv.org/abs/2206.07262), with exact locators in the product note. The static index alternative uses [Carron, Un théorème de l'indice relatif](https://www.numdam.org/item/TSG_1996-1997__15__193_0.pdf), with its extended-domain conditions retained in [regulated-index.md](regulated-index.md).
+
+## Fourth-batch source use
+
+The [weighted induction](weighted-induction.md) uses the existing local cone and product results to derive a new conditional product formula; it is not a newly located published proof. The [resonant-decay analysis](resonant-decay.md) inspects [Kottke–Rochon, QFB pseudodifferential operators, v3](https://arxiv.org/abs/2103.16650v3), particularly the proof of Theorem 17.5 and its vertical kernel-decay assumption. It records why the printed maximal-face exception cannot simply be applied to a maximal resonant face.
+
+The physical-space [gluing differential](gluing-differential.md), [reconstruction](reconstruction.md), and [chart recovery](chart-recovery.md) are proposed derivations from the specific standard gauge, weak-field, and compact-core inputs listed in those notes. Their local conclusions do not constitute a located global compactification theorem. No repeated broad literature-status search was undertaken in this batch.

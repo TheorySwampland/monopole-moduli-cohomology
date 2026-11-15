@@ -4,6 +4,8 @@ Status on 2026-11-15: this note derives a uniform inverse estimate on physical `
 
 This does not yet establish the chart coverage, injectivity, full tangent-metric comparison, or precise deck identification required by [compensated excision](transition.md). In particular, a bound on phase velocities alone is weaker than a bound on pullback of arbitrary middle-degree forms.
 
+The next batch develops the full [gluing differential](gluing-differential.md), [gauge-compatible reconstruction](reconstruction.md), and [local chart recovery](chart-recovery.md), followed by a local [strong-centering and deck transfer](strong-centering.md). Those proposed derivations address several of the third-batch tasks listed below. Global parameter ambiguities and coherent overlap remain open.
+
 ## The physical-space inverse
 
 Use the gauge-fixed linearized Bogomolny operator on adjoint-valued one-forms and functions,

@@ -1,139 +1,100 @@
 # Noncoprime Sen vanishing research status
 
-Updated 2026-11-15 after the third research batch. The specified proposition remains unresolved: no unconditional high-charge vanishing theorem or counterexample has been obtained. The original scope remains every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\). The full [entry](ENTRY.md) was reread on resumption.
+Updated 2026-11-15 after the fourth research batch. The original proposition remains unresolved for the actual monopole metric. The scope is still every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\). The full [entry](ENTRY.md) was reread on resumption.
 
-## Latest result
+The strongest current conclusions are a proposed conditional weighted theorem for every noncoprime character and a conditional harmonic theorem for every trivial character. Two gaps remain: completing the global geometric comparison, and obtaining the necessary harmonic decay in nontrivial noncoprime sectors. The new derivations await independent review.
 
-[The charge-four note](work/charge-four.md) now gives a proposed conditional proof of
+## Weighted induction
 
-\[
-\mathcal H^6_{(2)}(X_4)_0=0.
-\]
+[weighted-induction.md](work/weighted-induction.md) closes an induction over common-conformal-factor products. It retains the full FKS cluster geometry and, for nontrivial characters, bounded nonresonant phase contractions on the appropriate local graph complexes.
 
-It retains the announced FKS compactification and compatible metric geometry. The proof uses positive-weight QFC cohomology and checks all conditions of the KR decay theorem on the deck quotient; it does not assume an unproved zero-weight endpoint argument. This is a result in one charge and one character, awaiting independent review, and leaves the original all-charge question open.
-
-The new route began with a [direct weight-threshold calculation](work/weight-threshold.md): on the charge-two fibered cusp, a constant belongs to \(x^aL^2\) exactly when \(a<1/2\). This contradicts the full interval asserted in the supplied source's small-charge table. [Recalculating the shifted weights](work/weight-recalculation.md) gives corrected centered charge-two groups and, under the compactification hypothesis,
+For a single selected sector, set
 
 \[
-\operatorname{WH}^5_{\mathrm{QFC}}(N_3,+\epsilon)=0
-\qquad(0<\epsilon<1/2).
+d=\gcd(k,p)>1,\qquad t=d-1,\qquad I=2k-2d.
 \]
 
-Thus the specific nonzero fiber obstruction asserted in KR Lemma 6.6 is now a source claim under correction, rather than an established barrier in this research record. [The genuine product-fiber calculation](work/product-fiber.md) also gives \(\operatorname{WH}^4(Z_{22},+\epsilon)_0=\operatorname{WH}^5(Z_{22},+\epsilon)_0=0\). Together these supply the four local comparisons in the charge-four argument. The degree-zero discrepancy is a direct integrability calculation; the subsequent corrected comparisons are proposed derivations retaining their stated geometry.
-
-There is separate progress toward removing geometric assumptions. [minimum-separation.md](work/minimum-separation.md) derives a position-independent physical-space inverse
+The proposed calculation has weighted cohomology only in the two degrees \(I\) and \(I+4t\), with the respective classes present when \(u<t/2\) and \(u>-t/2\). Weights \(u\in\frac12\mathbb Z\) are excluded from this argument. The target degree is strictly between them:
 
 \[
-\|Qf\|_2\le C\|f\|_{6/5}
+2k-2=I+2t,\qquad
+\operatorname{WH}^{2k-2}_{\mathrm{QFC}}(X_k,u)_p=0.
 \]
 
-from the Bogomolny Weitzenböck identity and constructs gluing backgrounds whose defects are \(O(r^{-1})\), \(O(r^{-1/2})\), and \(O(r^{-3/2})\) in \(L^{3/2}\), \(L^{6/5}\), and \(L^2\), respectively. Here \(r\) is the smallest cluster separation; the constants do not depend on the ratio of largest to smallest separation. The nonlinear correction and phase/internal derivatives are controlled, and an approximate orthonormal tangent frame is obtained at the constructed solutions. These derivations also await review. Full derivative identification, coverage, injectivity, and the exact centered/deck coordinates remain missing.
+The proof does not discard a fiber-comparison kernel by assumption. Refining a product changes its parameters by \((t',c')=(t-e,c+e)\), preserving the low phase cutoff. The high branch lies above the exceptional degree of the local cone calculation. The retained boundary sheaves have finite-sphere-quotient coefficients, and the upper boundary connecting map is the natural orientation map. External phase circles are handled by the exact weight shift \(u+b-c/2\).
 
-[coverage.md](work/coverage.md) proves an adaptive finite cover with arbitrary core-dependent separation thresholds and isolates the gauge-compatible global Sobolev reconstruction needed to identify that cover with the gluing images. It also records why a lower bound on a sum of inverse separations cannot be used to bound the configuration diameter.
+[product-contraction.md](work/product-contraction.md) supplies a separate parameter-uniform Hardy estimate for mixed top-factor forms and the natural connecting-map normalization. The general induction is stronger than that special right inverse; it does not assume a tensor product of separately rescaled cusp cohomologies.
 
-## Current reduction
+## Harmonic consequence and remaining decay problem
 
-The cluster-phase argument admits a useful refinement beyond the coprime case. Set
+For \(p=0\), the existing KR decay theorem closes the induction under the announced geometry:
 
 \[
-X_k=\widetilde{\mathcal M}_k^0,\qquad h=2k-2,\qquad
-d=\gcd(k,p),\qquad q=k/d.
+\mathcal H^{2k-2}_{(2)}(X_k)_0=0
+\qquad(k\ge2).
 \]
 
-For a partition \(\lambda=(k_1,\ldots,k_n)\), let \(g_\lambda=\gcd(k_1,\ldots,k_n)\). The bounded phase homotopy contracts the character complex unless
+Every nonmaximal fiber has a lower-charge trivial factor with zero reduced \(L^2\) cohomology. Only the actual maximal all-unit-cluster face remains. Its base and links satisfy the precise kernel conditions in the printed theorem, including the weaker two-dimensional-link condition at a maximal/submaximal pair. Positive-weight gain then transfers the weighted middle-degree vanishing to harmonic vanishing.
+
+For \(p\ne0\) with \(d>1\), the maximal resonant face consists of primitive charge-\(q=k/d\) clusters. It is not necessarily maximal in the full boundary poset. The weaker two-dimensional-link rule cannot be invoked merely by deleting nonresonant faces from the cohomology calculation.
+
+[resonant-decay.md](work/resonant-decay.md) identifies the required operator extension. With vertical operator \(A\), harmonic projection \(P\), and complement \(Q\), the suspended inverse splits into
 
 \[
-k\mid p g_\lambda
-\quad\Longleftrightarrow\quad q\mid k_j\ \text{for every }j.
+(A+i\,c(\xi))(A^2+|\xi|^2)^{-1}Q
++\frac{i\,c(\xi)}{|\xi|^2}P.
 \]
 
-Thus the partitions not eliminated by this argument are precisely the proper partitions of \(d\), with every part multiplied by \(q\). The group arithmetic is proved directly; its use for the monopole \(L^2\) complex requires the controlled cluster action. A surviving partition is a possible analytic channel, not an assertion that a harmonic state exists there.
+The finite-rank term has the compact-fiber form. A gap alone is insufficient: rapid internal decay of \(P\), uniform parameter-dependent inverses, and a remainder vanishing at every internal corner must be established. The normal operators have a compatible candidate construction, but the full weighted parametrix or its Schur-complement substitute remains unproved.
 
-When \(d=2\), only \((q,q)\) remains. [The original gcd-two note](work/gcd-two.md) gives a proposed conditional QFC argument. The second batch supplies a more explicit bounded-primitive implementation, described below. Both retain an unproved uniform geometric estimate on the actual transition region. The proposed arguments await independent review; neither proves the original proposition.
+## Progress on the actual geometry
 
-## New analytic mechanism
+The geometric route has advanced from formal phase metrics to a proposed quantitative local construction.
 
-[Compensated excision](work/transition.md) shows that a bounded character contraction \(K\) on the region to be discarded can be combined with a cutoff \(\rho\) through
+* [minimum-separation.md](work/minimum-separation.md) derives a position-independent physical-space right inverse \(\|Qf\|_2\le C\|f\|_{6/5}\), constructs matched backgrounds with defects controlled by the smallest separation, and closes the nonlinear correction.
+* [gluing-differential.md](work/gluing-differential.md) identifies the full gluing differential, including position and mass directions. On constructed families,
+  \[
+  (1-C\rho^{-1/2})|V|_0
+  \le |D\Psi(V)|_{\mathrm{mon}}
+  \le (1+C\rho^{-1/2})|V|_0.
+  \]
+  It also gives uniform local \(C^2\) bounds for the quantitative recovery step.
+* [reconstruction.md](work/reconstruction.md) derives an exterior connection comparison using a flux-preserving Helmholtz correction. Individual cluster charges are matched exactly, and the connection difference satisfies inverse-square bounds independent of separation ratios. Fixed-ball compactness then upgrades to global physical \(H^1\) closeness.
+* [chart-recovery.md](work/chart-recovery.md) combines a uniform gauge slice, finite-dimensional kernel adjustment, and normal uniqueness to recover nearby actual monopoles in the gluing image.
+* [strong-centering.md](work/strong-centering.md) gives a local center/phase normalization and an integer-period argument fixing the endpoint to the specified deck transformation.
 
-\[
-B=\rho K,\qquad
-\Pi=1-dB-Bd=(1-\rho)-d\rho\wedge K.
-\]
+These derivations use the explicit regularity and framing inputs stated in their notes and await review. They give proposed local image coverage and controlled differentials, not a completed global compactification. Global parameter ambiguities, phase-saturated inverse charts, compatible overlaps, and the passage to a coherent global QFB model still need to be supplied.
 
-The conformal factors in the cutoff derivative and contracting vector field cancel. Consequently the construction can localize the graph complex to a compact internal core without requiring separately bounded QFC cutoff gradients. This removes one technical obstacle from the first batch, subject to the actual bounded phase action.
+[coverage.md](work/coverage.md) gives the adaptive finite cover with arbitrary core-dependent separation thresholds. It does not infer global chart uniqueness from strong-field localization.
 
-[The symmetry calculation](work/symmetry.md) then removes the entire internal-harmonic, relative-circle-zero component of an invariant middle-degree form on the two-cluster model. The remaining relative degree is two; every rotationally invariant circle-zero relative two-form is exchange-odd, while the internal line is exchange-even. Relative Hodge contraction on the compact core and Fourier contraction on the circle give a bounded primitive directly. Uniform metric equivalence suffices; no harmonic expansion or exponential-decay argument is required for this model step.
+## Source correction retained
 
-For \((k,p)=(4,2)\), the internal charge-two input is established. The unresolved application is to realize the phase contractions and equivariant bundle transfer with uniform bounds on the actual \(2+2\to2+1+1\) transition, including its overlap with further splitting. The new minimum-separation estimates control constructed gluing families; the remaining passage to actual end charts is specified in the latest result above.
+The [weight-threshold calculation](work/weight-threshold.md) directly shows that the charge-two cusp constant lies in \(x^aL^2\) exactly when \(a<1/2\). This conflicts with the full interval in the supplied KR small-charge table.
 
-## Higher gcd and heat model
+[weight-recalculation.md](work/weight-recalculation.md) derives replacement tables and a proposed conditional result \(\operatorname{WH}^5(N_3,+\epsilon)=0\), disagreeing with the source's Lemma 6.6. [product-fiber.md](work/product-fiber.md) computes the two-pair product with its common conformal factor. These calculations led first to [the conditional charge-four argument](work/charge-four.md), now included in the broader trivial-character induction.
 
-[The exact configuration calculation](work/configuration.md) disproves the proposed shortcut that ordinary configuration cohomology and the lowest-half torus cutoff always vanish. The first surviving term is
+The direct integrability discrepancy and the later conditional derivations have different evidential status. The supplied inputs remain unchanged. The specific alleged charge-four obstruction is no longer used as an established barrier in this research record.
 
-\[
-\dim\left(H^8(\operatorname{Conf}_6(\mathbb R^3))\otimes\Lambda^2V_6\right)^{S_6}=3.
-\]
+## Earlier result and alternative route
 
-After the incoming torus-degree-three term is discarded, the outgoing curvature map has target dimension one, leaving at least two unexplained candidates. The degree-two family has an elementary formula; exact rational computation through \(d=24\) is retained with its [program](work/configuration/character.py) and [output](work/configuration/result.json). These are ordinary model cohomology computations, not monopole harmonic dimensions.
+| Record | Role in the continuing research |
+| --- | --- |
+| [Cluster](work/cluster.md) | The exact resonance criterion: every surviving cluster charge is divisible by \(k/d\) |
+| [Gcd two](work/gcd-two.md), [transition](work/transition.md), [symmetry](work/symmetry.md) | Compensated excision and a direct bounded-primitive mechanism for the two-cluster model |
+| [Primitive](work/primitive.md) | Ordinary exactness and a sufficient annular primitive bound; Taub–NUT shows why exactness alone fails |
+| [Configuration](work/configuration.md) | Exact ordinary coefficient computation, including the first strict-cutoff candidates at \(d=6\) |
+| [Angular extension](work/angular-extension.md) | Finite-quotient middle extensions and their uniform target-degree vanishing |
+| [Critical mode](work/critical.md), [collision complex](work/collision-complex.md), [trace extension](work/trace-extension.md) | Nonclosed ranges, connecting maps, and a concrete exclusion of modeled outer traces |
+| [Index](work/index.md), [heat model](work/heat-model.md), [resolvent](work/resolvent.md) | Relative bulk cancellation, exact free outer flux \(-1\), and the remaining actual-operator comparison |
+| [Regulated index](work/regulated-index.md) | A static extended-index alternative and explicit counterexamples to an unqualified zero-regulator limit |
+| [Geometry](work/geometry.md), [source](work/source.md) | Published scope and source locators, including the specific issues found during the exploration |
 
-[The critical-mode calculation](work/critical.md) identifies the three-cluster coefficient classes as collision residues. A spherical middle extension removes those classes, but the actual QFC domain has not yet been identified with that extension. A zero-weight radial complex can have dense, nonclosed range and nonzero unreduced cohomology while its reduced cohomology vanishes; this distinction must survive localization.
-
-[The angular-extension theorem](work/angular-extension.md) gives a general target for that comparison. On \(Y=S^{3d-4}/S_d\), the finite-quotient middle extensions \(\mathscr E_a\) of the coefficient systems \(\Lambda^aV_d\) satisfy
-
-\[
-H^{2d-2-a}(Y;\mathscr E_a)=0
-\qquad(0\le a\le d-1).
-\]
-
-Their collision stalks match the residual phase-torus representations, and the discarded link terms have exactly the degree shift of merged-cluster compact-support cohomology. This is an abstract angular result with a derivation, not a monopole comparison theorem. The QFC cutoff varies across collision strata, so a filtered analytic identification is still required.
-
-[The free heat model](work/heat-model.md) now has an exact integrated outer flux of \(-1\) for every number of identical primitive clusters, including the circle and permutation action. The transfer to the actual monopole operator remains unproved: convergence on rescaled annuli does not settle the limiting core domain or the large-time tail. [The resolvent note](work/resolvent.md) verifies the angular spectral criterion of a candidate compact-fiber low energy theorem, while retaining its metric-order and operator-reduction assumptions.
-
-The third batch adds [explicit collision maps](work/collision-complex.md) and a [two-radial trace estimate](work/trace-extension.md). They show how an excluded primitive can create an ordinarily exact weighted class, and how such a modeled fiber class can nevertheless fail to extend to an outer cone. A formal mixed compact-pair candidate is removed by the corrected product calculation; it should not be treated as an actual weighted class.
-
-[The relative-index continuation](work/regulated-index.md) offers a static alternative through Carron's extended index and a no-half-bound condition. Explicit examples show that zero regulated index and even-parity unregulated kernels do not justify passage to zero regulator; both lifting of threshold modes and escaping regulated states must be controlled.
-
-## Result and limitation
-
-| Route | Established or derived here | Remaining issue |
-| --- | --- | --- |
-| [Weight recalculation](work/weight-recalculation.md), [product fiber](work/product-fiber.md), [charge four](work/charge-four.md) | Corrected noncritical local tables and a proposed conditional proof for \(k=4,p=0\) | Announced geometric input, independent review, and extension to other charges |
-| [Minimum separation](work/minimum-separation.md), [coverage](work/coverage.md) | Uniform physical inverse, small nonlinear correction, controlled phase velocities, and adaptive finite cover | Full gluing differential, gauge reconstruction, chart coverage and deck-compatible overlap |
-| [Cluster](work/cluster.md) | Exact resonance criterion, scaled partition structure, and the phase/exchange model | Uniform realization on the actual metric and control of interacting resonant strata |
-| [Gcd two](work/gcd-two.md), [transition](work/transition.md), [symmetry](work/symmetry.md) | Conditional QFC argument, compensated excision, and a direct bounded primitive on the relative model | Uniform phase action and equivariant transfer on the actual multiscale region |
-| [Primitive](work/primitive.md) | Ordinary exactness in every target sector; a proved annular primitive estimate sufficient for vanishing | Constructing a primitive with that estimate on the monopole space |
-| [Configuration](work/configuration.md), [critical mode](work/critical.md), [angular extension](work/angular-extension.md) | Explicit ordinary obstructions and a finite-quotient middle extension with target-degree vanishing for every \(d\) | A filtered comparison respecting the varying QFC cutoff, trace defects, and reduced domain |
-| [Index](work/index.md), [heat model](work/heat-model.md), [regulated index](work/regulated-index.md) | Relative bulk cancellation, exact free outer flux, and a static extended-index alternative | Actual end identification and control of threshold or extended zero modes |
-| [Geometry](work/geometry.md) | Existing partial metric results control fixed compact sets of cluster data | Uniformity when a cluster itself degenerates; a weaker bounded-contraction theorem may suffice |
-
-The [source record](work/source.md) preserves the literature refresh and local source locators. The full compactification remains an assumption. The supplied Lemma 6.6 must now be read together with the weight-threshold issue and proposed correction above. The character \(p=2\) removes the \((3,1)\) face; the new \(p=0\) argument instead retains it and recalculates its actual noncritical weighted comparison.
-
-## Useful negative result
-
-Segal–Selby topology gives
-
-\[
-H^j(X_k)_p=\mathbb C\ \text{only at }j=2k-2d,
-\qquad H^h(X_k)_p=H_c^h(X_k)_p=0\quad(d>1).
-\]
-
-This makes each target harmonic form ordinarily exact but does not make it zero. Taub–NUT provides a complete hyperkähler example with a nonzero exact \(L^2\) harmonic form. The missing analytic control cannot be replaced by ordinary cohomology, completeness, or middle-degree concentration alone.
-
-The sufficient primitive estimate proved in this batch is
-
-\[
-\omega=d\eta,\quad d^*\omega=0,\quad \omega\in L^2,
-\qquad
-\sup_{R\ge R_0}R^{-1}\|\eta\|_{L^2(\{R<r<2R\})}<\infty
-\quad\Longrightarrow\quad \omega=0.
-\]
-
-No such primitive estimate has yet been proved uniformly for the target spaces.
+The exact configuration program and its output remain at [character.py](work/configuration/character.py) and [result.json](work/configuration/result.json). The stored calculation reaches \(d=24\); the independent two-block formula checks the specified exterior-degree-two family. These ordinary model dimensions are not monopole harmonic dimensions.
 
 ## Next research step
 
-1. Complete the geometric passage from [minimum-separation.md](work/minimum-separation.md) to actual bounded phase charts: identify the full gluing derivative, establish the global gauge-compatible reconstruction estimate in [coverage.md](work/coverage.md), and control the centered/deck quotient and overlaps. Phase velocity bounds alone do not control pullback on middle-degree forms.
-2. Extend the corrected weighted calculation beyond charge four. Track common-conformal-factor product fibers and their natural phase attachments; do not reuse the disputed shifted-weight table or infer weighted product cohomology from factorwise cusp groups. The general angular extension is a comparison target, not a replacement for this calculation. The original \(p=0\) and larger-gcd sectors remain in scope.
-3. For the index alternative, prove the static no-half-bound condition or the uniform heat-tail estimate on the actual projected end. The explicit regulator counterexamples rule out an unqualified zero-mass limit.
+1. Complete the resonant-face decay extension. Realize the primitive coprime restriction as a uniformly fully elliptic family with rapidly decaying kernel projection, then construct the mixed corner inverse or weighted Schur estimate. Reproduce the degree-filtered residue step needed by KR; the normal split alone is not enough.
+2. Complete the global geometry from the local recovery chain. Establish phase-saturated inverse charts with controlled ambiguities and overlap, make the exact centered/deck normalization compatible, and prove uniform equivalence to a coherent global QFB model. Do not replace this with an assertion that local diffeomorphisms automatically form the required atlas.
+3. Retain the direct gcd-two primitive and static relative-index approaches as distinct alternatives if the global weighted/corner argument stalls. Their concrete outstanding estimates are recorded in the linked notes.
 
-Do not restart the baseline search or recheck unchanged input without a concrete new reason. On resumption, reread the full entry as it requires, then continue from these specific gaps. The notes preserve failed shortcuts and hypothesis boundaries so future work can advance without assuming that the original proposition has been settled.
+No unconditional proof or counterexample for the original proposition is claimed. On resumption, reread the full entry and continue from these gaps without repeating unchanged baseline searches or calculations.

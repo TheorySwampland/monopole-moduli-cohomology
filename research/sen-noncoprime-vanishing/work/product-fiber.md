@@ -17,6 +17,8 @@ In particular, both degree four and the degree-five comparison group vanish. Thi
 
 The calculation uses the genuine product QFB compactification and a common QFC conformal factor. It does not replace the product by a product of factorwise cusp metrics. Applying (1) to the monopole compactification still uses the identification of its fiber with this product model, including its finite phase quotient. The separate zero-weight critical issue is stated at the end.
 
+The subsequent [weighted induction](weighted-induction.md) generalizes the noncritical product calculation. [product-contraction.md](product-contraction.md) also gives a direct parameter-uniform primitive estimate for mixed top-factor forms.
+
 ## Geometric input
 
 Let $X=\widetilde{\mathcal M}_2^0$ and let $a$ denote its order-two deck isometry. Put

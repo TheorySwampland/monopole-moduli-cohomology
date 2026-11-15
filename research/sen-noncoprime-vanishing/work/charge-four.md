@@ -13,6 +13,8 @@ conditional on the announced FKS compactification and metric geometry through ch
 
 The charge-two input is established geometry. The corrected weighted tables and their charge-three consequence were derived in this research batch and await independent review. The conclusion is progress in one charge and one character; it does not settle the original all-charge proposition. The earlier `(4,2)` route has its own unresolved geometric uniformity assumptions and is not silently included here.
 
+The fourth-batch [weighted product induction](weighted-induction.md) extends the conditional trivial-character harmonic argument to every charge and proves conditional weighted middle-degree vanishing for every noncoprime character. The nontrivial-character harmonic comparison still needs the [resonant-face decay extension](resonant-decay.md). The detailed charge-four calculation below remains a useful special case.
+
 ## Geometric hypothesis
 
 Assume the FKS compactifications through charge four, with their cluster boundary fibrations and finite deck actions, and assume that the relevant monopole metrics are uniformly equivalent to their asserted compatible QFB metrics. In particular, assume the following identifications and compatibility.

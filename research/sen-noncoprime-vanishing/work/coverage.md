@@ -2,6 +2,8 @@
 
 Status on 2026-11-15: this note separates the elementary covering problem from the analytic reconstruction problem. The covering lemma allows the separation threshold to depend arbitrarily on the compact core size. A global gauge and Sobolev reconstruction estimate is still needed to show that the uniformly controlled gluing charts cover the actual monopole end.
 
+That reconstruction estimate is subsequently developed in [reconstruction.md](reconstruction.md), and [chart-recovery.md](chart-recovery.md) gives the proposed local image-recovery argument. The requirements below describe the role of these steps. They do not settle the remaining global parameter identifications and compatible phase-saturated atlas.
+
 The relevant source is [FKS §5](../input/arxiv-1811.00601v2/source/mcasc.tex), specifically the strong-field decomposition, the positive-charge lemma, the decomposable-cover construction, and the bounded-core compactness statement. This is a development of that construction, not a verification of the announced full compactification.
 
 ## An arbitrary threshold can be built into the cover
