@@ -69,3 +69,9 @@ The [nested overlap note](cluster-overlap.md) checks FKS Theorem `cpct.conj` in 
 ## Sixth-batch source use
 
 A targeted geometric search located [Bielawski, Curvature of hyperkähler quotients, arXiv:math/0702889v1](https://arxiv.org/pdf/math/0702889). Corollary 4.2 and Remark 4.1, printed p. 11, give bounded sectional curvature for the charge-k SU(2) monopole moduli spaces. [convexity.md](convexity.md) uses this published input and derives the additional uniform injectivity and averaging estimates from the local chart construction. The curvature bound alone does not supply those chart estimates or the global compactification.
+
+## Seventh-batch source use
+
+[Albin–Melrose, Resolution of smooth group actions, arXiv:1012.5765](https://arxiv.org/abs/1012.5765), Proposition 1.2 and Proposition 3.7, supply commuting product normals and a product structure compatible with iterated boundary fibrations on an existing manifold with corners. [collar-realization.md](collar-realization.md) separates that published statement from the new abstract thickening argument and from the stronger physical normal calibration. The cited product-structure theorem is not used as though it already constructs the monopole compactification.
+
+The new normal formulas also use the already recorded KR ordered-product construction. The direct gcd-three primitive, the weak metric-transfer estimates, and the all-flag calibration are research derivations in this unit. Their source roles and remaining hypotheses are recorded in the corresponding notes.

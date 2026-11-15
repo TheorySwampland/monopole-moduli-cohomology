@@ -12,6 +12,8 @@ An energy-adapted angular partition then absorbs the IMS error against the lower
 
 The entry was read in full. The related finite cover and clearance mechanism is [bounded-descent.md](bounded-descent.md). No bounded spectral inverse is assumed on a lower noncoprime factor.
 
+The subsequent [weak operator comparison](operator-comparison.md) supplies a structured alternative to the small first-derivative metric estimate used below. Weighted reference Hodge projections transfer the strip under a pointwise-small metric error on resolved products, with GM curvature controlled by simultaneous pair estimates. Its actual-chart application retains the overlap and coverage hypotheses stated there.
+
 ## Exact all-degree cone estimate
 
 Let $N\geq3$, let $\Gamma$ be a finite orthogonal group acting on $\mathbb R^N$, and let $E$ be a finite-dimensional unitary representation. Work with equivariant differential forms upstairs; this fixes the finite-quotient extension at angular singularities. The coefficients are flat. Let $D_0=d+\delta$ for the Euclidean metric.

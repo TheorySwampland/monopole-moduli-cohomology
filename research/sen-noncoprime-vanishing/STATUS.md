@@ -1,6 +1,6 @@
 # Noncoprime Sen vanishing research status
 
-Updated 2026-11-15 after the sixth research batch. The original proposition remains unresolved for the actual monopole metric. The scope is still every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\). The full [entry](ENTRY.md) was reread on resumption.
+Updated 2026-11-15 after the seventh research batch. The original proposition remains unresolved for the actual monopole metric. The scope is still every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\). The full [entry](ENTRY.md) was reread on resumption.
 
 The strongest actual-metric result is a proposed proof for every gcd-two sector, deduced from the new local physical chart construction. It does not assume the announced global QFB compactification. Separately, the operator route gives proposed vanishing in every noncoprime sector under that global geometric premise. Both arguments and their new analytic inputs await independent review. Larger-gcd sectors, including the high-charge trivial character, remain unresolved for the actual metric.
 
@@ -58,7 +58,9 @@ The two-primitive case needs its own weight choice. Its cohomological roots are 
 
 The assembly checks the general KR assumptions directly, including wedge self-adjointness, the edge inverse between the required half-weight spaces, rapid vertical projections, and the suspended normal index conditions. It does not declare a maximal resonant face to be geometrically maximal or invoke the printed weak-link exception outside its stated scope. The new terminal extension is an explicit dependency of the conditional conclusion, not a theorem attributed to the published source.
 
-[channel-decay.md](work/channel-decay.md) retains a separate energy route. The new [channel-hardy.md](work/channel-hardy.md) derives the genuine all-degree Hardy estimate, a uniform weighted strip, an extended-kernel bootstrap, and a collision partition whose derivative cost is absorbed by the available local energy. Applying that induction to actual hierarchical charts still requires the stated operator or quadratic-form comparison. Its unfinished step is not used in the operator-calculus assembly.
+[channel-decay.md](work/channel-decay.md) retains a separate energy route. [channel-hardy.md](work/channel-hardy.md) derives the genuine all-degree Hardy estimate, a uniform weighted strip, an extended-kernel bootstrap, and a collision partition whose derivative cost is absorbed by the available local energy.
+
+The new [operator-comparison.md](work/operator-comparison.md) supplies a local comparison using weak adjoint identities and weighted de Rham homotopies/projections. Pointwise-small metric error suffices; derivatives of that error are unnecessary. The reference product permits an arbitrary complete internal factor, and the construction retains the GM curvature and nonzero phase modes. Simultaneous pair estimates avoid a loss proportional to the largest separation divided by the smallest separation squared. Global localization still needs the appropriate partial tubes over escaping internal factors and their moving cutoffs; a finite cover alone does not justify that step.
 
 ## Progress on the actual geometry
 
@@ -81,7 +83,7 @@ The fifth batch adds two proposed steps.
 * [phase-chart.md](work/phase-chart.md) retains the individual framing constants through a capacity estimate on the exterior of separated balls. Equal gluing outputs then have the same limiting framed cores. Uniform local recovery gives fixed-partition global injectivity and phase-saturated charts for one gauge-natural gluing prescription.
 * [cluster-overlap.md](work/cluster-overlap.md) compares direct and resolved nested gluing, retaining fine Dirac centers to avoid constants growing with the inner cluster diameter. Its proposed physical \(H^1\) and first-derivative error is \(C(r^{-1/2}+R^{-1/2}+D/R^2)\). A universal pairwise phase bundle gives an exact model cocycle; independently chosen connection transports need not be associative.
 
-These derivations use the explicit regularity and framing inputs stated in their notes and await review. They give local image coverage, fixed-type injectivity, and controlled overlap estimates. The global model still needs coherent normal-coordinate lifts from an abstract collar to the physical cluster parameters, followed by a global attachment. FKS Section 4.4 announces the actual manifold-with-corners and iterated-fibration realization; it cannot be treated as an already proved topological input.
+These derivations use the explicit regularity and framing inputs stated in their notes and await review. They give local image coverage, fixed-type injectivity, and controlled overlap estimates. FKS Section 4.4 announces the actual manifold-with-corners and iterated-fibration realization; it cannot be treated as an already proved topological input.
 
 [coverage.md](work/coverage.md) gives the adaptive finite cover with arbitrary core-dependent separation thresholds. It does not infer global chart uniqueness from strong-field localization.
 
@@ -90,6 +92,37 @@ These derivations use the explicit regularity and framing inputs stated in their
 [model-transfer.md](work/model-transfer.md) proves that a global smooth identification with uniformly bounded differential and inverse transfers characterwise reduced \(L^2\) cohomology. No smooth compactification or defining function on the actual metric is needed for that final transfer. A bounded one-sided chain-homotopy comparison would also suffice. Local pullbacks require coherent higher overlap homotopies before they can replace a global map.
 
 [convexity.md](work/convexity.md) combines the local chart estimates with Bielawski's published sectional-curvature bound to derive a uniform convexity radius and the differential estimate for intrinsic averaging of nearby gluing maps. It supplies the target-space patching tool; it does not supply the missing model domains and normal-coordinate identifications.
+
+The seventh batch separates the remaining global construction into explicit parts.
+
+* [global-model.md](work/global-model.md) states the calibrated collar-lift condition and the intended assembly. Agreement only on ideal faces is insufficient: an apparently harmless change of normal coordinates can move a physical center an unbounded distance.
+* [collar-realization.md](work/collar-realization.md) constructs a collar from a strict complete clean face diagram and preserves compatible iterated fibrations. Prescribed normal functions require exact base pullback identities; even basicness to first order is insufficient.
+* [normal-calibration.md](work/normal-calibration.md) checks charge-four corners, mass-dependent dilation, additive height constants, and the position/phase pentagon. [tree-basicness.md](work/tree-basicness.md) gives the general flag formulas and exact base pullbacks, including corners and monomial refinements.
+* [end-assembly.md](work/end-assembly.md) proves properness, exterior coverage, the protected all-unit test for one sheet, and attachment of the actual compact core once the stated global collar map exists. It does not assume the end is simply connected.
+
+The remaining interface is to verify the full strict face recipe and install these calibrated data in one global interior parameter construction with the required uniform overlap estimates. The separate lemmas are not yet reported as a completed global comparison theorem.
+
+## Direct gcd-three progress
+
+[gcd-three-direct.md](work/gcd-three-direct.md) constructs an explicit actual pair-end \(L^2\) primitive \(b\) for the merged-pair compact class \(c\). Truncating it at an outer-dependent radius gives
+
+\[
+db_R=c+e_R,\qquad
+\|b_R\|\le C,\qquad
+\|e_R\|+\|\partial_Rb_R\|=O(R^{-3/2}),
+\]
+
+with the outer differential included. The normalized collision complex has
+
+\[
+Dz=c,\qquad Db=\alpha-u,\qquad D\alpha=Du=v.
+\]
+
+It is exact in the target relative degree four. The \(-u\) term is forced by the curvature and the collision residue; deleting it would violate \(D^2=0\).
+
+These are concrete new maps and norm estimates, not a gcd-three vanishing theorem. The remaining task is a bounded transfer on arbitrary forms through the actual collision overlap, followed by a residue-free angular primitive. It must retain cutoff derivatives and graph domains, rather than identify only the finite-dimensional coefficient groups.
+
+[finite-cover-weighted.md](work/finite-cover-weighted.md) supplies the exact volume-averaged contraction of the residue/core block, the moving-wall radial estimate, and the first-order Čech norm requirement. It also identifies a higher-collision Hardy range: at codimension \(3e\), the weights needed for up to \(e-1\) further cutoff compensations stay away from the critical exponent. Compatible nested chain maps and corrected high compact primitives still have to realize that criterion on actual charts.
 
 ## Source correction retained
 
@@ -117,8 +150,8 @@ The exact configuration program and its output remain at [character.py](work/con
 
 ## Next research step
 
-1. Complete the global reference-model construction. The precise remaining interface is a coherent family of normal-coordinate lifts from the abstract collar to the physical tree parameters, with bounded derivatives and small overlap errors. Use the convexity averaging estimate and an explicit proper end/degree-one attachment argument once that interface is proved.
-2. Extend the direct finite-cover route beyond gcd two, beginning with the two resonant types at gcd three. Compact internal cohomology and a controlled relative angular primitive must replace the special two-form parity argument. Do not infer the needed overlap cancellation from the vanishing of the filled angular model alone.
-3. Continue the energy route with a quantitative comparison on actual hierarchical charts. Weak adjoint identities and weighted homotopy/projection bounds may allow pointwise metric comparison to replace an unnecessary metric-derivative estimate; those bounds must be derived. Preserve the static relative-index route as another alternative.
+1. Assemble the proposed global comparison by induction on charge and depth. Verify the strict clean face diagram, compatible total height, and actual parameter lifts; then apply the proved averaging and end-attachment lemmas. Keep every remaining condition explicit until this assembly is complete.
+2. Complete the gcd-three transfer using volume-averaged residue maps and the pair primitive. The residue-free angular complement needs a primitive growing at most linearly in the outer radius, with compatible overlap estimates. The finite collision matrix alone is insufficient.
+3. Assemble actual positive-weight gain from the local weak-metric comparison. Build controlled partial tubes over the actual lower factors and use moving internal cutoffs; a fixed primitive-fiber cutoff leaves an error that need not be absorbable at arbitrarily large outer radius. Retain the general finite-cover weighted route and static relative-index route as alternatives.
 
 No proof or counterexample for the full original proposition is claimed. The proposed actual gcd-two result and the conditional all-character theorem have different scopes. On resumption, reread the full entry and continue from these gaps without repeating unchanged baseline searches or calculations.
