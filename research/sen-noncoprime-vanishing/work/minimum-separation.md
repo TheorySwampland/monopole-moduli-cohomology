@@ -1,5 +1,7 @@
 # Minimum separation gluing estimate
 
+Scope extension: [local-chart.md](local-chart.md) proves the same construction and bounds for every fixed partition `(k₁,…,k_n)`, with arbitrary fixed compact internal-core families. It retains the charge dependence, summed defects, full tangent dimension, and uniform local second derivatives. The initial `(2,1,1)` presentation below remains the worked example.
+
 Status on 2026-11-15: this note derives a uniform inverse estimate on physical `R³`, constructs a mass-adjusted pregluing field with error controlled by the smallest cluster separation, and closes its nonlinear correction in a Sobolev norm. The constants do not depend on the ratio of largest to smallest separation. For compact internal-core and phase parameters, differentiation gives a uniform bound on the tangent vector along the resulting family of exact monopoles. These arguments await independent review.
 
 This does not yet establish the chart coverage, injectivity, full tangent-metric comparison, or precise deck identification required by [compensated excision](transition.md). In particular, a bound on phase velocities alone is weaker than a bound on pullback of arbitrary middle-degree forms.

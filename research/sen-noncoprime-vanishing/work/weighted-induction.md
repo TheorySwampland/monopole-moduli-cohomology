@@ -1,5 +1,7 @@
 # Weighted product induction
 
+Eighth-batch continuation: [global-comparison.md](global-comparison.md) supplies a proposed construction of the reference geometry, and [energy-vanishing.md](energy-vanishing.md) combines this weighted calculation with actual energy decay. The assembled proposed resolution is [output/proof.md](../output/proof.md). The historical scope statements below describe the stage at which this weighted induction was first derived.
+
 ## Status
 
 This note develops a closed induction for common-conformal-factor weighted cohomology, rather than extrapolating the charge-four table. Under the full cluster compactification and local analytic hypotheses stated below, it gives the weighted middle-degree vanishing in every noncoprime character. For the trivial character, the existing KR decay theorem also closes the harmonic induction, conditionally on that geometry.

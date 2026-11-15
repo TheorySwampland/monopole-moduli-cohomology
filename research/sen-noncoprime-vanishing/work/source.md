@@ -75,3 +75,11 @@ A targeted geometric search located [Bielawski, Curvature of hyperkähler quotie
 [Albin–Melrose, Resolution of smooth group actions, arXiv:1012.5765](https://arxiv.org/abs/1012.5765), Proposition 1.2 and Proposition 3.7, supply commuting product normals and a product structure compatible with iterated boundary fibrations on an existing manifold with corners. [collar-realization.md](collar-realization.md) separates that published statement from the new abstract thickening argument and from the stronger physical normal calibration. The cited product-structure theorem is not used as though it already constructs the monopole compactification.
 
 The new normal formulas also use the already recorded KR ordered-product construction. The direct gcd-three primitive, the weak metric-transfer estimates, and the all-flag calibration are research derivations in this unit. Their source roles and remaining hypotheses are recorded in the corresponding notes.
+
+## Eighth-batch source use
+
+[local-chart.md](local-chart.md) extends the earlier physical calculations from the displayed \((2,1,1)\) example to arbitrary fixed partitions and compact terminal-core families. [global-comparison.md](global-comparison.md) then constructs the proposed controlled reference model through protected open charts, exact Jacobi substitution, relative realization, and end attachment. These stronger geometric conclusions are new arguments; the source's announced compactification theorem is not cited as proved.
+
+The strict pair-bundle construction uses the physical Chern-number-two line, represented by \(TS^2\), matching FKS equation e22.7.10.18. Earlier informal “Hopf line” wording must retain this physical square and the inherited finite phase lattice. An unqualified Chern-number-one antipodal lift is insufficient for the strict order-two permutation argument. [face-diagram.md](face-diagram.md) and global-comparison.md make the normalization explicit.
+
+The proposed all-sector conclusion in [output/proof.md](../output/proof.md) uses actual energy decay and the corrected weighted induction. It does not require the new terminal mixed-parametrix theorem or its source-index interpretation. No newly located published proof of the original proposition is asserted; independent review of the new component arguments remains outstanding.

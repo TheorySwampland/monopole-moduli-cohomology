@@ -1,5 +1,7 @@
 # The differential of the minimum separation gluing map
 
+Scope extension: [local-chart.md](local-chart.md) proves all estimates here for every fixed partition `(k₁,…,k_n)` and arbitrary fixed compact internal families. In particular `r/√3` becomes `r/√(n(n−1)/2)`, the normalized full parameter dimension is `Σ4k_i=4k`, and the physical `C²` constants depend only on the fixed families and charge.
+
 Status on 2026-11-15: this note identifies the differential of the exact family constructed in [minimum-separation.md](minimum-separation.md) with its corrected core tangent frame, including position directions. It obtains a uniform two-sided metric estimate on the constructed parameter family. The derivation uses the explicit pregluing construction and its Sobolev correction from that note and awaits independent review. It establishes a local diffeomorphism onto the image. It does not establish global injectivity, asymptotic coverage, or the exact centered and deck coordinates.
 
 ## Parameter and smooth separation

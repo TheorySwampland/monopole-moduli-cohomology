@@ -1,5 +1,7 @@
 # Conditional vanishing in every noncoprime character
 
+Eighth-batch continuation: the proposed [global comparison](global-comparison.md) now supplies the geometric premise. The primary assembled argument in [output/proof.md](../output/proof.md) uses [actual energy decay](actual-decay.md) and therefore does not depend on this note's terminal mixed-parametrix extension. This note retains that separate operator-calculus route and its new-proof qualifications.
+
 ## Status and statement
 
 This note assembles the weighted induction and the new terminal-face operator construction into a proposed conditional argument for every noncoprime character. It checks the five assumptions of the general KR QFB parametrix theorem, including the half-weight edge mapping property. It does not invoke the stronger sufficient link condition of KR Theorem 17.5 at a face where that condition fails.

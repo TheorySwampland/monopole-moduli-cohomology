@@ -1,5 +1,7 @@
 # Realizing a global comparison model
 
+Continuation: [global-comparison.md](global-comparison.md) now gives a proposed closure of CL by a strengthened induction retaining open model charts. It defines the exact interior Jacobi transitions before using relative collar realization, then uses one direct compact-terminal gluing map per partition. The earlier gap formulation below is retained to explain why face agreement alone was insufficient. The new assembly retains the explicit local analytic dependencies and review status stated in that continuation.
+
 Seventh-batch continuation: [collar-realization.md](collar-realization.md) supplies the abstract relative extension and thickening under a strict complete clean face diagram. [normal-calibration.md](normal-calibration.md) and [tree-basicness.md](tree-basicness.md) supply explicit and general calibrated normal identities. [end-assembly.md](end-assembly.md) formalizes the final attachment. The simultaneous physical interior lift remains the separate interface in the discussion below; these continuations do not silently promote CL to an established global construction.
 
 Status on 2026-11-15: this note develops the abstract collar, quantitative patching, and end-attachment steps needed to turn the local gluing estimates into a global QFB comparison. It identifies one remaining realization statement: compatible lifts of the prescribed normal coordinates through every flag of boundary fibrations. Canonical many-body blowdown and ordered products supply substantial parts of that statement, but the simultaneous construction through all lower-core fibrations is not completed here. Accordingly no unconditional global compactification or global comparison is claimed.
@@ -39,7 +41,7 @@ H_\lambda=
 
 where `\overline M_λ` is the ordered product of the lower models. Its internal and base faces have the FKS formal identifications. The ordered-product face labels correspond to refinements in the individual factors; simultaneous refinements introduce exactly the additional ordered product faces.
 
-Pairwise bundle isomorphisms alone would not give the higher cocycle needed here. Use one common pairwise Hopf-line construction over the resolved fine configuration space, as in [cluster-overlap.md](cluster-overlap.md). A flag only groups these factors according to the first separating vertex. Tensor associativity and
+Pairwise bundle isomorphisms alone would not give the higher cocycle needed here. Use one common physical pair-line construction over the resolved fine configuration space, as in [cluster-overlap.md](cluster-overlap.md) and the normalization in [face-diagram.md](face-diagram.md). The physical line is `TS²`, of Chern number two; an unqualified Chern-number-one Hopf line would not supply the strict antipodal permutation lift. A flag only groups these factors according to the first separating vertex. Tensor associativity and
 
 \[
 \sum_{i\in A,\,j\in B}k_i k_j=K_AK_B
