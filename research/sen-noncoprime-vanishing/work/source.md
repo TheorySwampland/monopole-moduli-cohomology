@@ -65,3 +65,7 @@ The physical-space [gluing differential](gluing-differential.md), [reconstructio
 The [terminal resonant-face construction](mixed-parametrix.md) uses the QFB calculus in arXiv:2103.16650v3, especially Proposition 6.7, Corollary 6.9, Theorem 7.10, the suspended normal maps, and the general hypotheses of Theorem 9.18. Its proposed extension of the compact-fiber theorem is new work. The published source is not cited as already proving that extension. The two-cluster indicial strip is treated separately from the larger strip available in higher gcd.
 
 The [nested overlap note](cluster-overlap.md) checks FKS Theorem `cpct.conj` in Section 4.4 and its following deferral paragraph. The actual manifold-with-corners and iterated-boundary-fibration realization is still announced there. The new physical-space estimates and the exact model phase cocycle do not by themselves establish that realization. This batch did not repeat the unchanged broad publication-status search.
+
+## Sixth-batch source use
+
+A targeted geometric search located [Bielawski, Curvature of hyperkähler quotients, arXiv:math/0702889v1](https://arxiv.org/pdf/math/0702889). Corollary 4.2 and Remark 4.1, printed p. 11, give bounded sectional curvature for the charge-k SU(2) monopole moduli spaces. [convexity.md](convexity.md) uses this published input and derives the additional uniform injectivity and averaging estimates from the local chart construction. The curvature bound alone does not supply those chart estimates or the global compactification.

@@ -1,5 +1,7 @@
 # Comparison across cluster partitions
 
+Sixth-batch continuation: [convexity.md](convexity.md) supplies the uniform target convexity and intrinsic averaging estimate discussed at the end of this note. [model-transfer.md](model-transfer.md) proves the reduced-cohomology transfer from a controlled global identification, without a smooth compactification of the actual metric. Construction of the global model and its coherent normal-coordinate lifts remains separate.
+
 Research date: 2026-11-15, fifth batch. This note develops a quantitative comparison between direct gluing and a resolved iterated gluing construction. It also separates the exact Gibbons–Manton bundle cocycle from connection holonomy, and states what remains to construct a global model. The estimates below depend on the local reconstruction, differential, mass-parameter, and recovery estimates specified in the linked notes. Their combination is a proposed derivation awaiting independent review; it is not a completed construction of the actual compactification.
 
 ## What the supplied geometry proves

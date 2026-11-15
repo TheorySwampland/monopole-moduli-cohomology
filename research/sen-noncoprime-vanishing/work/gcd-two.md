@@ -1,5 +1,7 @@
 # The gcd-two sector
 
+Sixth-batch continuation: [gcd-two-vanishing.md](gcd-two-vanishing.md) gives a proposed direct actual-metric proof using the finite clearance cover, compact internal cohomology, and the symmetry mechanism. It records the local physical chart dependencies explicitly and does not assume the global QFB compactification. The earlier model argument below remains part of the route's derivation.
+
 ## Status
 
 This note develops a proposed conditional vanishing argument for every character with `gcd(k,p) = 2`, including the first new case `(k,p) = (4,2)`. It does not prove the proposition in the input. The metric compactification and the uniform analytic realization of the cluster action remain hypotheses. The extension of the local QFC calculation to the projected character complex is spelled out below; its application to the actual monopole metric remains to be established. The argument has not undergone independent review.

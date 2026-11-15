@@ -1,8 +1,24 @@
 # Noncoprime Sen vanishing research status
 
-Updated 2026-11-15 after the fifth research batch. The original proposition remains unresolved for the actual monopole metric. The scope is still every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\). The full [entry](ENTRY.md) was reread on resumption.
+Updated 2026-11-15 after the sixth research batch. The original proposition remains unresolved for the actual monopole metric. The scope is still every \(k\ge4\) and every \(p\) with \(\gcd(k,p)>1\), including \(p=0\). The full [entry](ENTRY.md) was reread on resumption.
 
-The strongest current conclusion is a proposed conditional harmonic vanishing argument for every noncoprime character. The new terminal-face parametrix supplies the analytic extension left open in the fourth batch. The global geometric comparison for the actual monopole space remains incomplete. The corrected weighted calculation, the new operator extension, and their assembly await independent review.
+The strongest actual-metric result is a proposed proof for every gcd-two sector, deduced from the new local physical chart construction. It does not assume the announced global QFB compactification. Separately, the operator route gives proposed vanishing in every noncoprime sector under that global geometric premise. Both arguments and their new analytic inputs await independent review. Larger-gcd sectors, including the high-charge trivial character, remain unresolved for the actual metric.
+
+## Direct gcd-two result
+
+[gcd-two-vanishing.md](work/gcd-two-vanishing.md) states the exact local input lemma and constructs a global \(L^2\) primitive for a target harmonic form whenever
+
+\[
+k=2q\ge4,\qquad p=2r,\qquad\gcd(q,r)=1.
+\]
+
+The [finite phase cover](work/phase-cover.md) implements nested clearance using finitely many compact-core enlargements and additive separation reserves. It uses one gauge-natural gluing prescription per partition, so compact restrictions agree literally. Bounded descent contracts the nonresonant union. The remaining form is supported, outside a compact set, in one fixed compact-core \((q,q)\) tube.
+
+The retained finite-cover description has internal product \(Z=X_q\times X_q\) and a relative circle bundle. Nonzero circle modes are contracted first; only its zero mode selects the equal primitive internal characters. A bounded finite-support contraction then replaces the internal complex by its one compact-support cohomology line. This avoids a noncompact harmonic projection or an internal spectral-gap assumption.
+
+The internal line is exchange-even, while every rotationally invariant circle-zero relative two-form is exchange-odd. The projected remainder therefore vanishes identically. The resulting end primitive is \(L^2\); the compact remainder is removed using \(H_c^{2k-2}(X_k)_p=0\). [compact-fiber-contraction.md](work/compact-fiber-contraction.md) records the bundle differential and a curvature-corrected alternative.
+
+This deduction uses the local physical estimates, fixed-type injectivity, actual recovery, and exact strong-centered phase normalization developed in this unit. They remain proposed research derivations. The argument is not attributed to published fixed-compact asymptotics, and it is not a conclusion for gcd greater than two.
 
 ## Weighted induction
 
@@ -42,7 +58,7 @@ The two-primitive case needs its own weight choice. Its cohomological roots are 
 
 The assembly checks the general KR assumptions directly, including wedge self-adjointness, the edge inverse between the required half-weight spaces, rapid vertical projections, and the suspended normal index conditions. It does not declare a maximal resonant face to be geometrically maximal or invoke the printed weak-link exception outside its stated scope. The new terminal extension is an explicit dependency of the conditional conclusion, not a theorem attributed to the published source.
 
-[channel-decay.md](work/channel-decay.md) retains a separate energy route: primitive coercivity, truncated kernel projections, and a conic estimate valid after angular cutoffs. That route still needs a lower-channel Hardy estimate and compatible collision localization. Its unfinished step is not used in the operator-calculus assembly.
+[channel-decay.md](work/channel-decay.md) retains a separate energy route. The new [channel-hardy.md](work/channel-hardy.md) derives the genuine all-degree Hardy estimate, a uniform weighted strip, an extended-kernel bootstrap, and a collision partition whose derivative cost is absorbed by the available local energy. Applying that induction to actual hierarchical charts still requires the stated operator or quadratic-form comparison. Its unfinished step is not used in the operator-calculus assembly.
 
 ## Progress on the actual geometry
 
@@ -65,11 +81,15 @@ The fifth batch adds two proposed steps.
 * [phase-chart.md](work/phase-chart.md) retains the individual framing constants through a capacity estimate on the exterior of separated balls. Equal gluing outputs then have the same limiting framed cores. Uniform local recovery gives fixed-partition global injectivity and phase-saturated charts for one gauge-natural gluing prescription.
 * [cluster-overlap.md](work/cluster-overlap.md) compares direct and resolved nested gluing, retaining fine Dirac centers to avoid constants growing with the inner cluster diameter. Its proposed physical \(H^1\) and first-derivative error is \(C(r^{-1/2}+R^{-1/2}+D/R^2)\). A universal pairwise phase bundle gives an exact model cocycle; independently chosen connection transports need not be associative.
 
-These derivations use the explicit regularity and framing inputs stated in their notes and await review. They give local image coverage, fixed-type injectivity, and controlled overlap estimates. They do not yet construct an abstract global collar, attach it properly to the actual space, or give the required global metric comparison. FKS Section 4.4 announces the actual manifold-with-corners and iterated-fibration realization; it cannot be treated as an already proved topological input.
+These derivations use the explicit regularity and framing inputs stated in their notes and await review. They give local image coverage, fixed-type injectivity, and controlled overlap estimates. The global model still needs coherent normal-coordinate lifts from an abstract collar to the physical cluster parameters, followed by a global attachment. FKS Section 4.4 announces the actual manifold-with-corners and iterated-fibration realization; it cannot be treated as an already proved topological input.
 
 [coverage.md](work/coverage.md) gives the adaptive finite cover with arbitrary core-dependent separation thresholds. It does not infer global chart uniqueness from strong-field localization.
 
-[bounded-descent.md](work/bounded-descent.md) proves a finite nested-cover lemma for bounded primitives. Phase actions on different intersections may differ: each path only needs to remain inside a specified larger intersection. Its conformal weight bookkeeping preserves the compensation between contraction and cutoff derivatives. Implementing the finite clearance cover on the actual end could advance the direct gcd-two route without first constructing the full QFB model.
+[bounded-descent.md](work/bounded-descent.md) proves a finite nested-cover lemma for bounded primitives. Phase actions on different intersections may differ: each path only needs to remain inside a specified larger intersection. Its conformal weight bookkeeping preserves the compensation between contraction and cutoff derivatives. The phase-cover construction now implements this mechanism for the direct gcd-two proof above.
+
+[model-transfer.md](work/model-transfer.md) proves that a global smooth identification with uniformly bounded differential and inverse transfers characterwise reduced \(L^2\) cohomology. No smooth compactification or defining function on the actual metric is needed for that final transfer. A bounded one-sided chain-homotopy comparison would also suffice. Local pullbacks require coherent higher overlap homotopies before they can replace a global map.
+
+[convexity.md](work/convexity.md) combines the local chart estimates with Bielawski's published sectional-curvature bound to derive a uniform convexity radius and the differential estimate for intrinsic averaging of nearby gluing maps. It supplies the target-space patching tool; it does not supply the missing model domains and normal-coordinate identifications.
 
 ## Source correction retained
 
@@ -97,8 +117,8 @@ The exact configuration program and its output remain at [character.py](work/con
 
 ## Next research step
 
-1. Construct the global reference model and a controlled identification with the actual space from the local recovery chain. A uniform metric comparison on the interiors may suffice; full smooth asymptotic expansion of the actual metric is stronger than the reduced-cohomology transfer needs. The abstract collar, phase cocycle, compact-core attachment, and global map must nevertheless be supplied.
-2. Implement the finite clearance cover in the bounded-descent lemma, first in the gcd-two sector. Use enlarged compact core families and separation reserves rather than requiring identical overlap phase actions. Combine it with the exact symmetry projection on the retained two-cluster channel.
-3. Continue the independent channel-energy route by deriving its lower-channel Hardy estimate and quantitative localization. Preserve the static relative-index route as another alternative. Do not repeat baseline searches or independent checks of unchanged calculations without new evidence.
+1. Complete the global reference-model construction. The precise remaining interface is a coherent family of normal-coordinate lifts from the abstract collar to the physical tree parameters, with bounded derivatives and small overlap errors. Use the convexity averaging estimate and an explicit proper end/degree-one attachment argument once that interface is proved.
+2. Extend the direct finite-cover route beyond gcd two, beginning with the two resonant types at gcd three. Compact internal cohomology and a controlled relative angular primitive must replace the special two-form parity argument. Do not infer the needed overlap cancellation from the vanishing of the filled angular model alone.
+3. Continue the energy route with a quantitative comparison on actual hierarchical charts. Weak adjoint identities and weighted homotopy/projection bounds may allow pointwise metric comparison to replace an unnecessary metric-derivative estimate; those bounds must be derived. Preserve the static relative-index route as another alternative.
 
-No unconditional proof or counterexample for the original proposition is claimed. On resumption, reread the full entry and continue from these gaps without repeating unchanged baseline searches or calculations.
+No proof or counterexample for the full original proposition is claimed. The proposed actual gcd-two result and the conditional all-character theorem have different scopes. On resumption, reread the full entry and continue from these gaps without repeating unchanged baseline searches or calculations.

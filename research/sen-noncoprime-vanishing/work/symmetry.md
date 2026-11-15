@@ -1,5 +1,7 @@
 # Symmetry and the two-cluster channel
 
+Sixth-batch continuation: [phase-cover.md](phase-cover.md) implements the finite clearance cover and replaces the internal harmonic projection by a finite-support compact-cohomology contraction. [gcd-two-vanishing.md](gcd-two-vanishing.md) assembles the resulting proposed actual-metric proof from the local physical chart package. The projection symmetry below is used exactly; a global QFB compactification is not an input to that later argument.
+
 Research date: 2026-11-15. This note develops a second analytic route for \(\gcd(k,p)=2\). Its model statements are proved below. Applying them to the actual monopole end requires the uniform transition geometry isolated in [the geometry note](geometry.md) and [the transition note](transition.md). No unconditional charge-four vanishing theorem is claimed.
 
 ## Mechanism

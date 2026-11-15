@@ -1,5 +1,7 @@
 # Channel energy and positive-weight gain
 
+Sixth-batch continuation: [channel-hardy.md](channel-hardy.md) derives the genuine lower-channel Hardy inequality, its weighted strip, a compact-core bootstrap, and an energy-adapted collision partition. It addresses the distinction between the two radial estimates retained below. Applying the resulting induction to the actual metric still requires the stated uniform operator or quadratic-form comparison on hierarchical charts.
+
 ## Status
 
 This note gives an elementary alternative to the mixed-parametrix route. It proves four useful estimates: exponential localization of a primitive kernel from a bounded end contraction, exponentially accurate projection on a truncated fiber, a finite-channel radial coercivity estimate, and a direct implication from exterior scale coercivity to positive-weight gain.
