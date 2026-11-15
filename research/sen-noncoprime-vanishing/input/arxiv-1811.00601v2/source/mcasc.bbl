@@ -1,0 +1,137 @@
+\begin{thebibliography}{10}
+
+\bibitem{sigpack}
+{\sc Albin, P., Leichtnam, E., Mazzeo, R., and Piazza, P.}
+\newblock The signature package on {W}itt spaces.
+\newblock {\em Ann. Sci. \'Ec. Norm. Sup\'er. (4) 45}, 2 (2012), 241--310.
+
+\bibitem{gpaction}
+{\sc Albin, P., and Melrose, R.}
+\newblock Resolution of smooth group actions.
+\newblock In {\em Spectral theory and geometric analysis}, vol.~535 of {\em
+  Contemp. Math.} Amer. Math. Soc., Providence, RI, 2011, pp.~1--26.
+
+\bibitem{AH}
+{\sc Atiyah, M., and Hitchin, N.}
+\newblock {\em {The geometry and dynamics of magnetic monopoles}}.
+\newblock Princeton University Press Princeton, NJ, 1988.
+
+\bibitem{B_future}
+{\sc Bielawski, R.}
+\newblock Asymptotics of monopole metrics revisited.
+\newblock In preparation.
+
+\bibitem{bielawski1995}
+{\sc Bielawski, R.}
+\newblock {Asymptotic behaviour of SU (2) monopole metrics}.
+\newblock {\em Journal f\"ur die Reine und Angewandte Mathematik 468\/} (1995),
+  139--165.
+
+\bibitem{RB_GM}
+{\sc Bielawski, R.}
+\newblock Monopoles and the {G}ibbons-{M}anton metric.
+\newblock {\em {C}ommun. {M}ath. {P}hys. 194}, 2 (1998), 297--321.
+
+\bibitem{bielawski2008}
+{\sc Bielawski, R.}
+\newblock Monopoles and clusters.
+\newblock {\em {C}ommun. {M}ath. {P}hys. 284}, 3 (2008), 675--712.
+
+\bibitem{qac}
+{\sc Conlon, R., Degeratu, A., and Rochon, F.}
+\newblock Quasi-asymptotically conical calabi--yau manifolds.
+\newblock arXiv:1611.04410, 2016.
+
+\bibitem{fibcorn}
+{\sc Debord, C., Lescure, J.-M., and Rochon, F.}
+\newblock Pseudodifferential operators on manifolds with fibred corners.
+\newblock {\em Ann. Inst. Fourier (Grenoble) 65}, 4 (2015), 1799--1880.
+
+\bibitem{Anda-Rafe}
+{\sc Degeratu, A., and Mazzeo, R.}
+\newblock Fredholm theory for elliptic operators on quasi-asymptotically
+  conical spaces.
+\newblock {\em Proc. London Math. Soc. 3}, 116 (2018), 1112--1160.
+
+\bibitem{skd1984}
+{\sc Donaldson, S.}
+\newblock Nahm's equations and the classification of monopoles.
+\newblock {\em {C}ommun. {M}ath. {P}hys. 96}, 3 (1984), 387--407.
+
+\bibitem{gibbons1995}
+{\sc Gibbons, G., and Manton, N.}
+\newblock The moduli space metric for well-separated bps monopoles.
+\newblock {\em Physics Letters B 356}, 1 (1995), 32--38.
+
+\bibitem{HHM}
+{\sc Hausel, T., Hunsicker, E., and Mazzeo, R.}
+\newblock Hodge cohomology of gravitational instantons.
+\newblock {\em Duke Math. J. 122}, 3 (2004), 485--548.
+
+\bibitem{JT}
+{\sc Jaffe, A., and Taubes, C.}
+\newblock {\em {Vortices and monopoles: structure of static gauge theories}}.
+\newblock Birkhauser, Boston, 1980.
+
+\bibitem{kottke_mbcat}
+{\sc Kottke, C.}
+\newblock Functorial compactification of linear spaces.
+\newblock {\em Proceedings of the AMS}, to appear, arXiv:1712.03902, 2017.
+
+\bibitem{KS}
+{\sc Kottke, C., and Singer, M.}
+\newblock {Partial compactification of monopoles}.
+\newblock arXiv:1512.02979, 2015.
+
+\bibitem{MM_FB}
+{\sc Mazzeo, R., and Melrose, R.~B.}
+\newblock Pseudodifferential operators on manifolds with fibred boundaries.
+\newblock {\em Asian J. Math. 2}, 4 (1998), 833--866.
+\newblock Mikio Sato: a great Japanese mathematician of the twentieth century.
+
+\bibitem{CCN}
+{\sc Melrose, R.}
+\newblock {Calculus of conormal distributions on manifolds with corners}.
+\newblock {\em International Mathematics Research Notices 1992}, 3 (1992),
+  51--61.
+
+\bibitem{daomwc}
+{\sc Melrose, R.}
+\newblock {Differential analysis on manifolds with corners}.
+\newblock available at \url{http://www-math.mit.edu/~rbm/book.html}, 1996.
+
+\bibitem{MZ17}
+{\sc Melrose, R.~B., and Zhu, X.}
+\newblock Boundary {{Behaviour}} of {{Weil}}-{{Petersson}} and {{Fibre
+  Metrics}} for {{Riemann Moduli Spaces}}.
+\newblock {\em International Mathematics Research Notices 2017\/} (2017),
+  1--54.
+
+\bibitem{MZ18}
+{\sc Melrose, R.~B., and Zhu, X.}
+\newblock Resolution of the {{Canonical Fiber Metrics}} for a {{Lefschetz
+  Fibration}}.
+\newblock {\em J. Diff. Geom. 108\/} (2018), 295--317.
+
+\bibitem{SS}
+{\sc Segal, G., and Selby, A.}
+\newblock The cohomology of the space of magnetic monopoles.
+\newblock {\em {C}ommun. {M}ath. {P}hys. 177}, 3 (1996), 775--787.
+
+\bibitem{sen1994strong}
+{\sc Sen, A.}
+\newblock Strong-weak coupling duality in four-dimensional string theory.
+\newblock {\em International Journal of Modern Physics A 9}, 21 (1994),
+  3707--3750.
+
+\bibitem{taubesminmax}
+{\sc Taubes, C.~H.}
+\newblock Min-max theory for the {Y}ang-{M}ills-{H}iggs equations.
+\newblock {\em {C}ommun. {M}ath. {P}hys. 97}, 4 (1985), 473--540.
+
+\bibitem{vasymb}
+{\sc Vasy, A.}
+\newblock Propagation of singularities in many-body scattering.
+\newblock {\em Ann. Sci. \'Ec. Norm. Sup\'er. (4) 34}, 3 (2001), 313--402.
+
+\end{thebibliography}

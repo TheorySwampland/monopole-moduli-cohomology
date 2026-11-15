@@ -1,0 +1,224 @@
+\def\cprime{$'$}
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{AG}
+P.~Albin and J.~Gell-Redman, \emph{The index formula for families of {D}irac
+  type operators on pseudomanifolds}, J. Differential Geom. \textbf{125}
+  (2023), no.~2, 207--343. \MR{4649388}
+
+\bibitem{ALMP2012}
+P.~Albin, \'{E}. Leichtnam, R.~Mazzeo, and P.~Piazza, \emph{The signature
+  package on {W}itt spaces}, Ann. Sci. \'{E}c. Norm. Sup\'{e}r. (4) \textbf{45}
+  (2012), no.~2, 241--310. \MR{2977620}
+
+\bibitem{AM2011}
+P.~Albin and R.~Melrose, \emph{Resolution of smooth group actions}, Spectral
+  theory and geometric analysis, Contemp. Math., vol. 535, Amer. Math. Soc.,
+  Providence, RI, 2011, pp.~1--26. \MR{2560748}
+
+\bibitem{ALN04}
+B.~Ammann, R.~Lauter, and V.~Nistor, \emph{On the geometry of {R}iemannian
+  manifolds with a {L}ie structure at infinity}, Internat. J. Math. (2004),
+  161--193.
+
+\bibitem{ALN2007}
+B.~Ammann, R.~Lauter, and V.~Nistor, \emph{Pseudodifferential operators on
+  manifolds with {L}ie structure at infinity}, Annals of Mathematics
+  \textbf{165} (2007), 717--747.
+
+\bibitem{Anderson}
+Michael~T. Anderson, \emph{{$L^2$} harmonic forms on complete {R}iemannian
+  manifolds}, Geometry and analysis on manifolds ({K}atata/{K}yoto, 1987),
+  Lecture Notes in Math., vol. 1339, Springer, Berlin, 1988, pp.~1--19.
+  \MR{961469}
+
+\bibitem{Atiyah-Hitchin}
+Michael Atiyah and Nigel Hitchin, \emph{The geometry and dynamics of magnetic
+  monopoles}, M. B. Porter Lectures, Princeton University Press, Princeton, NJ,
+  1988. \MR{934202}
+
+\bibitem{Batyrev}
+Victor~V. Batyrev, \emph{Non-{A}rchimedean integrals and stringy {E}uler
+  numbers of log-terminal pairs}, J. Eur. Math. Soc. (JEMS) \textbf{1} (1999),
+  no.~1, 5--33. \MR{1677693}
+
+\bibitem{Bott-Tu}
+R.~Bott and L.W. Tu, \emph{Differential forms in algebraic topology},
+  Springer-Verlag, New York, 1982.
+
+\bibitem{Bui}
+Quang-Tu Bui, \emph{Injectivity radius of manifolds with a {L}ie structure at
+  infinity}, preprint, arXiv:2010.02764.
+
+\bibitem{Carron2011}
+G.~Carron, \emph{On the quasi-asymptotically locally {E}uclidean geometry of
+  {N}akajima's metric}, J. Inst. Math. Jussieu \textbf{10} (2011), no.~1,
+  119--147. \MR{2749573}
+
+\bibitem{Carron2011b}
+Gilles Carron, \emph{Cohomologie {$L^2$} des vari\'{e}t\'{e}s {QALE}}, J. Reine
+  Angew. Math. \textbf{655} (2011), 1--59. \MR{2806104}
+
+\bibitem{CDR}
+Ronan Conlon, Anda Degeratu, and Fr\'{e}d\'{e}ric Rochon,
+  \emph{Quasi-asymptotically conical {C}alabi-{Y}au manifolds}, Geom. Topol.
+  \textbf{23} (2019), no.~1, 29--100, With an appendix by Conlon, Rochon and
+  Lars Sektnan. \MR{3921316}
+
+\bibitem{deRham}
+Georges de~Rham, \emph{Vari\'et\'es diff\'erentiables. {F}ormes, courants,
+  formes harmoniques}, Hermann, Paris, 1973, Troisi{\`e}me {\'e}dition revue et
+  augment{\'e}e, Publications de l'Institut de Math{\'e}matique de
+  l'Universit{\'e} de Nancago, III, Actualit{\'e}s Scientifiques et
+  Industrielles, No. 1222b. \MR{0346830 (49 \#11552)}
+
+\bibitem{DLR}
+C.~Debord, J.-M. Lescure, and F.~Rochon, \emph{Pseudodifferential operators on
+  manifolds with fibred corners}, Ann. Inst. Fourier \textbf{65} (2015), no.~4,
+  1799--1880.
+
+\bibitem{DM2018}
+Anda Degeratu and Rafe Mazzeo, \emph{Fredholm theory for elliptic operators on
+  quasi-asymptotically conical spaces}, Proc. Lond. Math. Soc. (3) \textbf{116}
+  (2018), no.~5, 1112--1160. \MR{3805053}
+
+\bibitem{Denef-Loeser}
+J.~Denef and F.~Loeser, \emph{Motivic integration and the {G}rothendieck group
+  of pseudo-finite fields}, Proceedings of the {I}nternational {C}ongress of
+  {M}athematicians, {V}ol. {II} ({B}eijing, 2002), Higher Ed. Press, Beijing,
+  2002, pp.~13--23. \MR{1957016}
+
+\bibitem{Dumas-Neitzke}
+David Dumas and Andrew Neitzke, \emph{Asymptotics of {H}itchin's metric on the
+  {H}itchin section}, Comm. Math. Phys. \textbf{367} (2019), no.~1, 127--150.
+  \MR{3933406}
+
+\bibitem{Frederickson}
+Laura Fredrickson, \emph{Exponential decay for the asymptotic geometry of the
+  {H}itchin metric}, Comm. Math. Phys. \textbf{375} (2020), no.~2, 1393--1426.
+  \MR{4083884}
+
+\bibitem{FKS}
+K.~Fritzsch, C.~Kottke, and M.~Singer, \emph{Monopoles and the {S}en
+  conjecture}, arXiv:1811.00601, 2018.
+
+\bibitem{Grieser}
+D.~Grieser, \emph{Scales, blow-up and quasi-mode construction}, Contemp. Math.,
+  AMS \textbf{700} (2017), 207--266, in geometric and computational spectral
+  theory.
+
+\bibitem{Hausel}
+T.~Hausel, \emph{Vanishing of intersection numbers on the moduli space of
+  {H}iggs bundles}, Adv. Theor. Math. Phys. \textbf{2} (1998), 1011--1040.
+
+\bibitem{HHM2004}
+T.~Hausel, E.~Hunsicker, and R.~Mazzeo, \emph{Hodge cohomology of gravitational
+  instantons}, Duke Math. J. \textbf{122} (2004), no.~3, 485--548.
+
+\bibitem{HKLR1987}
+N.~J. Hitchin, A.~Karlhede, U.~Lindstr\"{o}m, and M.~Ro\v{c}ek,
+  \emph{Hyper-{K}\"{a}hler metrics and supersymmetry}, Comm. Math. Phys.
+  \textbf{108} (1987), no.~4, 535--589. \MR{877637}
+
+\bibitem{Hitchin}
+Nigel Hitchin, \emph{{$L^2$}-cohomology of hyperk\"{a}hler quotients}, Comm.
+  Math. Phys. \textbf{211} (2000), no.~1, 153--165. \MR{1757010}
+
+\bibitem{HR}
+Eug\'enie Hunsicker and Fr\'ed\'eric Rochon, \emph{Weighted {H}odge cohomology
+  of iterated fibred cusp metrics}, Ann. Math. Qu\'e. \textbf{39} (2015),
+  no.~2, 177--184. \MR{3418803}
+
+\bibitem{Ito-Reid}
+Yukari Ito and Miles Reid, \emph{The {M}c{K}ay correspondence for finite
+  subgroups of {${\rm SL}(3,\bold C)$}}, Higher-dimensional complex varieties
+  ({T}rento, 1994), de Gruyter, Berlin, 1996, pp.~221--240. \MR{1463181}
+
+\bibitem{Joyce}
+D.~D. Joyce, \emph{Compact manifolds with special holonomy}, Oxford
+  Mathematical Monographs, Oxford University Press, Oxford, 2000. \MR{1787733
+  (2001k:53093)}
+
+\bibitem{KR1}
+C.~Kottke and F.~Rochon, \emph{Quasi-fibered boundary pseudodifferential
+  operators}, arXiv:2103.16650.
+
+\bibitem{KR3}
+\bysame, \emph{Products of manifolds with fibered corners}, Ann. Global Anal.
+  Geom. \textbf{64} (2023), no.~2, 9. \MR{4624070}
+
+\bibitem{KS}
+C.~Kottke and M.~Singer, \emph{Partial compactification of monopoles and metric
+  asymptotics}, Mem. Amer. Math. Soc. \textbf{280} (2022), no.~1383, vii+110.
+  \MR{4493580}
+
+\bibitem{MazzeoEdge}
+R.~Mazzeo, \emph{Elliptic theory of differential edge operators. {I}}, Comm.
+  Partial Differential Equations \textbf{16} (1991), no.~10, 1615--1664.
+
+\bibitem{Mazzeo-MelrosePhi}
+R.~Mazzeo and R.~B. Melrose, \emph{Pseudodifferential operators on manifolds
+  with fibred boundaries}, Asian J. Math. \textbf{2} (1999), no.~4, 833--866.
+
+\bibitem{MSWW2017}
+R.~Mazzeo, J.~Swoboda, H.~Weiss, and F.~Witt, \emph{Asymptotic geometry of the
+  {H}itchin metric}, Comm. Math. Phys. \textbf{367} (2019), no.~1, 151--191.
+
+\bibitem{MelroseMWC}
+R.~B. Melrose, \emph{Differential analysis on manifolds with corners},
+  available at \texttt{http://www-math.mit.edu/~rbm/book.html}.
+
+\bibitem{Melrose_CIRM}
+\bysame, \emph{Planar {H}ilbert scheme and {L}2 cohomology}, talk at the
+  conference ``{A}nalysis, {G}eometry and {T}opology of {S}tratified {S}paces''
+  at the {CIRM} in {J}une 2016,
+  \texttt{https://www.cirm-math.fr/ProgWeebly/Renc1422/Melrose.pdf}.
+
+\bibitem{Melrose1992}
+\bysame, \emph{Calculus of conormal distributions on manifolds with corners},
+  Int. Math. Res. Not. (1992), no.~3, 51--61.
+
+\bibitem{MelroseAPS}
+\bysame, \emph{The {A}tiyah-{P}atodi-{S}inger index theorem}, A. K. Peters,
+  Wellesley, Massachusetts, 1993.
+
+\bibitem{MelroseGST}
+\bysame, \emph{Geometric scattering theory}, Cambridge University Press,
+  Cambridge, 1995.
+
+\bibitem{Nakajima}
+H.~Nakajima, \emph{Lectures on {H}ilbert schemes of points on surfaces},
+  University Lecture Series, vol.~18, American Mathematical Society,
+  Providence, RI, 1999. \MR{1711344}
+
+\bibitem{Segal-Selby}
+Graeme Segal and Alex Selby, \emph{The cohomology of the space of magnetic
+  monopoles}, Comm. Math. Phys. \textbf{177} (1996), no.~3, 775--787.
+  \MR{1385085}
+
+\bibitem{Sen}
+A.~Sen, \emph{Dyon-monopole bound states, self-dual harmonic forms on the
+  multi-monopole moduli space, and {$\SL(2,\bbZ)$} invariance in string
+  theory}, Phys. Lett. B \textbf{329} (1994), 217--221.
+
+\bibitem{Vafa-Witten}
+C.~Vafa and E.~Witten, \emph{A strong coupling test of {S}-duality}, Nuclear
+  Phys B \textbf{431} (1994), 3--77.
+
+\bibitem{Vaillant}
+B.~Vaillant, \emph{Index and spectral theory for manifolds with generalized
+  fibred cusp}, Ph.D. dissertation, Bonner Math. Schriften 344, Univ. Bonn.,
+  Mathematisches Institut, Bonn, math.DG/0102072 (2001).
+
+\bibitem{Zucker}
+Steven Zucker, \emph{{$L_{2}$} cohomology of warped products and arithmetic
+  groups}, Invent. Math. \textbf{70} (1982/83), no.~2, 169--218.
+
+\end{thebibliography}
