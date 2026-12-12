@@ -4,7 +4,7 @@ The local calculation of Kottke and Rochon \cite[Theorem~3.9]{KR} uses a radial 
 
 \subsection{The two radial variables}
 
-Let $F$ be the interior of the fiber, of dimension $f$, and put $h=w^{2}g_{F}$, where $w$ is its inverse radius. Assume that $a=\dd\log w$ has bounded $h$-norm. On a bounded open angular box $U$ consider the model
+Let $F$ be the interior of the fibre, of dimension $f$, and put $h=w^{2}g_{F}$, where $w$ is its inverse radius. Assume that $a=\dd\log w$ has bounded $h$-norm. On a bounded open angular box $U$ consider the model
 \begin{equation}\label{cone:model}
 \begin{aligned}
 \cV&=\{(y,v,z)\in U\times(0,\infty)\times F\mid 0<v<\delta w(z)\},\\
@@ -96,7 +96,7 @@ If $j-1<J\leq j$, the ordinary class of $A_{0}$ must vanish. Pair it with any co
 
 If $j-1>J$, put $P(s)=-\int_{s}^{\infty}B(r)\,\dd r$. The second integral estimate gives square integrability in degree $j-1$. By \eqref{cone:norm}, $e^{(j-1-J)s}A$ is square integrable in $E^{j}$ as well. The distribution $A-\dd_{F}P$ is independent of $s$ by \eqref{cone:closed}. Its pairing with each compactly supported test form lies in $L^{2}(e^{2(j-1-J)s}\dd s)$ and hence is zero. Thus $\dd P=\omega$.
 
-It remains to consider $j=J+1$. Formula \eqref{cone:norm} now controls $B$ and $e^{s}(A+a\wedge B)$ in unweighted $L^{2}$ in $s$, and hence also controls $A$ in $L^{2}(\dd s,E^{j})$. We construct the part of a bounded fiber homotopy needed in these two degrees.
+It remains to consider $j=J+1$. Formula \eqref{cone:norm} now controls $B$ and $e^{s}(A+a\wedge B)$ in unweighted $L^{2}$ in $s$, and hence also controls $A$ in $L^{2}(\dd s,E^{j})$. We construct the part of a bounded fibre homotopy needed in these two degrees.
 
 Let $Z^{i}=\ker\dd_{F}$ and $M^{i}=\im\dd_{F}$ in degree $i$. For $i=J,J+1$, the range $M^{i}$ is closed. Indeed, adjoining finitely many representatives of a basis of the unreduced cohomology to $\dd_{F}$ gives a bounded surjection from the preceding graph domain direct sum a finite dimensional space onto $Z^{i}$. The finite dimensional coordinates are unique, so the open mapping theorem makes them continuous on $Z^{i}$. Their common kernel is $M^{i}$.
 
@@ -124,7 +124,7 @@ This lies in the degree $J$ cone space, since \eqref{cone:norm} only requires it
 \begin{equation}\label{cone:homotopy}
  \omega-\dd P_{0}=\dd s\wedge\Pi_{J}B .
 \end{equation}
-To justify the fiber identities, convolve $A,B$ in $s$ on any relatively compact subinterval. The smoothed $B$ lies in the fiber graph domain by \eqref{cone:closed}, and the resulting identities pass to distributions by boundedness of $K_{i},\Pi_{i}$ on $E^{i}$. This avoids a separate domain assumption on $\dd_{F}B$.
+To justify the fibre identities, convolve $A,B$ in $s$ on any relatively compact subinterval. The smoothed $B$ lies in the fibre graph domain by \eqref{cone:closed}, and the resulting identities pass to distributions by boundedness of $K_{i},\Pi_{i}$ on $E^{i}$. This avoids a separate domain assumption on $\dd_{F}B$.
 
 Write $\Pi_{J}B=\sum_{l}\alpha_{l}(s)\phi_{J,l}$, with $\alpha_{l}\in L^{2}(\dd s)$, and take $G_{l}'=\alpha_{l}$ after extension by zero to the left. The right hand side of \eqref{cone:homotopy} need not have finite cone norm in the $s$ coordinate. On each support of $\phi_{J,l}$ the difference $R-s$ is bounded. By \eqref{cone:shift}, the form
 \[
@@ -143,7 +143,7 @@ For injectivity we give a test that will also identify the transition maps. Rest
  T_{\psi}(\omega)(R)=
  \int_{U}\left(\int_{F} B_{R}(y,z)\wedge\psi(z)\right)\dd\mu(y).
 \end{equation}
-Only a compact part of $F$ is needed. This function belongs to $L^{2}$ by \eqref{cone:norm}. If $\omega=\dd\eta$ with a graph primitive, the test equals the $R$ derivative of the same pairing with the purely fiber component of $\eta$ at fixed $R$. The term differentiated in the fiber pairs to zero. The pairing with $\eta$ lies in $L^{2}$ by the degree $J$ norm, hence in $H^{1}$. Thus \eqref{cone:test} descends to $\cD$. Taking $\psi=\psi_{J,l}$ recovers precisely $[\alpha_{l}]$ on the displayed representatives, proving injectivity. The formulas for the representatives and restriction to tails also give the asserted compatibility under shrinking.
+Only a compact part of $F$ is needed. This function belongs to $L^{2}$ by \eqref{cone:norm}. If $\omega=\dd\eta$ with a graph primitive, the test equals the $R$ derivative of the same pairing with the purely fibre component of $\eta$ at fixed $R$. The term differentiated in the fibre pairs to zero. The pairing with $\eta$ lies in $L^{2}$ by the degree $J$ norm, hence in $H^{1}$. Thus \eqref{cone:test} descends to $\cD$. Taking $\psi=\psi_{J,l}$ recovers precisely $[\alpha_{l}]$ on the displayed representatives, proving injectivity. The formulas for the representatives and restriction to tails also give the asserted compatibility under shrinking.
 \end{proof}
 
 \subsection{Change of collar}
@@ -153,15 +153,15 @@ In the comparison case of Lemma~\ref{cone:local} at $j=J+1$, the coefficient $\c
 \[
  \alpha(\tau)\,\dd\tau\wedge\eta,
 \]
-where $\tau$ is the other logarithmic radius and $\eta$ is the pullback of a closed smooth degree $J$ form. Assume that this pullback belongs to the cone complex, and on compact subsets of the angle and fiber variables that $\tau-R$ and the purely fiber components of $\eta$ are uniformly bounded on a tail. Then the transition on \eqref{cone:residue} is the identity on $\cD$ tensored with ordinary restriction in degree $J$.
+where $\tau$ is the other logarithmic radius and $\eta$ is the pullback of a closed smooth degree $J$ form. Assume that this pullback belongs to the cone complex, and on compact subsets of the angle and fibre variables that $\tau-R$ and the purely fibre components of $\eta$ are uniformly bounded on a tail. Then the transition on \eqref{cone:residue} is the identity on $\cD$ tensored with ordinary restriction in degree $J$.
 \end{lemma}
 
 \begin{proof}
-Fix a test \eqref{cone:test}, and denote by $\eta_{F}$ the purely fiber component at fixed $(R,y)$. The number
+Fix a test \eqref{cone:test}, and denote by $\eta_{F}$ the purely fibre component at fixed $(R,y)$. The number
 \[
  c_{\psi}=\int_{F}\eta_{F}(R,y,z)\wedge\psi(z)
 \]
-is independent of $R,y$ on a smaller connected box and a sufficiently far tail. Indeed, the derivatives of $\eta_{F}$ in these variables are fiber differentials by closedness, and $\psi$ is closed with compact support. This number is the ordinary restriction coefficient paired with $\psi$.
+is independent of $R,y$ on a smaller connected box and a sufficiently far tail. Indeed, the derivatives of $\eta_{F}$ in these variables are fibre differentials by closedness, and $\psi$ is closed with compact support. This number is the ordinary restriction coefficient paired with $\psi$.
 
 Let $G'=\alpha$. In distributions the representative is $\dd(G(\tau)\eta)$, an identity which uses only local integrability. Applying \eqref{cone:test} gives
 \[
@@ -173,5 +173,5 @@ where
  E(R)=\int_{U}\left(\int_{F}
  \bigl(G(\tau)-G(R)\bigr)\eta_{F}\wedge\psi\right)\dd\mu .
 \]
-The function $E$ lies in $L^{2}$ by \eqref{cone:shift} and the assumed bounds on the compact supports. Its derivative is in $L^{2}$ by the preceding identity, so it gives no contribution to $\cD$. Taking the basis of dual tests proves the lemma, including when the bounded radial shift depends on both angle and fiber. In particular no global primitive of $\alpha$ in $L^{2}$ was used.
+The function $E$ lies in $L^{2}$ by \eqref{cone:shift} and the assumed bounds on the compact supports. Its derivative is in $L^{2}$ by the preceding identity, so it gives no contribution to $\cD$. Taking the basis of dual tests proves the lemma, including when the bounded radial shift depends on both angle and fibre. In particular no global primitive of $\alpha$ in $L^{2}$ was used.
 \end{proof}

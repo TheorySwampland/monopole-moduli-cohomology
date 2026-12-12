@@ -1,0 +1,102 @@
+\section{An end built from open cluster charts}\label{sec:model}
+
+We construct the parameter space before mapping it to the charge-$k$ moduli space. This is needed because a list of bundles on the ideal faces does not prescribe how to insert a lower-charge configuration at positive radius. We use the many-body and phase geometry of \cite[\S\S\,2 and 4]{FKS}. The open charts and their equivalence relation below supply the part of the construction that we need. All spaces in this section retain the total framing circle.
+
+\subsection{Induction data}
+
+For each $a<k$ suppose we have already identified a model with $M_a$, together with an invariant height $h_a\ge1$ and the open charts described below beyond a retained threshold $\Lambda_a$. The height is smooth, proper and has bounded differential. The model metric in each retained chart is uniformly comparable to the sum of the weighted Euclidean metric on the centres and the child metrics coupled by the phase connections. This metric is also comparable to the actual moduli metric. The comparison constants here can depend on the models already chosen. For $a=1$ this just means the framing circle with $h_1=1$. A further induction property will be that every sequence going to infinite height has a subsequence represented in one chart with the children in a compact set and with minimum separation tending to infinity.
+
+Use a single parent, with a partition $\lambda$ into $n\ge2$ children of charges $a_i$. Give them labels temporarily. Let $c_i$ be their positions with $\sum_i a_i c_i=0$, and take $z_i\in M_{a_i}$ in local phase frames. Define
+\begin{equation}\label{model:admit}
+ \begin{aligned}
+ b_\lambda^2&=\sum_i h_{a_i}(z_i)^2,&
+ d_\lambda&=\min_{i\ne j}|c_i-c_j|,\\
+ h^2&=b_\lambda^2+\sum_i a_i|c_i|^2,&
+ U_\lambda&=\{d_\lambda>\Lambda b_\lambda\}.
+ \end{aligned}
+\end{equation}
+Here $\Lambda$ will be large compared with all earlier thresholds. For a grouping $\mu$ into two or more blocks $A$ set
+\begin{equation}\label{model:variance}
+ \begin{aligned}
+  K_A&=\sum_{i\in A}a_i,\qquad C_A=K_A^{-1}\sum_{i\in A}a_i c_i,\\
+  b_\mu^2&=b_\lambda^2+\sum_A\sum_{i\in A}a_i|c_i-C_A|^2,\qquad
+  d_\mu=\min_{A\ne B}|C_A-C_B|.
+ \end{aligned}
+\end{equation}
+The height is unchanged by grouping, since $h^2=b_\mu^2+\sum_A K_A|C_A|^2$. A strict grouping satisfies
+\begin{equation}\label{model:jump}
+ b_\mu^2\ge b_\lambda^2+\tfrac12 d_\lambda^2 .
+\end{equation}
+Indeed the variance of just one merged pair, minimized over its common centre, contributes at least $a_i a_j d_\lambda^2/(a_i+a_j)$. A second useful observation is that groupings with $d_\mu>A_0 b_\mu$ for $A_0>4$ form a chain. If $\mu$ and $\nu$ were incomparable, two children in one $\nu$-block would belong to different $\mu$-blocks. The triangle inequality would give $d_\mu\le2b_\mu+2b_\nu$, and likewise for $d_\nu$, a contradiction. Both observations use the full within-group variance.
+
+\subsection{Phase bundles at positive radius}
+
+Parallel transport along different sequences of grouping maps need not agree, because the Dirac connection has curvature. We construct direction maps for which grouping is an equality before any such transport. Write $n_{ij}=(c_i-c_j)/|c_i-c_j|$ and let $\mathcal P$ be the unit pair line of Section~\ref{phase:bundle}. We will use
+\begin{equation}\label{model:line}
+    P_i^\lambda=\bigotimes_{j\ne i}
+       \big((N_{ij}^\lambda)^*\mathcal P\big)^{\otimes a_j}
+\end{equation}
+in place of the same expression with $n_{ij}$. The following construction involves only positions, charges and height numbers, with no dependence on any choice of phase.
+
+\begin{lemma}
+[Compatible directions]
+\label{model:directions}
+For any fixed upper charge the smooth $N^\lambda_{ij}$ may be chosen for all distinct centres and all positive height numbers, equivariantly under relabelling, with $N^\lambda_{ji}=-N^\lambda_{ij}$ and $|N^\lambda_{ij}-n_{ij}|<1/10$. Their derivatives in the positions and height numbers are bounded by $C/d_\lambda$. Whenever the grouping $\mu$ is admissible, i.e.\ $d_\mu>\Lambda b_\mu$, then
+\begin{equation}\label{model:direction}
+ N^\lambda_{ij}=
+ \begin{cases}
+   N^\mu_{AB}, & i\in A,\ j\in B,\ A\ne B,\\
+   N^{\lambda|A}_{ij}, & i,j\in A.
+ \end{cases}
+\end{equation}
+The first line is evaluated with the grouped positions and individual group heights from \eqref{model:variance}. The second uses positions relative to $C_A$.
+\end{lemma}
+
+\begin{proof}
+Induct in lexicographic order on $(k,n)$. Choose auxiliary numbers $A_{k,n}$, each more than twice every preceding one, with the first sufficiently large. We shall require $\Lambda/2>\max_{n\le k}A_{k,n}$ at the present charge. For each strict grouping $\mu$ take the product $\chi_\mu$ of smooth cutoffs in $|C_A-C_B|/b_\mu$ over its distinct pairs, zero up to $A_{k,n}/2$ and one from $A_{k,n}$ onwards. On $\chi_\mu>0$ the right side of \eqref{model:direction} has already been defined. It uses fewer children in the first case and smaller charge in the second.
+
+We arrange \eqref{model:direction} already when $d_\mu\ge A_{k,n} b_\mu$. If two cutoffs are positive the groupings are comparable. Suppose $\mu$ is finer than $\nu$. In the $\mu$ array the prescription for $\nu$ holds fully by the smaller threshold there. Inside any $\nu$-block $P$ the prescription for $\mu|P$ also holds fully whenever it is a proper grouping with at least two blocks, since $d_{\mu|P}\ge d_\mu$ and $b_{\mu|P}\le b_\mu$. For a pair across two $\nu$-blocks use the first observation. For a pair in one $\nu$-block use the second, distinguishing whether the two labels lie in the same $\mu$-block. A trivial restriction gives the same formula without a grouping. Thus the prescriptions agree wherever both are active.
+
+Let $P_{ij}$ denote this common candidate on the union of the positive regions. With $\chi_*=1-\prod_\mu(1-\chi_\mu)$, normalize the vector $(1-\chi_*)n_{ij}+\chi_*P_{ij}$ to length one, taking $n_{ij}$ outside the union. This is smooth. For example, expand the product in a fixed order and use the relevant candidate with each factor $\chi_\mu$ to extend the weighted sum smoothly over the edges. A cross-group unit direction changes by at most $C b_\mu/d_\mu$ on passage to the grouped vector, and an internal true direction is unchanged. Since the induction is finite, taking the first auxiliary number large makes the deviation after normalization less than $1/10$ at every step. This also proves the symmetries by construction.
+
+All barycentres and group heights have bounded derivatives in the original variables by the weighted norm formula. On an active cutoff the derivative of the candidate is bounded by $C/d_\lambda$ by induction, using \eqref{model:jump} for cross pairs. The cutoff derivatives are bounded by $C/b_\mu\le C'/d_\lambda$, since a differentiated ratio is in its transition interval. This proves the derivative assertion.
+\end{proof}
+
+In \eqref{model:admit} the framed parameters are now balanced against the unit circles of \eqref{model:line}, as in Section~\ref{phase:bundle}. Equivalently, first form the bundle at fixed heights and then impose that the height numbers equal the invariant heights of the entries. The smooth identification by short-arc transport $N^\lambda_{ij}\to n_{ij}$ makes this an ordinary smooth bundle over the positions with fibre $\prod_i M_{a_i}$. On a grouping overlap there is an exact identity of circle bundles with connection
+\begin{equation}\label{model:tensor}
+ P_i^\lambda=P_i^{\lambda|A}\otimes P_A^\mu\qquad(i\in A).
+\end{equation}
+For a singleton the first line bundle on the right is trivial. Indeed every $j$ outside $A$ contributes the same grouped direction for its block $B$, with total exponent $\sum_{j\in B}a_j=K_B$. This is a formula for a single framing circle. The exponent $K_AK_B$ belongs to the total phase after taking the $K_A$th power. By realizing the tensor products as products of unit vectors modulo the kernel of multiplication, every iterated identification in \eqref{model:tensor} is the same quotient of the same labelled product.
+
+\subsection{The open quotient}
+
+\begin{lemma}
+[The end before attachment]
+\label{model:end}
+For $\Lambda$ sufficiently large the charts $U_\lambda$ glue by grouping to a smooth Hausdorff manifold with a free framing circle. Its sufficiently high closed bands are compact. Each chart embeds after the permutations of children of equal charge. At a point all representations form a chain up to these permutations, and the escape property in the induction data holds. A model metric can be chosen uniformly comparable to the indicated chart metrics, with bounded $|\dd h|$.
+\end{lemma}
+
+\begin{proof}
+Choose $\Lambda/2$ larger than the earlier retained thresholds and the auxiliary numbers in Lemma~\ref{model:directions}, and greater than $10$. Work first at threshold $\Lambda$, then use $\Lambda/2$ as a buffer. For a strict grouping $\mu$ also satisfying $d_\mu>\Lambda b_\mu$ insert the tuple on each $A$ with $|A|>1$ in the already retained charge-$K_A$ chart with centres $c_i-C_A$. This insertion is defined because
+\[
+ d_{\lambda|A}\ge d_\lambda>\Lambda b_\lambda
+                    \ge\Lambda_{K_A} b_{\lambda|A}.
+\]
+For a singleton use the entry itself. The grouped parameters are exactly those of \eqref{model:variance} by the induction hypothesis. By \eqref{model:tensor}, changing an outer frame acts diagonally on all its children, so equivariance at lower charge makes insertion well defined. Locally this is a diffeomorphism onto an open subset, with inverse obtained from the lower chart inverses and addition of centres. The permutations used in passing to local coordinates act freely because distinct labelled children have distinct centres.
+
+We verify that the equivalence relation generated by these maps gives exactly the stated overlaps. First, two maps out of a given fine chart at one point have comparable groupings. Grouping first to the finer and then to the coarser one is defined: at every intermediate insertion the minimum distance is at least the one for that intermediate array and the internal height is at most its $b$. The two composites coincide by \eqref{model:variance}, \eqref{model:tensor} and the lower chart identities. If two successive maps both group, the direct grouping likewise exists and agrees.
+
+Next consider a point described by a diagram $\lambda\to\mu\leftarrow\nu$. Order the $\mu$-blocks once and choose frames of their common phase factors. In each such block the two descriptions are either the point of the child space itself or descriptions in retained lower charts. By induction they are comparable within that block. Use the finer one in each block to make an array $\omega$ of all the children so obtained. Its height number satisfies $b_\omega\le\min(b_\lambda,b_\nu)$. Distances within a $\mu$-block exceed $\Lambda b_\omega$ since they come from one of the two descriptions. Distances across $\mu$-blocks are at least $d_\mu-2b_\mu$. If there is any strict subdivision, some pair in a subdivided block is more than $\Lambda b_\omega$ apart, so $b_\mu\ge\Lambda b_\omega/\sqrt2$ by the variance bound. Thus the cross distances too exceed $\Lambda b_\omega$. If there is no subdivision there is nothing to prove.
+
+Consequently $\omega$ is admissible and maps to both $\lambda$ and $\nu$ with their given data. This follows first in the chosen frames from lower-charge compatibility, and then before the choice of frames by \eqref{model:tensor}. The first case now makes $\lambda$ and $\nu$ comparable. Together the two cases reduce any zigzag to one direct transition up to relabelling. In particular there is no new self-identification of a chart. Equal-size groupings of a labelled array coincide if both are admissible, by the chain property.
+
+In the product of two charts each transition graph is relatively closed. For a convergent pair remaining in the charts, continuity of the centres and heights implies that the limiting grouped tuple still satisfies the strict inequality of the target chart. The lower insertions remain in their domains by the strict source inequality. Continuity in local frames proves the claim. There are only finitely many choices of groupings and permutations. The resulting equivalence relation is closed and the quotient map is open, proving Hausdorffness. The charts give the smooth structure and second countability. The diagonal action is free since it fixes positions, so could not use a nonidentity permutation to fix a point, and is free on each child.
+
+For the escape assertion take a subsequence in one chart with $h\to\infty$, on which each child height is bounded or tends to infinity. If a child escapes, expand every escaping child using the lower escape assertion. The new terminal data lie in compact sets. The new within-child distances tend to infinity and the cross distances are at least $d_\lambda-2b_\lambda\to\infty$. The resulting finer chart is admissible eventually and maps to the given one. If all child heights are bounded, pass to a subsequence on which each distance is bounded or tends to infinity. Group children at bounded distance. There must be at least two groups since $h\to\infty$. Their child data after insertion lie in a compact subset of the lower spaces. Indeed positions within a group are bounded, the original data range over compact sets, and even on the closure the strict lower thresholds hold because of the margin in $\Lambda$. Distances of the groups tend to infinity. This proves the assertion also in the chart system with threshold $\Lambda/2$.
+
+The space at threshold $\Lambda$ embeds openly in the one at $\Lambda/2$ by the direct-transition description. The latter's sufficiently high part is contained in the former by the escape assertion. Each finite closed height band of the smaller space has compact closure in the larger, by taking limits in the finite list of charts using properness of the lower heights and compactness of the circle fibres. These two observations prove compactness of all sufficiently high closed bands. Varying positions by common dilation gives $\dd h\ne0$ in every chart.
+
+For the metric take the sum of $\sum_i a_i|\dd c_i|^2$ and the child metrics, measuring child velocities in local frames with their phase connections from \eqref{model:line}. Equivalently add the connection value times the child circle generator to the coordinate velocity. These connections depend only on the positions and the invariant heights, so this is a positive metric. On grouping overlaps the centre terms split orthogonally by the differential version of \eqref{model:variance}. The phase corrections add exactly by \eqref{model:tensor}. The lower metric comparison applies also to a velocity with a diagonal generator added, by equivariance. Hence the chart metrics are uniformly equivalent on all overlaps. A smooth invariant partition of unity gives the asserted metric. The differential of $h$ is bounded in each chart by \eqref{model:admit} and the lower height estimates since the added phase vectors annihilate the heights.
+\end{proof}
+
+For later use, the transport $N^\lambda_{ij}\to n_{ij}$ in the short geodesic of the sphere is made only once when mapping a chart to physical inputs. It respects relabelling and has derivative $O(1/d_\lambda)$ in positions and heights, by Lemma~\ref{model:directions} and smoothness of transport near the diagonal. Thus local true angular gauges change the chart metric by a uniform equivalence. To check this last point, the possible shear is a phase velocity bounded by $C d_\lambda^{-1}(|\dot c|+|\dot h_{\mathrm{child}}|)$. The heights are phase invariant, so the same bound applies to the inverse change of frame.

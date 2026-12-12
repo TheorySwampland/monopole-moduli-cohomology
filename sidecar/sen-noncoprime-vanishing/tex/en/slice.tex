@@ -1,0 +1,156 @@
+\section{Uniform estimates on the framed solution space}\label{sec:slice}
+
+We now address the geometric input of Theorem~\ref{consequence:vanish}. The argument has three parts. We construct maps with values in the actual framed solution space, construct an abstract end from open cluster charts, and compare those maps on overlapping charts before taking a mean. We work at fixed total charge. Uniform estimates in this section will be used to compare two different descriptions of the same bounded group of clusters, even if that group is very large.
+
+\subsection{An inverse on physical space}
+
+All the norms until further notice are on $\R^3$. We distinguish a field $Q=(A,\Phi)$ from its framed class $[Q]$. Put
+\begin{equation}\label{slice:linear}
+ \begin{aligned}
+   E(Q)&=*F_A-\dd_A\Phi, & D_Q\xi&=(\dd_A\xi,[\Phi,\xi]),\\
+   L_Q&=\begin{pmatrix} *\dd_A&-\dd_A\\-\dd_A^*&0\end{pmatrix}
+             +\operatorname{ad}\Phi, &
+   \mathcal X_Q&=H^1_A,\qquad \mathcal Y=L^2\cap L^{6/5}.
+ \end{aligned}
+\end{equation}
+The two rows of $L_Q$ are $E'(Q)$ and $-D_Q^*$. We use the norm $\|b\|_{\mathcal X_Q}=\|b\|_2+\|\nabla_A b\|_2$ and sum norms on intersections. All Sobolev statements about pairs use the Euclidean connection on the form factor. Let $\mathcal E_Q$ be the completion of compactly supported smooth sections in the norm with square $\|\nabla_A u\|_2^2+\|[\Phi,u]\|_2^2$. The same notation is used for infinitesimal gauges. Throughout the estimates below assume
+\begin{equation}\label{slice:energy}
+ \|F_A\|_2+\|\nabla_A\Phi\|_2+\|\Phi\|_\infty\le M,\qquad
+ \|E(Q)\|_{3/2}\le\epsilon_0 .
+\end{equation}
+For exact unit mass monopoles $M$ can be chosen in terms of charge, by the energy identity and the maximum principle for $|\Phi|^2$. We use the standard identification of the framed tangent space with $\ker_{L^2} L_Q$ at an exact field, with its $L^2$ norm \cite[(1.4)--(1.7) and \S\,2.6]{KS}. See also \cite[Theorem~5.4.2]{Mend} for the framed manifold structure.
+
+\begin{lemma}
+[Right inverse and projection]
+\label{slice:inverse}
+For $\epsilon_0$ sufficiently small there is a right inverse $S_Q$ with image perpendicular to $\ker_{L^2}L_Q$ and
+\begin{equation}\label{slice:bound}
+ \|S_Q f\|_2\le C\|f\|_{6/5},\qquad
+ \|S_Q f\|_{\mathcal X_Q}\le C_M\|f\|_{\mathcal Y}.
+\end{equation}
+In a fixed bundle identification, the orthogonal projection $P_Q$ onto the kernel varies smoothly in operator norm under small $L^3$ changes of $Q$. Its derivatives on a fixed small ball are bounded independently of the locations of the monopoles.
+\end{lemma}
+
+\begin{proof}
+In the product $L_QL_Q^*$ the first derivatives of the variable coefficients combine to give a zeroth order term linear in $E$. More explicitly one obtains
+\begin{equation}\label{slice:weitzenbock}
+ L_Q L_Q^*=\nabla_A^*\nabla_A-(\operatorname{ad}\Phi)^2+C(E),
+ \qquad |C(E)u|\le C|E||u|.
+\end{equation}
+For example, on $(a,\varphi)$ the extra entries are $\sum_{j,l}\varepsilon_{ijl}[E_j,a_l]-[E_i,\varphi]$ and $\sum_i[E_i,a_i]$, by commuting covariant derivatives. This reduces to \cite[(2.49)]{KS} at a solution. Kato's inequality and the scalar Sobolev inequality give $\|u\|_6\le C\|\nabla_Au\|_2$. Thus $T_Q=L_Q^*:\mathcal E_Q\to L^2$ is bounded above and below, since the error in its squared norm is at most $C\epsilon_0\|\nabla_Au\|_2^2$. The equation
+\begin{equation}\label{slice:variational}
+  (T_Q u,T_Q w)_2=(f,w)\qquad(w\in\mathcal E_Q)
+\end{equation}
+has a unique solution by the coercive form theorem. Set $S_Q f=T_Qu$. Testing on compactly supported sections proves $L_Q S_Q f=f$. Approximation in $\mathcal E_Q$ gives orthogonality. This proves the first bound.
+
+In $L_Q^*L_Q$ the curvature term is bounded by $C(|F_A|+|\nabla_A\Phi|)$. Its quadratic form is bounded in absolute value by
+\[
+ C M\|b\|_4^2\le C M\|b\|_2^{1/2}\|\nabla_A b\|_2^{3/2}
+ \le \tfrac12\|\nabla_A b\|_2^2+C_M\|b\|_2^2.
+\]
+It follows that
+\begin{equation}\label{slice:graph}
+ \|b\|_{\mathcal X_Q}\le C_M(\|L_Q b\|_2+\|b\|_2).
+\end{equation}
+First apply the estimate with compact cutoffs, then increase their radii. Interior elliptic regularity for the smooth background justifies this for $L^2$ distributional solutions. Applying it to $S_Q f$ proves the second bound.
+
+For an $L^3$ perturbation $b$, the change of $T_Q$ is a multiplication operator of norm at most $C\|b\|_3$ from $\mathcal E_Q$ to $L^2$. The same estimate identifies the nearby energy completions. With the star on $T_Q$ now denoting the Hilbert adjoint for a fixed energy space, one has
+\begin{equation}\label{slice:proj}
+  P_Q=\id-T_Q(T_Q^*T_Q)^{-1}T_Q^* .
+\end{equation}
+Invertibility on the energy space and differentiation of the inverse prove the assertion. In particular no positive spectral gap in unweighted $L^2$ is needed.
+\end{proof}
+
+For $b=(a,\varphi)$ write $N(b)$ for the quadratic term in $E(Q+b)$ with a zero second component. It is bounded from $\mathcal X_Q$ to $\mathcal Y$ by $C\|b\|_{\mathcal X_Q}^2$ since the exponents needed are $4$ and $12/5$. The polarized estimate has the same constant up to a numerical factor. Whenever $\|E(Q)\|_{\mathcal Y}$ is small enough under \eqref{slice:energy}, the equation
+\begin{equation}\label{slice:correction}
+ b=-S_Q\big((E(Q),0)+N(b)\big)
+\end{equation}
+is a contraction on the ball of radius $2C_M\|E(Q)\|_{\mathcal Y}$. It produces an exact solution in background gauge. This construction is natural under framed bundle isomorphisms. For fixed smooth families, $S_Q$ varies smoothly from $\mathcal Y$ to a fixed local $\mathcal X$ space when the field increments vary smoothly there. Indeed \eqref{slice:variational} gives smooth dependence into $L^2$, and differentiation of $L_Q S_Q f=f$ gives the upgrade by \eqref{slice:graph}. The product of an $L^3$ coefficient and an $H^1_A$ section lies in $L^2$. The same argument with difference quotients justifies differentiating before the upgrade.
+
+\subsection{Exterior regularity and framing}
+
+\begin{lemma}
+[Fixed families]
+\label{slice:tails}
+In a compact family of framed unit mass monopoles of charge $a$, the exterior of a fixed ball admits the following description. Use the positive Higgs eigenline and its induced connection to identify it by radial transport from the framing at infinity. Relative to a Dirac monopole of charge $a$ at the origin, the diagonal error is $O(s^{-2})$, with one extra inverse power for each spatial derivative, where $s$ is the Euclidean radius. The off-diagonal error decreases faster than every power, with derivatives. Horizontal zero modes have the same error bounds. One may use these estimates uniformly with smooth parameters on compact subsets of local charts. A small correction \eqref{slice:correction} to a smooth field which is exactly a sum of Dirac fields outside a compact set represents a smooth framed monopole with the prescribed leading terms.
+\end{lemma}
+
+\begin{proof}
+For one solution we use the quadratic decay of curvature and covariant Higgs derivative, and exponential decay of their components transverse to $\Phi$ \cite[Theorem~1.4]{Fadel}, \cite[\S\,2.4]{KS}. These estimates are used only at fixed mass and for individual fields. In unit balls far out, derivatives of all orders of these tensors are bounded in local gauges. For detail, the $L^{3/2}$ curvature norm there tends to zero. The small-curvature Coulomb gauge theorem \cite{Uhl} on slightly larger balls gives a uniform local $W^{1,5/2}$ bound on the connection. This embeds into $L^{15}$ in dimension three. The Bogomolny equation controls $\dd\Phi$ using the curvature and bounded $\Phi$, while the div--curl equations for the connection have right hand sides bounded in $L^{15/2}$. These first interior bounds allow elliptic bootstrapping of the gauge-fixed equations to every order. Interpolation on smaller balls upgrades rapid decay of the transverse quantities to rapid decay with derivatives. Since $|\Phi|$ is bounded away from zero there, the covariant derivative of its unit direction is rapidly decreasing. In the eigenline splitting this gives the assertion about the off-diagonal connection.
+
+Write $\phi=|\Phi|$. The equation $\nabla_A^*\nabla_A\Phi=0$ gives $\sum_i\partial_i^2\phi=\phi|\nabla_A(\Phi/\phi)|^2$. Cut off inside the ball and use the Newton potential of this rapidly decreasing source, including the compact cutoff terms. The remaining entire harmonic function tending to zero, after subtracting the mass, is zero. Expansion of the Newton kernel gives a multipole expansion with derivatives. The flux on the positive eigenline fixes the first correction as $-a/(2s)$ in our normalization. Indeed its curvature differs from $i*\dd\phi$ by a rapidly decreasing quadratic term. The next curvature error is $O(s^{-3})$. Integrating its radial contraction from infinity in radial gauge gives a potential of norm $O(s^{-2})$ with the asserted derivatives. The limiting connection is the framed Dirac connection. This construction fixes the phase of the exterior identification.
+
+Here is a useful check that the weak inverse just used preserves the framed class. Outside a ball, the background is reducible up to a rapidly decreasing term, either by the preceding paragraph or by construction. Split an $H^1$ solution of $L_Q b=-N(b)$ into a diagonal component $b_0$ and an orthogonal component $b_\perp$. We also allow a rapidly decreasing source and the linear equation with $N=0$. For the diagonal background the first order operator on the orthogonal component has an exterior estimate
+\[
+ \|u\|_2+\|\nabla_Au\|_2\le C\|L_{\perp}u\|_2
+\]
+for sections supported sufficiently far out. This follows from the strictly positive Higgs square there and the decaying curvature terms in $L_{\perp}^* L_{\perp}$. The orthogonal part of $N(b)$ is a sum of products of $b_0$ with $b_\perp$, since the bracket of two transverse vectors is diagonal. Apply the estimate to $\chi\min(s,T)^m b_\perp$, with an exterior cutoff $\chi$ and a fixed nonnegative integer $m$. The logarithmic derivative of the weight is at most $m/s$ and $\|b_0\|_{L^3(s>s_0)}$ is small on a sufficiently far tail. The corresponding terms are absorbed using Sobolev. Terms from $\dd\chi$ have fixed support and the rapidly decreasing coefficients multiplying $b$ remain integrable with the weight. Letting $T$ increase proves every polynomially weighted $H^1$ estimate for $b_\perp$.
+
+Interior estimates on unit balls upgrade these bounds to rapid decay with derivatives. In this bootstrap $H^1$ first gives $N(b)\in L^3$, the first order estimate gives $W^{1,3}$ locally, and hence all finite $L^p$ exponents on smaller balls. A further iteration gives bounded derivatives of any fixed order. Applying this argument to the transverse equation with the polynomial weights gives the claimed rapid bounds. The cut-off diagonal part satisfies the flat first order equation with a smooth rapidly decreasing source, because only transverse products enter its quadratic term. The flat operator squares to $-\sum_i\partial_i^2$. Its inverse on this source is convolution with the first derivative of the Newton kernel, with the constant matrices of the operator. The difference is an $L^2$ homogeneous solution and is zero by Fourier transformation. The expansion now starts at $s^{-2}$. In both Newton expansions, splitting the integral at $|y|=s/2$ and taking Taylor remainders on the inner part gives all orders, with derivatives on the outer part transferred to the rapidly decreasing source. Thus the corrected field has unchanged mass, charge and framing. This argument applies also to kernel elements by \eqref{slice:graph}.
+
+For uniformity in a fixed compact family, near one solution $Q$ use the local Coulomb parametrization
+\begin{equation}\label{slice:chart}
+ b(h)=h-S_Q N(b(h)),\qquad h\in\ker_{L^2}L_Q .
+\end{equation}
+It is smooth in $H^1$ by contraction. On small compact parameter balls the tail $L^3$ norm is uniformly small by compactness in $H^1$. Differentiating gives the same transverse estimate for each derivative in succession. Products involving lower derivatives contain a rapidly decreasing transverse factor, and the term with the current transverse derivative times $b_0$ is absorbed as above. The diagonal derivatives again have the flat equation with rapidly decreasing source. These estimates give smooth dependence of the expansions, also for the radial eigenline identification by integrating its transport equation. The ordinary local framed slice of \cite[\S\,2.6]{KS} maps into this parametrization by taking the $L^2$ kernel projection, with identity derivative at the origin. In fact every small solution of the slice equation satisfies \eqref{slice:chart} by orthogonality of the inverse. The finite dimensional inverse function theorem identifies the two germs. Finitely many such neighbourhoods suffice on a compact family.
+\end{proof}
+
+\subsection{Uniform coordinate balls}
+
+On $N_k$ let $d_N$ be the metric distance. For velocities $V$ at $[Q]$ and $W$ at $[Q']$ sufficiently close in base point, use
+\[
+  \Delta(V,W)=|V-\operatorname{PT}_{[Q']\to[Q]}W|
+\]
+with parallel transport on the short geodesic. We use the following form of uniformity.
+
+\begin{lemma}
+[Uniform slice]
+\label{slice:uniform}
+At fixed charge and mass one, \eqref{slice:chart} gives embedded coordinate balls of common positive radius about all framed monopoles. The metric matrices and their inverses are uniformly bounded there, with bounded derivatives through second order. In particular there is a common positive convexity radius. Suppose two exact framed fields on one bundle satisfy $\|Q'-Q\|_{\mathcal X_Q}\le\eta$ with $\eta$ sufficiently small. For their horizontal velocities $v,v'$ representing $V,W$,
+\begin{equation}\label{slice:compare}
+ d_N([Q],[Q'])\le C_k\eta,\qquad
+ \Delta(V,W)\le C_k\big(\|v-v'\|_2+\eta(|V|+|W|)\big).
+\end{equation}
+Conversely, for $d_N([Q],[Q'])$ small one may choose a based identification with
+\begin{equation}\label{slice:converse}
+ \begin{aligned}
+ \|Q'-Q\|_{\mathcal X_Q}&\le C_k d_N([Q],[Q']),\\
+ \|v-v'\|_2&\le C_k\big(\Delta(V,W)+d_N([Q],[Q'])(|V|+|W|)\big).
+ \end{aligned}
+\end{equation}
+The identification in \eqref{slice:converse} works for all velocities at once.
+\end{lemma}
+
+\begin{proof}
+At an exact $Q$ define $\mathcal U_Q$ by $\xi\in\mathcal E_Q$, $D_Q\xi\in\mathcal X_Q$, with norm $\|D_Q\xi\|_{\mathcal X_Q}$. Sobolev applied to $\xi$ and to $D_Q\xi$, and the scalar interpolation inequality between $L^6$ and $\dot W^{1,6}$ applied to $|\xi|$, give
+\begin{equation}\label{slice:gauge}
+ \|\xi\|_6+\|\xi\|_\infty+\|D_Q\xi\|_6\le C\|\xi\|_{\mathcal U_Q}.
+\end{equation}
+Such a $\xi$ tends uniformly to zero at infinity by the uniform continuity of its norm and $L^6$ integrability. Solve $D_Q^*D_Q\xi=D_Q^*a$ weakly in $\mathcal E_Q$. The solution satisfies $\|D_Q\xi\|_2\le\|a\|_2$. Since $L_QD_Q\xi=(0,-D_Q^*a)$, \eqref{slice:graph} gives
+\[
+ \|\xi\|_{\mathcal U_Q}\le C_k\|a\|_{\mathcal X_Q}.
+\]
+In the action of $\exp\xi$ on $Q+a$ the change from $Q$ is $a+D_Q\xi$ plus terms at least quadratic. Products are uniformly controlled in $\mathcal X_Q$ since
+\[
+ \|\xi b\|_{\mathcal X_Q}\le
+ C\big(\|\xi\|_\infty\|b\|_{\mathcal X_Q}
+         +\|\nabla_A\xi\|_3\|b\|_6\big).
+\]
+This estimate also applies to the iterated commutators in the exponential series. Applying the preceding gauge solver to minus $a$ minus the nonlinear terms is a contraction on a ball of radius $C_k'\|a\|_{\mathcal X_Q}$ for small $a$. The resulting field is in background Coulomb gauge. The solution is unique in a fixed small $\mathcal U_Q$ ball and depends smoothly on $a$.
+
+One must still exclude a large based gauge between two small slice representatives. If $Q+a$ and $Q+b$ are related by $g$, the connection and Higgs parts on the endomorphism bundle give, with an appropriate direction for $g$,
+\begin{equation}\label{slice:gaugediff}
+ D_Q(g-1)=g b-a g .
+\end{equation}
+If both perturbations have $\mathcal X_Q$ norm at most $\eta$, this gives $\|D_Q(g-1)\|_2\le C\eta$ and $\|g-1\|_6\le C\eta$. The homogeneous Sobolev inequality here applies to $\max(|g-1|-\sigma,0)$ followed by $\sigma\downarrow0$, since $g$ tends to the identity. Differentiation of \eqref{slice:gaugediff} costs at most $C\eta+C(\|a\|_3+\|b\|_3)\|\nabla_A g\|_6$. The last factor is at most $C\eta$ already by the connection part of \eqref{slice:gaugediff} and the $L^6$ bounds on $a,b$. Thus the full $\mathcal X_Q$ norm of $D_Q(g-1)$ is $O(\eta)$. Interpolation gives $\|g-1\|_\infty=O(\eta)$. The logarithm belongs to the small $\mathcal U_Q$ ball by the product estimate. Since the identity already relates the first representative to a Coulomb representative, uniqueness forces $g=1$.
+
+In these arguments a gauge of finite $\mathcal U_Q$ size acts by the ordinary based equivalence when its endpoints are smooth framed solutions. Interior smoothness follows from the first order equation for $g$, and the limit at infinity is the identity. In exterior frames the radial equation for $g$ has smooth integrable coefficients starting at $s^{-2}$ in radial gauge relative to the Dirac connection. Equivalently it is a regular transport equation in $1/s$, with prescribed value at zero. This gives the required framed regularity. For an initially weak Coulomb representative of a solution, the equation in the slice and the regularity proof of Lemma~\ref{slice:tails} first give smoothness and the same exterior bounds.
+
+For kernel elements, \eqref{slice:graph} bounds their $\mathcal X_Q$ norm by $C_k$ times their $L^2$ norm. Hence \eqref{slice:chart} has a uniform domain and all derivatives of its solution in $\mathcal X_Q$ are bounded on a smaller ball by differentiating the contraction. Every small Coulomb solution is on the graph. The preceding uniqueness proves injectivity on the quotient. At any point of this graph, recentering the slice there gives smooth local coordinates by the gauge solver and the local identification in Lemma~\ref{slice:tails}. For a variation the horizontal representative is
+\begin{equation}\label{slice:velocity}
+   P_{Q+b(h)}\,\partial_h b(h).
+\end{equation}
+Indeed subtracting the gauge component by the linear solver leaves a linearized solution in Coulomb gauge, and the subtracted component is orthogonal to the kernel. Formula \eqref{slice:velocity} is the identity inclusion at the origin, and \eqref{slice:proj} bounds its derivatives uniformly. Its Gram matrix gives the metric with the stated bounds after shrinking once more.
+
+For clarity, a path from the centre leaving the image of the smaller ball has length bounded below by the coordinate radius times the lower metric bound on lengths. Thus the images contain metric balls of uniform radius. In these coordinates the geodesic equation with bounded Christoffel symbols and first derivatives gives $\partial_v\exp_y(v)=\id+O_k(|v|)$ for small $v$ by integrating the variational equation. This gives a common normal radius and a smaller strongly convex radius (the squared distance has positive Hessian there). The coordinate matrix of parallel transport along short geodesics is $\id+O_k(d_N)$. Comparing it with \eqref{slice:velocity} proves \eqref{slice:converse}. For \eqref{slice:compare} first put $Q'$ into the slice of $Q$. Its kernel coordinate is $O_k(\eta)$ and the induced gauge changes horizontal vectors by at most $C_k\eta$ times their norm, by \eqref{slice:gauge}. The same coordinate calculation gives \eqref{slice:compare}.
+\end{proof}

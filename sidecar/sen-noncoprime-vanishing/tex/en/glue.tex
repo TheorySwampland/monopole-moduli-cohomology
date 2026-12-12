@@ -1,0 +1,84 @@
+\section{Gluing with no bound on separation ratios}\label{sec:glue}
+
+\subsection{Inputs and framing lines}
+
+The construction in this section takes values in $N_k$, before removal of translations. Denote spatial translation by $t_c$. For each smaller charge $a$ choose a smooth circle-equivariant section $\sigma_a:M_a\to N_a$ of the translation quotient. Such sections exist, for example from the orthogonal translation splitting. We allow them to have a nonzero displacement from the orthogonal section. They will later be chosen recursively. For ordered charges $\lambda=(a_i)_{1\le i\le n}$ summing to $k$, take distinct $c_i\in\R^3$ and $z_i\in M_{a_i}$. We impose no centre equation for now. In local frames of the phase bundle the fields to be inserted represent
+\begin{equation}\label{glue:input}
+  Q_i=t_{c_i}\sigma_{a_i}(z_i),\qquad
+  |V|_{\mathrm p}^2=\sum_i|\dot Q_i|_{N_{a_i}}^2 .
+\end{equation}
+Here classes and chosen representatives are distinguished by context, $V$ is a parameter velocity, and the dot in the norm means the velocity of a class. Over compact sets of the $z_i$ this norm controls the individual centre and internal velocities, with a constant allowed to depend on the set and sections. For $n=1$ the map is just \eqref{glue:input}.
+
+Over the complement of the centres take the tensor product of the charge-$a_i$ positive Dirac lines centred at $c_i$ with their connections, and the direct sum with its dual. The scalar in the positive line is
+\begin{equation}\label{glue:dirac}
+  \phi_D=1-\sum_i\frac{a_i}{2s_i},\qquad s_i=|y-c_i| .
+\end{equation}
+At infinity the tensor product carries the fixed charge-$k$ framing. On the matching annulus at $c_i$ identify the self line by Lemma~\ref{slice:tails}. The other lines extend over the ball and are identified by radial parallel transport from their tensor product $E_i$ at $c_i$. A unit vector in $E_i$ completes the identification of the two rank-two bundles. As in \eqref{phase:lines} the parameter is the inverse square of this vector. Its two lifts give isomorphic gluings because the central $-1$ on that core and the identity outside intertwine the two matching functions. This is an isomorphism between the two glued bundles, based at infinity. A change of core representative by a based gauge changes the radial identification by exactly the same bundle map, by uniqueness of parallel transport with the specified limiting frame. A gauge with limiting value $\exp(\theta\Phi_\infty/2)$ leaves in addition its constant action on the eigenline at infinity. This is precisely cancelled by the balanced change in $P_i$. Consequently the construction below descends through the balance relation and is equivariant under simultaneous framing rotation, relabelling and translation. Only one copy of a phase for each child is present.
+
+\subsection{A sublinear matching radius}
+
+For $n\ge2$ put
+\begin{equation}\label{glue:radii}
+ d_{ij}=|c_i-c_j|,\quad d=\min_{i\ne j}d_{ij},\quad
+ \rho_i=\left(\sum_{j\ne i}d_{ij}^{-2}\right)^{-1/2},\quad
+ \ell_i=\tfrac1{16}\sqrt{\rho_i}.
+\end{equation}
+Here and below distances are in the mass-one units. Each $\rho_i$ lies between the nearest distance divided by $\sqrt{n-1}$ and the nearest distance itself. Differentiation, using $\sum_{j\ne i}d_{ij}^{-3}\le\rho_i^{-3}$, gives $|\dot\rho_i|\le C_k\max_j|\dot c_j|$. The balls $s_i<2\ell_i$ are disjoint for large $d$. Fix once and for all a smooth radial cutoff, one up to one and zero from two on. On these balls use $Q_i$ inside $s_i\le\ell_i$ and interpolate in the matching frame to the exterior Dirac field by this cutoff at $s_i/\ell_i$. Denote the resulting smooth field by $\bar Q$.
+
+\begin{lemma}
+[Direct gluing]
+\label{glue:direct}
+For any fixed compact set $K$ of the internal data, the correction \eqref{slice:correction} gives a smooth map $G_\lambda=[\bar Q+b]$ to $N_k$ for all sufficiently large $d$. In smooth local angular frames on a finite cover of the pair-direction spheres,
+\begin{equation}\label{glue:metric}
+ \big|\,|\dd G_\lambda V|-|V|_{\mathrm p}\,\big|
+             \le C_K\sum_i\ell_i^{-1/2}|V|_{\mathrm p}.
+\end{equation}
+In particular the map is a local diffeomorphism for sufficiently large $d$. No upper bound on any $d_{ij}$ occurs. The constants and the threshold can depend on the chosen compact family and its sections.
+\end{lemma}
+
+\begin{proof}
+On the $i$th annulus the self error is $O_K(\ell_i^{-2})$ with one derivative $O_K(\ell_i^{-3})$. The other centres change the scalar by $O_k(\rho_i^{-1})$, including its constant term at $c_i$. Their curvature is $O_k(\rho_i^{-2})$ and their radial-gauge potential is $O_k(\ell_i\rho_i^{-2})$, since for an abelian curvature $F$ the potential at the relative vector $Z$ has components
+\[
+   A_j(Z)=\int_0^1 t Z^l F_{lj}(tZ)\,\dd t .
+\]
+Thus the total field mismatch has size $O_K(\ell_i^{-2})$ without changing any mass. Both fields solve the equation on the annulus, so the defect of the affine interpolation is a derivative of the cutoff times the mismatch plus a bounded multiple of its quadratic term. It is $O_K(\ell_i^{-3})$ there and zero elsewhere. For $p=3/2,6/5,2$ respectively,
+\begin{equation}\label{glue:defect}
+ \|E(\bar Q)\|_p\le C_K\sum_i\ell_i^{3/p-3}.
+\end{equation}
+The three powers are $-1,-1/2,-3/2$. The energy bound in \eqref{slice:energy} follows by adding the disjoint core energies, the integrals of the squared Dirac tails outside their balls and the annulus errors. Its constant can be taken to depend only on $k$ after increasing the threshold for $K$. The same is true of the Higgs bound. Lemmas~\ref{slice:inverse} and \ref{slice:tails} now give a framed solution with
+\[
+ \|b\|_{\mathcal X_{\bar Q}}\le C_K\sum_i\ell_i^{-1/2}.
+\]
+
+We give details for the derivative since the directions in which a phase frame moves cannot be treated as derivatives of a global vector potential. Assume $|V|_{\mathrm p}=1$. At the parameter in question take the core derivatives to be horizontal, with modes $u_i$. This can be done by \eqref{slice:chart} centred at the input solution. For translation use \eqref{cover:flat-modes}. The derivative of a connection in the direction of a parameter with connection component $\Gamma$ is $\dot A-\dd_A\Gamma$, and that of the Higgs field is $\dot\Phi-[\Phi,\Gamma]$. In the exterior use the sum of the pullbacks of the Dirac connections by $y-c_i$. The mixed curvature from each moving centre has norm at most $C_K s_i^{-2}$, and the scalar derivative has the same bound.
+
+To join the two parameter connections, compare them in the matching frame. The change of the core eigenprojection in a horizontal variation is rapidly decreasing by the transverse mode estimate. On the line, the derivative of radial identification from infinity is bounded by integrating $C_K s^{-2}$ from $s_i$ to infinity. Its spatial derivative is $O_K(s_i^{-2})$, by differentiating the radial integral in polar coordinates and using the derivative bounds of Lemma~\ref{slice:tails}. A translation is handled with the pulled-back self Dirac connection, so the same estimate applies to the difference. On the other lines the connection at $c_i$ in the pair-direction frame is $O_K(\rho_i^{-1})$ since each direction derivative is $O_K(d_{ij}^{-1})$. Radial transport changes this by the integral of the mixed curvature, $O_K(\ell_i\rho_i^{-2})$, with spatial derivative $O_K(\rho_i^{-2})$. It follows that the difference of the two parameter components on the annulus is diagonal of order $O_K(\ell_i^{-1})$ with first derivative $O_K(\ell_i^{-2})$, up to rapidly decreasing off-diagonal terms. Interpolating the difference costs $O_K(\ell_i^{-2})$ in the field derivative since its diagonal part commutes with the leading Higgs field.
+
+Let $J V=\sum_i\chi_i u_i$ with the same scaled cutoffs. Their parameter derivatives on the annuli are $O_K(\ell_i^{-1})$, with spatial derivatives $O_K(\ell_i^{-2})$. Combining the last estimates and integrating the differentiated Dirac tails yields
+\begin{equation}\label{glue:variation}
+ \begin{aligned}
+ \|\dot{\bar Q}-JV\|_2+\|\dot{\bar Q}-JV\|_3
+                 &\le C_K\sum_i\ell_i^{-1/2},\\
+ \|\dot E(\bar Q)\|_{\mathcal Y}&\le C_K\sum_i\ell_i^{-1/2}.
+ \end{aligned}
+\end{equation}
+For the second bound differentiate the cutoff-mismatch formula for the defect. In the matching frame the differentiated mismatch is still $O_K(\ell_i^{-2})$ by the parameter-connection calculation. This gives $O_K(\ell_i^{-3})$ for the differentiated defect. For the first bound use $\|s^{-2}\|_{L^2(s>\ell)}=O(\ell^{-1/2})$ and $\|s^{-2}\|_{L^3(s>\ell)}=O(\ell^{-1})$. These estimates also bound $\|\dot{\bar Q}\|_3$, since \eqref{slice:graph} controls the $H^1$ norms of the modes.
+
+Differentiate \eqref{slice:variational} in the same parameter connection. The derivative of $T_{\bar Q}$ is multiplication by coefficients bounded in $L^3$ by $C\|\dot{\bar Q}\|_3$. Hence $\|\dot S_{\bar Q}f\|_2\le C_K\|f\|_{6/5}$ for a parallel input, and \eqref{slice:graph} applied to $L_{\bar Q}\dot S_{\bar Q} f=-\dot L_{\bar Q} S_{\bar Q} f$ gives the corresponding bound from $\mathcal Y$ to $\mathcal X_{\bar Q}$. Differentiation of \eqref{slice:correction} and absorption of the term with $N'(b)\dot b$ give
+\begin{equation}\label{glue:raw}
+ \|\dot b\|_{\mathcal X_{\bar Q}}+
+ \|\dot{\bar Q}+\dot b-JV\|_2\le C_K\sum_i\ell_i^{-1/2}.
+\end{equation}
+For smoothness, on a fixed small parameter ball identify the physical bundles by transport along parameter segments. The field increments there are smooth in a fixed $\mathcal X$ space. Inside a bounded set this follows from the construction, and at infinity the derivatives of translated Dirac fields are $O(s^{-2})$ or better. Transport around a small parameter loop adds the integral of the corresponding Dirac curvature, also $O(s^{-2})$ there. Thus the smooth dependence after \eqref{slice:correction} applies in that identification. At a parameter under test one can always take it to be the centre of this ball.
+
+Finally, with $Q^\sharp=\bar Q+b$, the norm of $L_{Q^\sharp}JV$ in $L^{6/5}$ is at most $C_K\sum_i\ell_i^{-1/2}$. In fact the cutoff commutator is $O_K(\ell_i^{-3})$ on an annulus of volume $O(\ell_i^3)$, the mismatch times a mode is $O_K(\ell_i^{-4})$, and $b$ times $JV$ is bounded in this norm by $C\|b\|_3\|JV\|_2$. By \eqref{slice:bound},
+\[
+ P_{Q^\sharp}JV=JV-S_{Q^\sharp}L_{Q^\sharp}JV,\qquad
+ \|P_{Q^\sharp}JV-JV\|_2\le C_K\sum_i\ell_i^{-1/2}.
+\]
+The differential is represented by $P_{Q^\sharp}(\dot{\bar Q}+\dot b)$. The cut modes have disjoint supports and the discarded tails have norm $O_K(\sum_i\ell_i^{-1/2})$. This proves \eqref{glue:metric}. The parameter dimension before the common translation quotient is $\sum_i4a_i=4k$, so the inverse function theorem applies.
+\end{proof}
+
+\begin{remark}
+The fixed-family qualification in Lemma~\ref{glue:direct} is essential. A bound for each compact family gives no estimate uniform in an internal diameter that grows with an outer separation. The next argument uses fixed compact families and takes an escape limit before comparing the differentials. Each $\ell_i$ was chosen separately so that the same gluing map reappears on a group of centres remaining at finite mutual distance.
+\end{remark}

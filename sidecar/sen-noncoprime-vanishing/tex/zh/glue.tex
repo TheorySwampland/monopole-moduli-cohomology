@@ -1,0 +1,84 @@
+\section{不限制分离尺度之比的拼接}\label{sec:glue}
+
+\subsection{输入与标架线}
+
+本节的构造取值于尚未除去平移的 $N_k$。记空间平移为 $t_c$。对每个较小的磁荷 $a$，取平移商的一个光滑圆等变截面 $\sigma_a:M_a\to N_a$。例如，正交平移分解给出这样的截面。我们允许所选截面与正交截面有非零位移，后文会递归地作选择。对总荷为 $k$ 的有序磁荷列 $\lambda=(a_i)_{1\le i\le n}$，取互异的 $c_i\in\R^3$ 和 $z_i\in M_{a_i}$。暂不施加中心方程。在相位丛的局部标架中，要插入的场代表
+\begin{equation}\label{glue:input}
+  Q_i=t_{c_i}\sigma_{a_i}(z_i),\qquad
+  |V|_{\mathrm p}^2=\sum_i|\dot Q_i|_{N_{a_i}}^2 .
+\end{equation}
+场的等价类和选定代表由上下文区分。$V$ 是参数速度，范数中的点表示等价类的速度。若 $z_i$ 在紧集内，此范数控制各中心及内部速度，常数可依赖紧集与截面。当 $n=1$ 时，映射就是 \eqref{glue:input}。
+
+在去掉各中心的空间上，取分别以 $c_i$ 为中心、磁荷为 $a_i$ 的正 Dirac 线及联络的张量积，再与其对偶作直和。正线上的标量为
+\begin{equation}\label{glue:dirac}
+  \phi_D=1-\sum_i\frac{a_i}{2s_i},\qquad s_i=|y-c_i| .
+\end{equation}
+在无穷远处，张量积带有固定的荷 $k$ 标架。在 $c_i$ 处的匹配环带上，用引理~\ref{slice:tails} 识别该核自身的线。其余的线在整个球上有定义，从它们在 $c_i$ 处的张量积 $E_i$ 沿径向平行移动来识别。选取 $E_i$ 的一个单位向量便给出两个秩二丛的识别。如 \eqref{phase:lines} 所示，参数是该向量的逆平方。两种提升给出的拼接同构，因为核上的中心元 $-1$ 和外区的恒等变换将两个匹配函数相互交织。这是两个拼合丛之间在无穷远保持标架的同构。若用保标架规范变换更换核的代表，由指定极限标架的平行移动的唯一性，径向识别恰按同一丛映射改变。若规范变换在无穷远的取值为 $\exp(\theta\Phi_\infty/2)$，则还多出它在无穷远特征线上的常值作用，正好与 $P_i$ 中的平衡变换抵消。所以下面的构造下降到平衡商，对同时作标架旋转、重标号及平移均等变。每个子簇只保留一份相位。
+
+\subsection{次线性匹配半径}
+
+当 $n\ge2$ 时，令
+\begin{equation}\label{glue:radii}
+ d_{ij}=|c_i-c_j|,\quad d=\min_{i\ne j}d_{ij},\quad
+ \rho_i=\left(\sum_{j\ne i}d_{ij}^{-2}\right)^{-1/2},\quad
+ \ell_i=\tfrac1{16}\sqrt{\rho_i}.
+\end{equation}
+距离均用质量为一时的单位。每个 $\rho_i$ 介于最近距离除以 $\sqrt{n-1}$ 和最近距离之间。求导并用 $\sum_{j\ne i}d_{ij}^{-3}\le\rho_i^{-3}$，得 $|\dot\rho_i|\le C_k\max_j|\dot c_j|$。当 $d$ 很大时，各球 $s_i<2\ell_i$ 不交。固定一个光滑径向截断函数，在一以内恒为一，从二起恒为零。在这些球内，$s_i\le\ell_i$ 处取 $Q_i$，在匹配标架中将其按 $s_i/\ell_i$ 的截断插值到外部 Dirac 场。记所得光滑场为 $\bar Q$。
+
+\begin{lemma}
+[直接拼接]
+\label{glue:direct}
+对内部数据的任一固定紧集 $K$，当 $d$ 充分大时，校正 \eqref{slice:correction} 给出到 $N_k$ 的光滑映射 $G_\lambda=[\bar Q+b]$。在各点对方向球面的有限覆盖上取光滑局部角标架，有
+\begin{equation}\label{glue:metric}
+ \big|\,|\dd G_\lambda V|-|V|_{\mathrm p}\,\big|
+             \le C_K\sum_i\ell_i^{-1/2}|V|_{\mathrm p}.
+\end{equation}
+因此对充分大的 $d$，此映射为局部微分同胚。这里没有对任一 $d_{ij}$ 设置上界。常数和阈值可以依赖选定的紧族及其截面。
+\end{lemma}
+
+\begin{proof}
+在第 $i$ 个环带上，自身误差为 $O_K(\ell_i^{-2})$，一阶导数为 $O_K(\ell_i^{-3})$。其他中心带来的标量改变量为 $O_k(\rho_i^{-1})$，已包含在 $c_i$ 处的常数项。它们的曲率是 $O_k(\rho_i^{-2})$，径向规范势是 $O_k(\ell_i\rho_i^{-2})$，因为对阿贝尔曲率 $F$，相对向量 $Z$ 处的势有分量
+\[
+   A_j(Z)=\int_0^1 t Z^l F_{lj}(tZ)\,\dd t .
+\]
+所以不改变任何质量，总场的失配量已经是 $O_K(\ell_i^{-2})$。两个场在环带上都满足方程，故仿射插值的残差是截断导数乘以失配量，再加上失配量二次项的有界倍数。它在环带上为 $O_K(\ell_i^{-3})$，其余处为零。依次取 $p=3/2,6/5,2$ 有
+\begin{equation}\label{glue:defect}
+ \|E(\bar Q)\|_p\le C_K\sum_i\ell_i^{3/p-3}.
+\end{equation}
+三个幂次为 $-1,-1/2,-3/2$。将互不相交的核能量、各自球外 Dirac 尾部的平方积分及环带误差相加，就得到 \eqref{slice:energy} 的能量界。提高对应于 $K$ 的阈值后，该界的常数可以只依赖于 $k$。希格斯场的界也一样。引理~\ref{slice:inverse} 和 \ref{slice:tails} 于是给出带标架解，并且
+\[
+ \|b\|_{\mathcal X_{\bar Q}}\le C_K\sum_i\ell_i^{-1/2}.
+\]
+
+下面详证微分估计，因为相位标架的移动不能按某个整体向量势的导数处理。设 $|V|_{\mathrm p}=1$。在所考察的参数处令核的导数为水平零模 $u_i$，这可由以输入解为中心的 \eqref{slice:chart} 实现。平移取 \eqref{cover:flat-modes}。若参数方向的联络分量为 $\Gamma$，则联络在此方向上的导数为 $\dot A-\dd_A\Gamma$，希格斯场的导数为 $\dot\Phi-[\Phi,\Gamma]$。外区采用各 Dirac 联络沿 $y-c_i$ 拉回之和。每个移动中心产生的混合曲率范数至多为 $C_K s_i^{-2}$，标量导数有相同的界。
+
+为拼合两个参数联络，在匹配标架中进行比较。由横向零模估计，水平变分下核特征投影的变化快速衰减。在线丛上，从无穷远径向识别的导数由 $C_K s^{-2}$ 从 $s_i$ 到无穷远的积分控制。在极坐标中对径向积分求导并用引理~\ref{slice:tails} 的导数界，可知其空间导数为 $O_K(s_i^{-2})$。平移采用自身 Dirac 联络的拉回处理，故差仍满足同一估计。在其他线上，各方向导数为 $O_K(d_{ij}^{-1})$，因而点对方向标架中 $c_i$ 处的联络为 $O_K(\rho_i^{-1})$。径向平行移动带来的改变量是混合曲率的积分，为 $O_K(\ell_i\rho_i^{-2})$，空间导数为 $O_K(\rho_i^{-2})$。可见环带上两个参数分量之差除快速衰减的非对角项外，只有 $O_K(\ell_i^{-1})$ 的对角项，一阶导数为 $O_K(\ell_i^{-2})$。由于对角部分与希格斯场首项交换，对这个差作插值在场导数中只产生 $O_K(\ell_i^{-2})$ 的代价。
+
+用同样的缩放截断令 $J V=\sum_i\chi_i u_i$。截断在环带上的参数导数为 $O_K(\ell_i^{-1})$，后者的空间导数为 $O_K(\ell_i^{-2})$。合并前述估计并积分微分后的 Dirac 尾部，有
+\begin{equation}\label{glue:variation}
+ \begin{aligned}
+ \|\dot{\bar Q}-JV\|_2+\|\dot{\bar Q}-JV\|_3
+                 &\le C_K\sum_i\ell_i^{-1/2},\\
+ \|\dot E(\bar Q)\|_{\mathcal Y}&\le C_K\sum_i\ell_i^{-1/2}.
+ \end{aligned}
+\end{equation}
+第二个界由对残差的截断失配公式求导得到。根据参数联络的计算，匹配标架中失配量求导后仍为 $O_K(\ell_i^{-2})$，因此残差的导数为 $O_K(\ell_i^{-3})$。第一个界用到 $\|s^{-2}\|_{L^2(s>\ell)}=O(\ell^{-1/2})$ 和 $\|s^{-2}\|_{L^3(s>\ell)}=O(\ell^{-1})$。因为 \eqref{slice:graph} 控制零模的 $H^1$ 范数，这些估计也控制了 $\|\dot{\bar Q}\|_3$。
+
+在同一参数联络下对 \eqref{slice:variational} 求导。$T_{\bar Q}$ 的导数是乘法算子，其系数的 $L^3$ 范数由 $C\|\dot{\bar Q}\|_3$ 控制。因此对平行输入有 $\|\dot S_{\bar Q}f\|_2\le C_K\|f\|_{6/5}$，对 $L_{\bar Q}\dot S_{\bar Q} f=-\dot L_{\bar Q} S_{\bar Q} f$ 应用 \eqref{slice:graph} 即得从 $\mathcal Y$ 到 $\mathcal X_{\bar Q}$ 的对应估计。对 \eqref{slice:correction} 求导并吸收含 $N'(b)\dot b$ 的项，得到
+\begin{equation}\label{glue:raw}
+ \|\dot b\|_{\mathcal X_{\bar Q}}+
+ \|\dot{\bar Q}+\dot b-JV\|_2\le C_K\sum_i\ell_i^{-1/2}.
+\end{equation}
+为验证光滑性，在固定的小参数球上沿参数线段作平行移动来识别物理丛。场的增量在一个固定的 $\mathcal X$ 空间内光滑变化。在有界区域这由构造可知，在无穷远平移 Dirac 场的各阶导数为 $O(s^{-2})$ 或更小。沿小参数环路输运多出的项是相应 Dirac 曲率的积分，在该处也是 $O(s^{-2})$。因此 \eqref{slice:correction} 后说明的光滑依赖适用于此识别。可随时将所考察的参数取为这个球的球心。
+
+最后记 $Q^\sharp=\bar Q+b$，则 $L_{Q^\sharp}JV$ 的 $L^{6/5}$ 范数至多为 $C_K\sum_i\ell_i^{-1/2}$。事实上，截断交换子在体积为 $O(\ell_i^3)$ 的环带上为 $O_K(\ell_i^{-3})$，失配量与零模之积为 $O_K(\ell_i^{-4})$，而 $b$ 与 $JV$ 的乘积在这个范数下由 $C\|b\|_3\|JV\|_2$ 控制。由 \eqref{slice:bound}，
+\[
+ P_{Q^\sharp}JV=JV-S_{Q^\sharp}L_{Q^\sharp}JV,\qquad
+ \|P_{Q^\sharp}JV-JV\|_2\le C_K\sum_i\ell_i^{-1/2}.
+\]
+微分由 $P_{Q^\sharp}(\dot{\bar Q}+\dot b)$ 代表。截断后的零模具有互不相交的支集，舍去的尾部范数为 $O_K(\sum_i\ell_i^{-1/2})$。这就证明了 \eqref{glue:metric}。除去共同平移之前的参数维数为 $\sum_i4a_i=4k$，故可应用反函数定理。
+\end{proof}
+
+\begin{remark}
+引理~\ref{glue:direct} 中固定紧族的限定很关键。对每个紧族各有一个界，并不能给出内部直径随外部分离距离增长时的一致估计。下面的论证只用固定紧族，在比较微分之前先取逃逸极限。分别选取各 $\ell_i$，是为了在相互距离保持有界的中心群上重新得到同一个拼接映射。
+\end{remark}

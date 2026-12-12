@@ -1,0 +1,95 @@
+\section{Comparison on bounded groups of centres}\label{sec:block}
+
+The purpose of this section is to keep a large compact-set constant from multiplying an error made at a lower charge. We give two separate assertions. The first passes the nonlinear correction and the horizontal derivative to a limit with several widely separated groups. The second measures the difference of two such families by the intrinsic differences of their limiting solutions. Only the constants in the second assertion must be independent of the compact sets used to take the limit.
+
+\subsection{The limiting fields}
+
+Take a sequence of direct gluings with compact internal data. After passing to a subsequence, each pair distance either has a finite limit or tends to infinity. Finite distance defines an equivalence relation on the labels. Denote the groups by $A$, their charges by $K_A=\sum_{i\in A}a_i$, and their weighted centres by $C_A$. Use coordinates $y-C_A$ on the ball of any fixed radius about $C_A$, so $u_i=c_i-C_A$ for $i\in A$ stay bounded. Assume these coordinates, the internal data and the phase parameters converge after choosing local frames. Whenever $A$ has more than one label require its limiting tuple to be in the domain of Lemma~\ref{glue:direct} with room to spare. This will be arranged by the separation thresholds. Also take converging bounded velocities, specifying the limiting $\dot C_A$. Velocities of fields in these translated balls are always evaluated at fixed physical point before translation. They include the infinitesimal shift by $\dot C_A$.
+
+For comparing phases, choose a frame of the product of the external Dirac lines at $C_A$ and extend over the fixed ball by radial transport. For each $c_i$ within that ball compare the result with radial transport first to $c_i$ and then to $y$. The two differ by the curvature integral over a triangle, bounded by $O_{B}(d_{\mathrm{out}}^{-2})$ on a fixed ball of radius $B$, where $d_{\mathrm{out}}$ is the smallest distance between different groups. The same estimate holds for a bounded first variation, by differentiating the integral. Frames obtained by smooth angular gauges at $c_i$ instead of $C_A$ differ from the corresponding transported frames by $O_B(d_{\mathrm{out}}^{-1})$, with bounded variations of that order. In these frames retain the internal phase data, absorbing the common external phase by diagonal rotation. Let $Q_A^\sharp$ denote the direct gluing of this limiting tuple in its translated coordinates, or the actual input if the group is a singleton. This specifies the \emph{framed} limit.
+
+For the derivatives use fixed smooth angular gauges near the limiting directions of the exterior lines at $C_A$. Their parameter connection there is $O(d_{\mathrm{out}}^{-1})$ on bounded velocities. For $Z=y-C_A$ the change under radial transport at fixed $y$ is, up to the sign of the transport convention,
+\[
+ \sum_{j\notin A}\int_0^1
+ F_j\bigl(Z,(1-s)\dot C_A-\dot c_j\bigr)
+               \big|_{C_A+s Z-c_j}\,\dd s .
+\]
+Here $F_j$ is the curvature of the $j$th exterior line. These integrals and their first spatial derivatives are $O_B(d_{\mathrm{out}}^{-2})$. Thus the exterior parameter connection tends to zero locally. On the internal lines $\dot c_i=\dot C_A+\dot u_i$ is retained. Using the same interpolation of parameter connections as in Section~\ref{sec:glue} therefore gives the lower covariant first variations. An extra rotation of the frames, if made, has to enter the core phase coordinates with its derivative.
+
+For a sequence of sections on physical space we use the following precise meaning of convergence in blocks in $L^p$. On each translated fixed ball there is strong convergence in the indicated frames, and the $L^p$ norm outside the union of the balls tends to zero in the order
+\begin{equation}\label{block:tight}
+ \lim_{B\to\infty}\limsup_{\nu\to\infty}
+ \|f_\nu\|_{L^p(\R^3\setminus\bigcup_A B(C_{A,\nu},B))}=0 .
+\end{equation}
+Use the same definition for an intersection of normed spaces and for $H^1$ with its indicated covariant derivative. In particular the squared $L^2$ norm converges to the sum of the squared norms of the limits.
+
+\begin{lemma}
+[Passage to separated groups]
+\label{block:limit}
+The preglued fields converge smoothly on translated compact sets to the preglued fields of the groups. Their corrections converge in blocks in $H^1$ to the corrections of the groups. The horizontal representatives of the differentials converge in blocks in $L^2$ to the horizontal representatives of the limiting differentials. The curvatures converge in blocks in $L^2$ to the curvatures of $Q_A^\sharp$.
+\end{lemma}
+
+\begin{proof}
+For $|A|\geq2$ the terms from other groups in $\rho_i^{-2}$ tend to zero for every $i\in A$. Thus the scaled cutoffs and their derivatives become exactly those used at charge $K_A$ in the limit. The external scalar perturbation tends to zero locally, and the external connection does so in the preceding radial frames. For a singleton the cutoff radius tends to infinity and the field on each fixed ball is eventually the unmodified input. This proves the assertion about pregluing. By \eqref{glue:defect} and \eqref{glue:variation}, $E(\bar Q_\nu)$ and its first variation converge in blocks in $\mathcal Y$. The annuli of nonsingleton groups are eventually contained in fixed balls, and the norms of the other annular defects tend to zero. Similarly $\dot{\bar Q}_\nu$ converges in blocks in $L^2\cap L^3$. Outside the fixed balls use the inverse-square estimates of Lemma~\ref{glue:direct}, including the enlarged singleton annuli. The same reasoning gives $L^2$ convergence in blocks for the preglued curvatures.
+
+For the nonlocal part let $T_\nu=L_{\bar Q_\nu}^*$ and consider the slightly more general variational problem
+\begin{equation}\label{block:weak}
+ (T_\nu U_\nu,T_\nu W)
+       =(f_\nu,W)+(Z_\nu,T_\nu W).
+\end{equation}
+Assume block convergence of $f_\nu$ in $L^{6/5}$ and $Z_\nu$ in $L^2$. The solutions have bounded energy and bounded $L^6$ norm. On translated fixed balls take local weak $H^1$ limits and strong $L^2$ limits. Testing on compact subsets shows that each limit solves the corresponding group equation. It lies in the energy completion. Indeed lower semicontinuity bounds its energy and $L^6$ norm, and the cost of cutting it off on $B<s<2B$ in the energy norm is bounded by $C\|U\|_{L^6(B<s<2B)}$ plus the energy tail. Both go to zero. Uniqueness identifies every such limit.
+
+Taking $W=U_\nu$ in \eqref{block:weak}, the right hand side converges to the sum of the corresponding group pairings. On fixed balls use weak convergence against the strong sources. For the complement use \eqref{block:tight} and the uniform $L^6$ and energy bounds. Therefore
+\begin{equation}\label{block:energy}
+  \lim_\nu\|T_\nu U_\nu\|_2^2=\sum_A\|T_AU_A\|_2^2 .
+\end{equation}
+Together with local weak convergence this proves strong convergence in blocks of $T_\nu U_\nu$. For $Z_\nu=0$ and $f_\nu$ also converging in blocks in $L^2$, the convergence is in $H^1$. To see this, transplant compactly cut off limits $T_AU_A$ into the separated balls and subtract from $T_\nu U_\nu$. Apply \eqref{slice:graph} to the difference. Its $L^2$ norm and the $L^2$ norm of its image under $L_{\bar Q_\nu}$ have vanishing iterated upper limits, by \eqref{block:energy}, local coefficient convergence, the source convergence and the cutoff commutator bound $C/B$.
+
+The product estimate for $N$ preserves block convergence from $H^1$ into $\mathcal Y$. This follows either by cutoff approximation or by Sobolev applied to an exterior cutoff. Every fixed iterate in \eqref{slice:correction}, starting at zero, therefore converges in blocks in $H^1$. Choose the thresholds so the contraction constant is at most $1/2$ for all direct gluings under consideration. The uniform geometric remainder gives the assertion for the solution itself. In particular the actual curvatures have the asserted convergence by the formula for curvature of a perturbed connection.
+
+For a differentiated inverse start with $Z_\nu=0$. Differentiating \eqref{block:weak} gives the two sources for $\dot U_\nu$ as
+\[
+    \dot f_\nu-\dot L_{\bar Q_\nu} T_\nu U_\nu,\qquad
+    -\dot T_\nu U_\nu .
+\]
+The first converges in blocks in $L^{6/5}$ if $\dot f_\nu$ does, by the $L^3$ control of the differentiated coefficients. For the second, approximate those coefficients in $L^3$ by bounded coefficients on fixed balls. Use strong local $L^2$ convergence of $U_\nu$ for this approximation, and its bounded $L^6$ norm for the error. This proves convergence in blocks in $L^2$. Thus \eqref{block:energy} gives it for $\partial(T_\nu U_\nu)$ as well. If $f_\nu,\dot f_\nu$ converge in $\mathcal Y$ in blocks, differentiate $L_{\bar Q_\nu}T_\nu U_\nu=f_\nu$ and repeat the cutoff proof of the $H^1$ upgrade. In the derivative of the nonlinear equation the term with $S_{\bar Q_\nu}N'(b_\nu)$ is inverted by a uniformly convergent Neumann series. This proves block convergence for the raw velocity of the exact family. For the horizontal projection use \eqref{block:weak} at the exact fields with $f_\nu=0$ and $Z_\nu$ this raw velocity. Formula \eqref{slice:proj} subtracts $T_\nu U_\nu$ with the exact-field operator. The argument for \eqref{block:energy} still applies, since local strong $H^1$ convergence of the corrections gives local $L^3$ convergence of the coefficients. This finishes the proof.
+\end{proof}
+
+\subsection{A common exterior identification}
+
+\begin{lemma}
+[Comparison of limits]
+\label{block:compare}
+Take two sequences as in Lemma~\ref{block:limit}, possibly with different numbers of inputs, but with the same distant groups, charges $K_A$ and centres $C_A$. Choose the same external framing for the groups. Let $q_A,q'_A$ and $V_A,W_A$ be the limiting framed classes and velocities, including displacement relative to $C_A$ and its variation. Write $q_\nu,q'_\nu,V_\nu,W_\nu$ for the two full outputs. Set
+\begin{equation}\label{block:comparisondata}
+ \begin{aligned}
+   \eta^2&=\sum_A d_N(q_A,q'_A)^2,&
+   D_*^2&=\sum_A\Delta(V_A,W_A)^2,\\
+   M_*^2&=\sum_A(|V_A|^2+|W_A|^2).
+ \end{aligned}
+\end{equation}
+For $\eta$ sufficiently small depending only on $k$,
+\begin{equation}\label{block:comp}
+ \begin{aligned}
+  \limsup_\nu d_N(q_\nu,q'_\nu)&\le C_k\eta,\\
+  \limsup_\nu\Delta(V_\nu,W_\nu)&\le C_k(D_*+\eta M_*).
+ \end{aligned}
+\end{equation}
+Also $|V_\nu|^2\to\sum_A |V_A|^2$ and likewise for $W_\nu$.
+\end{lemma}
+
+\begin{proof}
+The last assertion is part of the preceding lemma. We explain how to align the two fields in a single based bundle. Fix a large $B$, much greater than all the bounded offsets within the groups. On the exterior of the $B$-balls identify each product of displaced Dirac lines with the charge-$K_A$ line based at $C_A$ by transporting each factor along
+\begin{equation}\label{block:transport}
+      t\longmapsto y-C_A-t(c_i-C_A),\qquad 0\le t\le1.
+\end{equation}
+This is a based identification at infinity. Its change of connection is the integral of the mixed curvature along this segment. At $s_A=|y-C_A|\ge B$ the difference from the group Dirac connection and the difference of the scalar parts are $O_{\mathrm{lim}}(s_A^{-2})$, with derivatives $O_{\mathrm{lim}}(s_A^{-3})$. The subscript allows constants depending on the fixed bounded data of this sequence. The estimates follow from the inverse-square curvature and the mean value theorem for $1/s_A$. Summing these comparisons is legitimate on the common complement since tensor products of the lines add their connection forms.
+
+For a singleton whose annulus has gone past $B$, use the exterior framing of the core also between $B$ and that annulus. There the self error has the same inverse-square bound. Omitted external Dirac terms in the scalar are $O(\rho_i^{-1})$ on a ball of radius $2\ell_i$, at $L^2$ cost $O(\rho_i^{-1/4})$. The other line potentials in radial gauge are $O(\ell_i\rho_i^{-2})$ there, with derivative $O(\rho_i^{-2})$. The cutoff derivatives only improve these bounds in the $H^1$ estimate. These identifications agree with those used in matching since both are defined by radial transport of the external lines. For nonsingleton groups all matching annuli lie inside the $B$-balls once $B$ is large enough. We conclude that the $\mathcal X$ differences of the two preglued fields on this exterior have upper limit at most $C_{\mathrm{lim}} B^{-1/2}$. Derivatives may be measured with the common reducible connection. Replacing it by one of the preglued connections costs products of the same errors. The corrections themselves have vanishing tails in the order \eqref{block:tight}. Hölder and Sobolev, applied with a cutoff outside the $B/2$-balls, control the additional connection products for the corrected fields.
+
+On each translated annulus $B<s_A<2B$ the exterior identification just constructed converges in smooth local frames to the individual group identification by \eqref{block:transport}. Indeed transport in the other groups has path lengths bounded by their offsets and curvature tending to zero, and the choices of external frames at $C_A$ agree. One can take this agreement literally by first choosing the frame for the charge-$K_{A'}$ line at $C_A$ for every $A'\ne A$, and using \eqref{block:transport} to define the frames of its displaced factors in tensor product. These choices differ from the angular-frame choices by $o(1)$ for fixed $B$. The local identifications therefore glue: on the annulus the discrepancy tending to the identity is removed by multiplying by the exponential of a cut-off logarithm. At fixed $B$ its contribution tends to zero with the sequence.
+
+Inside each group choose instead the based identification in \eqref{slice:converse}. Its difference from the group exterior identification is a gauge tending to one. In framed exterior coordinates it is $1+O_{\mathrm{lim}}(s_A^{-1})$ with covariant derivative $O_{\mathrm{lim}}(s_A^{-2})$, by the radial equation for the two fields with the same leading term. The Higgs commutator has the latter bound as well, by \eqref{slice:gaugediff}. Cutting off its logarithm between $B$ and $2B$ costs $o_B(1)$ in the $\mathcal X$ norm of the field difference. To see the derivative bound, differentiate \eqref{slice:gaugediff} on the annulus. The derivatives of both errors relative to the common Dirac field are square integrable on the tail and products with the gauge derivative are bounded by the preceding estimates. Terms from differentiating the cutoff once or twice are bounded by $C_{\mathrm{lim}} B^{-2}$ in the field and $C_{\mathrm{lim}} B^{-2}$ or better in its derivative, on volume $O(B^3)$. This also controls the commutator of a differentiated cutoff term with the Higgs field.
+
+With these based identifications, Lemma~\ref{block:limit} and \eqref{slice:converse} bound the upper limit of the field difference on the balls by $C_k\eta$, and that of the difference of the horizontal representatives by $C_k(D_*+\eta M_*)$, up to the errors just estimated. For velocities the exterior and annular errors tend to zero directly by \eqref{block:tight}, since gauge transformations act isometrically on horizontal modes. These are comparisons of tangent vectors at a point, so no derivative of a gauge chosen to align two points is taken. First pass to the sequence limit and then let $B\to\infty$. All errors carrying compact-family constants disappear. Applying \eqref{slice:compare} proves \eqref{block:comp}.
+\end{proof}

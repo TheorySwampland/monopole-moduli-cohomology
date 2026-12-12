@@ -1,0 +1,54 @@
+\section{The boundary of a product and conclusion}\label{sec:boundary}
+
+\begin{theorem}
+[Cluster comparison]
+\label{boundary:theorem}
+The models of Theorem~\ref{degree:theorem} give Definition~\ref{framework:hyp} for all finite products of the indicated charges.
+\end{theorem}
+
+\begin{proof}
+Give the product the height $h_{\mathbf n}$ in Definition~\ref{framework:hyp} and abbreviate it to $h$. Use only tuples split within the respective parents as in \eqref{framework:position}. In a product chart write $b^2$ for the sum of the squared child heights, including the heights of the unsplit factors. Choose a number $\Lambda$ larger than all retained thresholds and $10$. Use neighbourhoods where
+\begin{equation}\label{boundary:global}
+   \min_{i,\, j\ne l}|c_{ij}-c_{il}|>\Lambda b .
+\end{equation}
+The minimum ranges over existing within-parent pairs. These regions lie in the corresponding product of single-parent charts. If two such charts describe a point, in each parent take the finer description by Lemma~\ref{model:end}. Its combined $b$ is no larger than either of the original two and all its distances come from one or the other, so it again satisfies \eqref{boundary:global}. The two original arrays are admissible groupings of this one. They are comparable by the same variance argument as in Section~\ref{sec:model}, even if the two pairs witnessing noncomparability would lie in different parents. All transitions are componentwise the earlier ones.
+
+\subsection*{The topology}
+
+Add $\Sigma_{\mathbf n}$ to the reduced product as a disjoint set. At a point of type $\lambda$ take a small angular box $U$ about its normalized array, lifted to an ordered chart, with closure disjoint from all further coincidences among these centres. Choose $\delta\in(0,1)$ so small that
+\[
+ \min_{\overline U,\,i,\,j\ne l}
+ |\omega_{ij}-\omega_{il}|\,\sqrt{\delta^{-2}-1}>\Lambda .
+\]
+On the interior take all points of this chart with angles in $U$ and $x=b/h<\delta$. They are exactly \eqref{framework:star}, since $R_0=b\sqrt{x^{-2}-1}$ implies \eqref{boundary:global} for every child tuple. Before taking the phase quotient one has the entire framed chart. On the sphere quotient take the points that can be grouped within the parents with the stated multiplicities so that the normalized weighted barycentres lie in $U$ and the square root $x$ of the total within-group variance is less than $\delta$. Their barycentres have length $\sqrt{1-x^2}$ in the weighted norm. The grouping is unique up to the allowed permutations, by the chain inequality applied to the repeated unit positions with zero initial height numbers. Coincident labels cannot be put in different groups in such an array, since then the distance of their two group centres would be at most $2x$. These conditions define an open subset of the sphere quotient.
+
+These sets, together with the interior open sets, form a basis. To check this at a finer boundary point in one of the indicated sets, group its distinct entries as prescribed. In its own chart let the ratio of its new $b$ to $h$ go to zero and let its angles tend to that point. The grouped $x$ and angles tend to the prescribed boundary values by \eqref{model:variance}, since the newly grouped variance adds to the square of the new $b$. The strict separation inequality persists and all needed lower insertions are defined. This gives a smaller basic neighbourhood inside the first one, and works for a finite intersection.
+
+The space is second countable using countable boxes and widths. To separate two boundary points shrink their boxes and widths to the two points. An interior sequence lying in both families would be represented by comparable groupings, with both $b/h\to0$. In the finer one the smallest distance divided by $h$ is bounded below, so a strict grouping contradicts \eqref{model:jump}. Equal groupings give equal angular limits. This also separates boundary points from one another when combined with Hausdorffness of the sphere quotient. A finite-height point is separated from infinity since $b\ge1$. Finally any sequence of unbounded height has a subsequence approaching a boundary point. Expand each escaping parent into compact entries with diverging separations, and retain the bounded parents. Pass to limits of the positions divided by $h$. The sum of their weighted squares tends to one. Group positions with equal normalized limits within each parent. The resulting $b/h$ tends to zero by the variance identity, and the remaining distinct positions have separation comparable to $h$. Lower insertion is available since the original expanded entries were compact with divergent separations. This is convergence in the stated basis. Bounded-height sequences have convergent subsequences by properness. These arguments give compactness.
+
+They also justify the zero extensions of the cutoffs used before \eqref{framework:les}. A sequence from a cutoff support approaching a boundary point is eventually in the chart of that limit point. The limit chart cannot be strictly coarser than the support chart, by \eqref{model:jump} and the lower angular separation on the support. In the other direction the grouped angle and variance converge by \eqref{model:variance}. The support is confined to a smaller box and a strictly shorter interval, so the limiting point still lies in the original neighbourhood.
+
+\subsection*{Metric and flags}
+
+On such an angular box choose true local phase frames. The chart comparison of Theorem~\ref{degree:theorem} and the bound after Lemma~\ref{model:end} identify the metric up to uniform constants with
+\[
+      \dd R_0^2+R_0^2g_U+g_F .
+\]
+One can first work in the framed spaces and then take the infimum over all diagonal generators. Here $R_0/h=\sqrt{1-x^2}$ is bounded away from zero. Thus
+\[
+ \dd R_0=(h/R_0)\dd h-(b/R_0)\dd b,\qquad
+        |\dd b|_{g_F}\le C
+\]
+give both inequalities in \eqref{framework:metric} on putting $h=1/v$. No derivative bound on a change of the physical metric at a boundary point has been used.
+
+For a further refinement write $b'$ for its new internal height, $x'=b'/b$ for the inner ratio and $\omega'$ for the normalized array of its inner positions. The refined positions divided by $h$ are exactly
+\begin{equation}\label{boundary:flag}
+  \sqrt{1-x^2}\,\omega_{ij}
+     + x\sqrt{1-(x')^2}\,\omega'_{ijl},\qquad b'/h=xx'.
+\end{equation}
+If a group does not split its inner position is zero. For $x$ in a compact subinterval of $(0,\delta)$ and $x'$ small this describes an angular neighbourhood of the refined point whenever the inner directions stay in a box of distinct group centres. The inverse takes barycentres and residuals. This verifies the flag description also for simultaneous refinements in several parents. The phase transitions are \eqref{model:tensor} with the short transports on passage to angular frames. They are smooth on these regions. On a compact set of the finest child data, at fixed $h$ and refined angles the position derivatives in a fibre direction are bounded: differentiating $\sqrt{h^2-(b')^2}$ gives the factor $-b'/\sqrt{h^2-(b')^2}$. The connection estimates of Lemma~\ref{model:directions} and the chart metric comparisons then bound the fibre derivatives of all the inserted data. If a geometric phase is used in a finite presentation, \eqref{cover:phase-character} bounds its differential in the actual metric, so the same assertion holds in this presentation. This supplies the compact-test bounds used in Lemma~\ref{cone:natural} and \eqref{induction:restrict}. The height bounds and the remaining assertions of Definition~\ref{framework:hyp} now follow.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{intro:main}]
+Use Theorem~\ref{boundary:theorem} through the given charge. The actual quotient metric, its specified finite cover and the deck character are those of Lemmas~\ref{cover:phase} and \ref{phase:lift}. Theorem~\ref{consequence:vanish} therefore applies to the smooth closed and coclosed form of the statement. The choices of heights, sections and matching thresholds may depend on $k$ and leave the final assertion on $X_k$ unchanged.
+\end{proof}

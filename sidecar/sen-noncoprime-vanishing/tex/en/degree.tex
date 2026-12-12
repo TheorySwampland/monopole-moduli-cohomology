@@ -1,0 +1,69 @@
+\section{The number of sheets and the actual compact core}\label{sec:degree}
+
+\subsection{Escape and one end}
+
+Cut the centred model at a sufficiently large height and include its inner boundary. We claim that $F_k$ on this closed part is proper. We shall use the following elementary consequence of the uniform slice. For any measurable $D\subset\R^3$ and any two nearby points of $N_k$,
+\begin{equation}\label{degree:energy}
+ \left|\|F_A\|_{L^2(D)}-\|F_{A'}\|_{L^2(D)}\right|
+              \le C_k d_N([Q],[Q']).
+\end{equation}
+Indeed use \eqref{slice:converse} and the curvature difference formula, bounding the quadratic term by the $L^4$ norm squared. The estimate is independent of the location and size of $D$.
+
+For a sequence of heights tending to infinity choose an active chart and pass to the block limit of Lemma~\ref{block:limit}. There are at least two groups. In the iterated limit of \eqref{block:tight}, the squared curvature norm in a ball about $C_A$ tends to $2\pi K_A$ by \eqref{cover:flat-norm} and the energy identity. Contributions outside all such balls tend to zero. The averaged lift is within $C_k\epsilon$ of this direct gluing. Choose $\epsilon$ so small that the error in \eqref{degree:energy} is less than
+\[
+       \tfrac14\big(\sqrt{4\pi}-\sqrt{2\pi}\big).
+\]
+Consequently, even after an arbitrary common translation, a fixed positive amount of curvature norm escapes every fixed ball along a subsequence. A compact set of $M_k$ has a compact set of representatives in $N_k$ by a translation section. Their curvatures are uniformly tight by continuity in $L^2$ in local slices and a finite cover. Thus the sequence of images cannot stay in that compact set. Compactness of the high closed bands, including the inner edge, gives properness.
+
+The target $M_k$ has one end for $k\ge2$. In fact $X_k$ is connected and noncompact and $H_c^1(X_k)=0$ by \eqref{cover:degrees}. By \eqref{cover:balanced}, Künneth and finite transfer, $H_c^0(M_k)=H_c^1(M_k)=0$. The ordinary end sequence now gives $H^0(\text{end of }M_k)=\C$. In particular two distinct nonrelatively compact components outside any compact domain with smooth boundary would give two independent classes, by the locally constant functions on them. There is exactly one such component.
+
+Take an invariant compact smooth domain containing the image of the inner edge in its interior and fill in the relatively compact complementary components. Such a domain is obtained from a regular level of an invariant proper exhaustion, with an initial compact connecting set included if necessary. A compact smooth boundary meets only finitely many complementary components in its collar. On the remaining connected exterior $E$ the image of $F_k$ is closed by properness, open by the inverse function theorem and nonempty by escape. Hence
+\begin{equation}\label{degree:exterior}
+    F_k:F_k^{-1}(E)\longrightarrow E
+\end{equation}
+is a proper surjective local diffeomorphism, hence a finite covering. We still have to compute its degree.
+
+\subsection{An all-unit fibre}
+
+\begin{lemma}
+[Separation of unit data]
+\label{degree:unit}
+Consider two sequences of full all-unit tuples of charge $k$ for which the minimum distances tend to infinity. If the two direct outputs in $N_k$ are equal term by term, the parameters agree up to permutation for all sufficiently late terms.
+\end{lemma}
+
+\begin{proof}
+Suppose otherwise and take a subsequence of unequal tuples. By Lemma~\ref{block:limit}, each unit carries the same positive limiting energy. Thus after permutation the corresponding centres differ by bounded vectors. Indeed, after taking a subsequence each cross distance between the two arrays is bounded or diverges. A centre with no bounded counterpart would have its energy in a ball where the other curvature norm tends to zero in the iterated limit. Two bounded counterparts are excluded by separation.
+
+Use the first positions as common reference centres, translating both arrays by those positions locally. Keep the bounded offsets of the second array in the translated unit solutions. Choose common local direction frames and pass to limits for all offsets and phases. We show that the resulting pairs of limiting unit solutions are equivalent by \emph{based} gauges. Unframed convergence by itself would lose a circle at every centre.
+
+Align the bundles outside large fixed balls by \eqref{block:transport} for these bounded offsets. Extend the identifications over each ball in the corresponding local frames. Such extensions exist since the boundary gauge on a sphere extends by $\pi_2(\SU(2))=0$. One may choose them converging on compacta: extend the limiting identification once, then interpolate the small differences in a collar by logarithms. Fix these extensions once and keep the same exterior identification at all larger radii, so that subsequent diagonal limits use one comparison bundle. The fields in this common bundle have bounded $L^2$ difference. On the fixed balls this follows by local convergence. Outside them it follows from the inverse-square comparison in Lemma~\ref{block:compare}, including the singleton estimate and the small corrections. The limiting identification on each translated exterior is based, since the transport in \eqref{block:transport} over bounded offsets approaches the identity at infinity in the common framing.
+
+Equality of the two framed outputs gives a based gauge $g_\nu$ relating their representatives. By \eqref{slice:gaugediff} with the first exact field as background,
+\begin{equation}\label{degree:capacity}
+ \|g_\nu-1\|_6\le C\|\nabla_{A_\nu}(g_\nu-1)\|_2
+                        \le C\|A_\nu-A'_\nu\|_2\le C_{\mathrm{lim}}.
+\end{equation}
+Here $1$ is the identity endomorphism, which is parallel. As in the slice proof one uses positive truncations of $|g_\nu-1|$. On every fixed translated ball the first order gauge equation gives bounded $H^1$ norm, so by local compactness and diagonal extraction we get a gauge between the two limiting solutions. It is smooth by the equation, and $g_\infty-1\in L^6$ by \eqref{degree:capacity}. In the common exterior framing the radial equation has integrable coefficients $O_{\mathrm{lim}}(s^{-2})$, so the gauge has a uniform continuous limit on the sphere. The $L^6$ condition forces that limit to be the identity. Thus the limiting solutions coincide as framed unit monopoles.
+
+The unit space is $\R^3\times S^1$ with its product metric. Consequently the offsets and phase differences tend to zero in the common frames. For the last step use a fixed-radius parameter ball about the first tuple. It lies in a smooth angular gauge for large separation, has no permutation identifications and has a Euclidean product norm uniformly equivalent to \eqref{glue:input}. Both the differential and its inverse are bounded there by Lemma~\ref{glue:direct}. A segment joining the two nearby tuples would map to a loop of length $o(1)$ in a common normal ball of $N_k$. Contract it by straight-line contraction in normal coordinates with base point fixed. Every loop in the contraction has length $o(1)$ uniformly, by Lemma~\ref{slice:uniform}. Each lifts starting at the first tuple, since the inverse differential bound prevents a lift of such length from leaving the parameter ball. Local inversion and continuation give continuous dependence on the contraction parameter. The endpoints stay in a discrete fibre, hence are constant. The contracted loop lifts to the constant path, so the two tuples coincide, a contradiction.
+\end{proof}
+
+\subsection{Degree one and extension}
+
+Choose distinct unit positions in weighted centre zero, and dilate them by a factor tending to infinity. The phases may be arbitrary. On this sequence only the all-unit chart is active eventually, since every strict grouping has $b_\mu\to\infty$ by \eqref{model:jump} and the active heights in \eqref{assembly:cut} are bounded. Thus the lift there is exactly the direct gluing. Its centred image escapes and eventually lies in $E$.
+
+If these images had additional preimages along a subsequence, translate those preimages in the full parameter spaces so that the two full outputs agree. This is possible by equivariance and freeness of translations. The additional preimages must escape, since compact sets have compact image. Choose an active chart for them and pass to its bounded groups. For each fixed large $B$ a ball of radius $B$ in the first, all-unit configuration captures in the upper limit at most the curvature norm $\sqrt{2\pi}$ of one unit, even if the ball moves. Indeed use the disjoint, arbitrarily large fixed balls of the block convergence and their vanishing exterior tail. In the second configuration a group of charge at least two would, as $B\to\infty$, capture curvature norm at least $\sqrt{4\pi}$ before averaging. The bound \eqref{degree:energy} and our choice of $\epsilon$ rule this out. Therefore all groups are single units. The active chart at the additional preimage must itself be the all-unit chart with $d_\lambda\to\infty$. Again \eqref{model:jump} excludes every other active chart, so both outputs are direct. Lemma~\ref{degree:unit} contradicts the additional preimage.
+
+We have obtained a one-point fibre of \eqref{degree:exterior}. The covering is a diffeomorphism since $E$ is connected. Choose an invariant, slightly larger actual compact domain whose boundary has a two-sided collar in $E$. Use this diffeomorphism on the collar to attach the actual domain to the model exterior. Properness ensures that this changes the model only in bounded height. On the resulting centred framed model $F_k$ is a global circle-equivariant diffeomorphism. Extend the height smoothly and invariantly with values at least one, and interpolate the model metric with the pulled-back actual metric on a compact band. On that band all comparisons have finite constants. Increase the retained threshold to $\Lambda_k$ so that all charts with $d_\lambda>\Lambda_k b_\lambda$ remain in the unchanged exterior. This is possible since $h$ is bounded below by a positive multiple of $d_\lambda$. The escape property survives by Lemma~\ref{model:end}.
+
+The value of $\widetilde F_k$ at $C=0$ now gives a translation section over the actual exterior. Its displacement from an orthogonal section is a smooth invariant $\R^3$-valued function, so it extends using a cutoff inside the collar. This defines $\sigma_k$ and \eqref{assembly:lift} globally. No bound on its value on the entire end was needed. The result of the induction can be recorded as follows.
+
+\begin{theorem}
+[Identification of the framed end]
+\label{degree:theorem}
+For each finite upper charge the open models of Section~\ref{sec:model} and the identifications \eqref{assembly:lift} exist at every charge up to that bound. Each $F_a$ compares the centred model metric uniformly with the actual centred metric. Any prescribed positive upper bounds in Definition~\ref{assembly:accuracy} may be imposed when choosing the models.
+\end{theorem}
+
+\begin{proof}
+At charge $k$ take the lower accuracies less than a common $\epsilon$ small enough for Lemma~\ref{assembly:overlap}, the mean and the energy separation just used, and so small that $C_k\epsilon$ meets the requested accuracy. These choices involve only constants of the actual spaces through charge $k$, the number of groupings, and the fixed cutoff profiles. Invoke the lower assertion with these smaller bounds and any earlier requirements. The auxiliary direction thresholds can be fixed for the whole finite induction in advance. After the lower identifications are fixed choose $\Lambda$, then the $H_l,D_l$ and the finite set of active levels. Lemma~\ref{assembly:overlap} and the mean give the accuracy estimate. The covering and attachment argument gives the identification. Charge one starts the induction with no proper splitting.
+\end{proof}

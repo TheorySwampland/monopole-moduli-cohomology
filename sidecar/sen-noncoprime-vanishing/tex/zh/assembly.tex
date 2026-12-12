@@ -1,0 +1,95 @@
+\section{在实际带标架空间上的整体拼合}\label{sec:assembly}
+
+引理~\ref{model:end} 的模型尚未指定内部填充。现在先构造无穷远处的识别，再用实际紧核填充。比较各映射之前，两边都将保留完整的平移坐标。
+
+\subsection{加强的归纳命题}
+
+以 $Y_a^{\mathrm{fr}}$ 记荷 $a$ 的去平移带标架模型及其圆作用。上标用来与共振球面商 $Y$ 区分。我们要构造圆等变微分同胚 $F_a:Y_a^{\mathrm{fr}}\to M_a$，满足一致双向度量界。同时保留一个提升
+\begin{equation}\label{assembly:lift}
+  \widetilde F_a(C,z)=t_C\sigma_a(F_a(z)),
+  \qquad (C,z)\in\R^3\times Y_a^{\mathrm{fr}}.
+\end{equation}
+在荷一时选定平移原点，取通常的标架圆。在 \eqref{model:admit} 中，我们用 $F_{a_i}$ 将低荷模型与其实际去平移空间识别。给所有子簇位置同时加上 $C$ 就得到允许任意平移的完整图，$C$ 为各位置的加权中心。给定位置和子簇数据，以 $G_\lambda$ 记先作第~\ref{sec:model} 节的短弧识别，再用引理~\ref{glue:direct} 得到的映射。在 \eqref{glue:input} 中使用已保留的 $\sigma_{a_i}$。这样 $G_\lambda$ 在完整图的相应部分上良定义。
+
+\begin{definition}
+若到同一 $N_a$ 的两个局部微分同胚 $f_1,f_2$ 在一点满足下式，就称它们在该点的误差至多为 $\epsilon$。
+\begin{equation}\label{assembly:error}
+ d_N(f_1,f_2)\le\epsilon,\qquad
+ \Delta(\dd f_1 V,\dd f_2 V)
+          \le \epsilon\big(|\dd f_1 V|+|\dd f_2 V|\big)
+ \quad\text{for all }V .
+\end{equation}
+只使用小于凸性半径某固定比例的误差。若对每个图内任意固定的低荷分量紧集，当 $d_\lambda$ 充分大时 $\widetilde F_a$ 和 $G_\lambda$ 满足 \eqref{assembly:error}，且关于共同平移一致，就称该提升具有\emph{精度 $\epsilon$}。阈值可依赖紧集。
+\label{assembly:accuracy}
+\end{definition}
+
+下面归纳证明，对于任意固定的磁荷上界和任意预先指定的各层正精度上界，都存在第~\ref{sec:model} 节及 \eqref{assembly:lift} 的数据。构造可以随所要求的精度而变。在新的磁荷 $k$ 处，设所有低荷精度至多为 $\epsilon$。我们将在舍去一个紧集后，对磁荷 $k$ 得到上界 $C_k\epsilon$，其中 $C_k$ 不依赖低荷模型常数。对 $\epsilon$ 的小量要求将只依赖于 $k$。常数的这一选择顺序很关键。
+
+\subsection{无循环地选择紧族与阈值}
+
+选取 $H_l\to\infty$，$H_{l+1}>4H_l$，首项大于一，并大于各低荷高度微分在实际度量下的界乘以一个充分大的只依赖磁荷的常数。在第 $l$ 级考虑满足 $b_\lambda\le2H_l$ 的所有数组。这些内部数据连同相位作用构成紧集。选 $D_l>4D_{l-1}$（从 $D_0=1$ 开始），使得在 $d_\lambda\ge D_l$ 时且数据略作扩大后，以下要求均成立。
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $D_l>4\Lambda H_l$。直接拼接有定义，其微分范数介于 \eqref{glue:input} 的范数的 $1/2$ 倍和 $2$ 倍之间。
+\item 每个至少含两个子簇的真子集 $A$ 的数组在相对 $C_A$ 的坐标中落在保留的低荷图内，其直接拼接与 $\widetilde F_{K_A}$ 满足荷 $K_A$ 的精度估计。这里及下文的子集比较都包括该子集的共同平移。
+\item 在 \eqref{glue:input} 的物理局部标架中，$D_l^{-1}\max_i|\dot c_i|\le |V|_{\mathrm p}$。引理~\ref{glue:direct} 中为收缩所需的估计，对上述所有子集也都成立。
+\end{enumerate}
+
+事实上，$d_{\lambda|A}\ge d_\lambda$、$b_{\lambda|A}\le b_\lambda$，且子集只有有限多个。固定 $H_l$ 后，各截面 $\sigma_{a_i}$ 在相应紧集上的导数有界。在真实局部相位标架中，由正交投影，\eqref{glue:input} 控制去平移后的子簇速度。扣除相应截面的速度后，利用 \eqref{cover:flat-norm} 即得中心速度的界 $C_{H_l}|V|_{\mathrm p}$。因此总可以满足 (iii)。本级无须事后再增大 $H_l$。
+
+在正半轴上取值于 $[0,1]$ 的光滑截断 $\beta,\gamma$，令 $\beta$ 在 $1$ 以内为一，从 $2$ 起为零，$\gamma=1-\beta$。对有限的 $L_0$ 定义
+\begin{equation}\label{assembly:cut}
+ \theta_\lambda=
+  1-\prod_{l=1}^{L_0}
+   \left(1-\beta(b_\lambda/H_l)\prod_{i<j}\gamma(d_{ij}/D_l)\right).
+\end{equation}
+将它在图外延拓为零。由 (i)，即使在换图附近，支集仍在定义域内部。更明确地说，若支集中的序列高度有界，因严格准入不等式留有余量，就有子列在同一图内收敛。它在 Hausdorff 商内不会积聚到缺失的边缘。存在有限的 $L_0$ 使每个充分高的点上至少一个 $\theta_\lambda$ 为一。否则可取高度趋于无穷的序列，在 $l\to\infty$ 时前 $l$ 级均未能覆盖相应点。由引理~\ref{model:end}，某子列在一个固定图中满足 $b_\lambda$ 有界而 $d_\lambda\to\infty$，故有一个固定级别就足够，矛盾。
+
+在任一参数处，至多一个 $b_\lambda$ 截断有非零导数，对每个点对也至多一个距离截断有非零导数。当某一级对导数有贡献时，必有 $b_\lambda\le2H_l$，且各距离均至少为 $D_l$，故可使用该级的界 (iii)。因高度与相位无关，由 $H_1$ 的选择和 (iii) 得到内在界
+\begin{equation}\label{assembly:dercut}
+  |\dd\theta_\lambda(V)|\le C_k|\dd G_\lambda V|
+\end{equation}
+在其支集上成立，且与 $L_0$ 和各紧集大小无关。因此这里无须选取一个对一切可能的紧核都适用的固定最小分离距离。
+
+\subsection{比较所有参与拼合的映射}
+
+在 \eqref{assembly:cut} 的支集上称相应图为参与图。扣除标号识别后，高处每点的参与图数有统一上界。我们还将与一张\emph{检验图}比较，即指定任意一个固定紧族中的分量，令 $d_\lambda\to\infty$ 所得的直接拼接。这张图无须参与拼合。
+
+\begin{lemma}
+[重叠估计]
+\label{assembly:overlap}
+在去平移模型的某个紧集之外，任意两个参与拼接的误差至多为 $C_k\epsilon$。对检验拼接与每个参与拼接，当检验图中的分离距离充分大时也有相同的界。常数与所有紧族无关。只有舍去的区域和所需的分离距离可依赖这些紧族。
+\end{lemma}
+
+\begin{proof}
+在所述重叠域中取任意逃逸序列。由平移等变性可固定各点的共同中心，同时保留任意平移速度。取子列后固定图类型和支集所对应的级别。因此两图分量均在紧集内。由链性质，可取较细的带标号数组为共同数组。在其中按第~\ref{sec:block} 节取子列，将相互距离有界的中心归组，记所得分组为 $\mu$。它至少有两组。从共同数组过渡到任一图时，每次合并只涉及同一个 $\mu$ 组内的标号，因为其组内方差由该图有界的 $b^2$ 控制。反过来，不同 $\mu$ 组中所得中心的距离趋于无穷。因此从任一图出发都会得到同一分组 $\mu$。它最终满足准入条件，内部高度有界，且由引理~\ref{model:end}，合并后的模型数据\emph{准确相同}。在检验图中，各 $\mu$ 组已是该图的单元素组。
+
+下面指明到底在比较哪些低磁荷物理参数。在局部方向片上平凡化 $\mu$ 的外部相位线，并向真实方向输运一次。在组 $A$ 内，\eqref{model:direction} 中的方向恰为低阶方向。对跨组点对，从规定的共同方向到真实组方向和真实点对方向的两条短弧有相同起点，终点相差 $O_{\mathrm{lim}}(d_{\mathrm{out}}^{-1})$。对有界速度，两者的一阶变分之差为 $o(1)$，因为组内偏移和速度有界，而一切跨组距离趋于无穷。由短弧平行移动的光滑依赖及第~\ref{sec:block} 节的径向标架比较，线丛的识别及其导数也有相同的结论。特别地，两份组标架之间没有残留的常值旋转。式 \eqref{model:tensor} 通过对角作用将外部相位传给 $A$ 内的每个分量。固定组数据时，此作用为等距，且外部方向规范的变分趋于零。
+
+为检验微分界，将 $V_\nu$ 归一化为
+\begin{equation}\label{assembly:unit}
+  |\dd G_\lambda V_\nu|+|\dd G_{\lambda'} V_\nu|=1 .
+\end{equation}
+由 (i) 和紧性，两套参数中的速度都有界，此步的界允许依赖紧族。故可在两图中同时对相对于组中心的位置、相位、子簇点和速度取极限。由 (ii)，分组微分只用到定义域内紧集上的低荷映射和刚估计的外部标架导数。两边在模型中得到的极限组点及速度相同。也可以先对到 $\mu$ 的严格过渡求导，再取极限得到这一点。这里未从长度的微小变化推断切向量的方向相同。
+
+在组 $A$ 内，将每个物理输出的极限与共同模型点的提升 $\widetilde F_{K_A}$ 比较，移去中心参数 $C_A$，保留速度 $\dot C_A$。若为单元素组，由 \eqref{assembly:lift}，输出恰为该提升。否则，由引理~\ref{block:limit}，极限输出为有界数组的直接拼接，继承的界 (ii) 适用于此数组。特别地，比较在\emph{完整}目标空间 $N_{K_A}$ 内进行。若在此处将两份输出各自平移到其正交中心，不同组可能引入不同的平移。保留 \eqref{assembly:lift} 选取的截面便避免了这项误差。
+
+因此两份极限输出在每组中的距离至多为 $2\epsilon$。相应的速度差由 $C_k\epsilon(|V_A|+|W_A|)$ 控制。事实上，\eqref{assembly:error} 使两边速率均可比于共同提升的速率，而在引理~\ref{slice:uniform} 的一致坐标中，三次平行移动与恒等的差均为 $O_k(\epsilon)$。由引理~\ref{block:limit}，在归一化 \eqref{assembly:unit} 下有 $M_*\le1$。于是 \eqref{block:comparisondata} 中 $\eta+D_*\le C_k\epsilon$。应用引理~\ref{block:compare} 便得到上极限意义下的所需估计。因 $\epsilon>0$，再将常数固定地放大一次，对任何违反估计的序列用反证法即得结论。最后一步中的所有常数只依赖固定的磁荷。特别地，没有用大紧族上外层拼接的任何导数常数去乘低荷误差。
+\end{proof}
+
+\subsection{均值提升}
+
+在足够高的部分令 $w_\lambda=\theta_\lambda/\sum_\nu\theta_\nu$，取 $G_\lambda$ 以 $w_\lambda$ 为权的黎曼重心。准确地说，取 $\sum_\lambda w_\lambda d_N(y,G_\lambda)^2/2$ 在附近的唯一极小点。为明确选择的一致性，写出相应估计。若 $\epsilon$ 很小，所有有贡献的点都落在一个半径 $C_k\epsilon$ 的球内。由引理~\ref{slice:uniform}，半径扩大四倍的同心球强凸。在球面上函数值高于球心处。在球内，每个距离平方的一半的 Hessian 在正交单位标架中为恒等加 $O_k(\epsilon)$。这由沿短测地线积分 Jacobi 方程及一致坐标给出的曲率界可知。因而极小点唯一，与每个输入点的距离均为 $O_k(\epsilon)$，以其中任一点为比较球球心所得结果相同。最后一点可在包含所有比较球的更大球内用同样的严格凸性证明。
+
+记极小点为 $\widetilde F_k$。因 Hessian 可逆且支集在定义域内留有余量，它光滑。对方程
+\[
+ \sum_\lambda w_\lambda\exp_{\widetilde F_k}^{-1}(G_\lambda)=0
+\]
+沿 $V$ 求导。除了刚估计的 Hessian 之外，各端点变量的导数由同一 Jacobi 方程可知，是到极小点的平行移动加上算子范数为 $O_k(\epsilon)$ 的项。对任一参与图 $\lambda_0$，由 \eqref{assembly:dercut} 和引理~\ref{assembly:overlap} 有
+\[
+ \sum_\lambda|\dd w_\lambda(V)|\le C_k|\dd G_{\lambda_0}V|,\qquad
+ \Delta(\dd\widetilde F_k V,\dd G_{\lambda_0}V)
+                 \le C_k\epsilon|\dd G_{\lambda_0}V|.
+\]
+在第二个不等式中，权导数所乘的逆指数向量大小为 $O_k(\epsilon)$，平行移动后的各输入速度之差为 $O_k(\epsilon)|\dd G_{\lambda_0}V|$。因此当 $\epsilon$ 充分小时，$\widetilde F_k$ 为局部微分同胚。由引理~\ref{assembly:overlap} 对检验图重复此论证，就得到任意固定紧族所需的 $C_k\epsilon$ 精度，包括未参与取均值的紧族。
+
+唯一性给出平移和总相位等变性。映射下降为去平移模型到 $M_k$ 的局部微分同胚 $F_k$。在有限个参与支集的并上，范数 \eqref{glue:input} 与加上共同平移项的模型范数一致等价。事实上，这些子簇紧集上的截面位移及其导数有界，平移度量为常数，相位标架比较已在第~\ref{sec:model} 节验证。这里的常数允许依赖选定的有限族。对共同平移向量取下确界保持两个方向的不等式，因而得到 $F_k$ 所需的度量比较。再对圆作用同样取商即可得到约化空间的比较。
