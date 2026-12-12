@@ -21,7 +21,7 @@ At zero weight $L=t/2$ is strictly between zero and $t$. Only degrees $I$ and $I
 Write $\rho=h_k$ lifted to $X_k$ and $g'=\rho^{-2}g_k$. The function $\log\rho$ is proper and has bounded $g'$-gradient, so $g'$ is complete. In dimension $2h_*$ the Hodge star on $h_*$-forms and their $L^2$ inner product are unchanged by this conformal rescaling. Let $\omega$ be a smooth form in the second space of \eqref{consequence:zero}. Then $\omega\in L^2(g')$, $\dd\omega=0$ and $\dd^*_{g'}\omega=0$, the last equality following from $\dd(*_{g_k}\omega)=0$. The first assertion supplies an actual primitive
 \[
  \eta\in L^2\Omega^{h_*-1}(X_k,g'),\qquad
- \dd\eta=\omega\quad\text{in }\mathcal D'(X_k).
+ \dd\eta=\omega\quad\text{in }\mathcal{D}'(X_k).
 \]
 Choose $0\le\chi\le1$ smooth on $[0,\infty)$, equal to one on $[0,1]$ and supported in $[0,2]$. Put $\chi_T=\chi(\log\rho/T)$. Then $|\dd\chi_T|_{g'}\le C/T$. Test the distributional identity against $\chi_T\omega$. All pairings in the next display use $g'$.
 \begin{equation}\label{consequence:cutoff}
@@ -40,14 +40,14 @@ Dominated convergence gives $\|\omega\|_2^2=0$. This argument requires neither a
 The following comparison concerns the specific formulas of \cite[\S\,6]{KR}, version 3. We distinguish a direct integrability test from consequences of the product calculation. At charge two the known circle-fibred end of the Atiyah--Hitchin metric \cite{AH,HHM} gives, for an inverse radius $x$, a conformal cusp metric comparable to
 \[
  \frac{\dd x^2}{x^2}+g_{\mathrm{ang}}+x^2\theta^2,
- \qquad \dim_{\R}(\text{angular base})=2 .
+ \qquad \dim_{\R} B_{\mathrm{ang}}=2 .
 \]
-Here $\theta$ is a connection form. The volume is comparable to $x\,\dd x/x$ times a smooth measure on the cross section. A closed function on a connected space is constant. Its weighted norm is finite precisely when
+Here $g_{\mathrm{ang}}$ is the metric of the angular base $B_{\mathrm{ang}}$ and $\theta$ is a connection form. The volume is comparable to $x\,\dd x/x$ times a smooth measure on the cross section. A closed function on a connected space is constant. Its weighted norm is finite precisely when
 \begin{equation}\label{consequence:threshold}
    \int_0^\delta x^{1-2u}\frac{\dd x}{x}<\infty
-       \quad\Longleftrightarrow\quad u<\tfrac12 .
+       \quad\Longleftrightarrow\quad u<\tfrac{1}{2} .
 \end{equation}
-This test is unaffected by passage to the double cover. With the norm of \cite[(3.2)--(3.3)]{KR} it excludes the full claimed range $0<\epsilon<1$ in \cite[(6.1)]{KR}, for example at $u=3/4$. It also affects the next calculation even when $\epsilon$ is small. For $M_a$ (denoted $\mathcal N_a$ in that article), Lemma~\ref{cover:phase} and \eqref{induction:warp} give
+This test is unaffected by passage to the double cover. With the norm of \cite[(3.2)--(3.3)]{KR} it excludes the full claimed range $0<\epsilon<1$ in \cite[(6.1)]{KR}, for example at $u=3/4$. It also affects the next calculation even when $\epsilon$ is small. For $M_a$ (denoted $\mathcal{N}_a$ in that article), Lemma~\ref{cover:phase} and \eqref{induction:warp} give
 \begin{equation}\label{consequence:phase}
  \WH^j(M_a,u)=
  \WH^j(X_a,u-1/2)_0\oplus
@@ -60,7 +60,15 @@ In particular the phase term for $j=1$, $u=\epsilon>0$, uses weight $\epsilon+1/
 \]
 Each indicated group is a line. Indeed, in \eqref{induction:table} take $I=0$, $t=1$ and then use the two shifts of \eqref{consequence:phase}.
 
-Under the cluster comparison in charge three the same calculation gives
+To compare weights attached to different descriptions of the same end, we record why the radius here is intrinsic up to constants. For a fixed point $o$, the unscaled distance on a connected product in Definition~\ref{framework:hyp} satisfies
+\[
+                 h_{\mathbf{n}}\asymp 1+\operatorname{dist}_{g_{\mathrm{b}}}(o,\cdot).
+\]
+Boundedness of $\dd h_{\mathbf{n}}$ gives one inequality. Cover the boundary by finitely many boxes of \eqref{framework:star} with widths $\delta/4$ whose charts are defined up to $\delta$. Outside a compact set a point is in one of them. Increase $v$ to $2v$ at fixed $y,z$. The length is at most $C/v$ by \eqref{framework:metric} and the height has halved. Repeat until reaching the compact set. Summing a geometric series gives the reverse inequality. The proof also works in framed charts and after lifting paths to a connected finite cover, since the inverse image of the compact set is compact.
+
+For a quasi-fibred boundary metric the same proof applies to the reciprocal of the total defining function $\widehat{v}=\prod_i x_i$. In a collar of a face with $x_i$ small, double $x_i$ at fixed face point. This doubles $\widehat{v}$, and the radial term in \cite[(2.4)--(2.8)]{KR} bounds the length by $C/\widehat{v}$, uniformly also near the other faces. Indeed the model (2.7) with that defining function and any other such metric are positive definite on the same rescaled tangent bundle over the closed collar, hence uniformly comparable there. The same term bounds $\dd(1/\widehat{v})$. Thus whenever the actual metric has the geometry assumed there, $\widehat{v}\asymp v$ for the present comparison. The equal multiweight of \cite[(3.11)]{KR} is exactly $\widehat{v}^{u}$, so the conformal metrics and graph norms in the two descriptions are equivalent. No separate face weight is being substituted for the total one.
+
+Under the cluster comparison in charge three and for $0<\epsilon<1/2$, the same calculation gives
 \begin{equation}\label{consequence:three}
  \WH^5(M_3,\epsilon)=
  \WH^5(X_3,\epsilon-1/2)_0\oplus
@@ -81,3 +89,16 @@ For $k=4$ the two target characters give the following check of the common scale
 \end{array}
 \]
 In the second row only the $(2,2)$ splitting is resonant. The two factors carry the odd charge-two character. Their ordinary lines already use up four degrees. At the exchange of the two clusters the relative circle covector changes sign, and at zero weight that covector is above the local cutoff. In the first row, the same splitting has two nonprimitive factors and a circle. Formula \eqref{induction:warp} on its fibre has $t'=2$ and gives degrees $0,1,8,9$. In particular a class of degree four on just one factor cannot be counted as an independent weighted class on that product. Neither row has a degree-six class.
+
+\subsection{A critical row at charge six}
+
+The example $(k,p)=(6,3)$ tests the part of the argument that cannot be seen at charge four. Now $q=2$, $d=3$, $I=6$, $t=2$ and $L=1$ at zero weight. There are two proper resonant types. The splitting $(3,3)$ is absent because the denominator of the reduced ratio does not divide three. For the surviving types, \eqref{induction:cut} and \eqref{induction:invariant} give
+\begin{equation}\label{consequence:six}
+ \begin{array}{c|cccc|cc}
+  \lambda&e&t'&f&J&\cH^6(\cB_0)_\lambda&\cH^8(\cB_0)_\lambda\\
+  \hline
+  (4,2)&1&1&17&17/2&\C&\cD\\
+  (2,2,2)&2&0&14&7&\C&\cD\otimes V_3
+ \end{array}
+\end{equation}
+The last two columns are stalks. At $(4,2)$ one relative circle covector shifts the internal weight to $1/2$. This is the lower endpoint for $t'=1$, so a degree-seven radial class of the inner product contributes in degree eight. At $(2,2,2)$ the same degree is $J+1$. There the radial quotient comes directly from the outer variable. On resolving the first cluster of charge four, the old relative covector spans the line $(z,z,-2z)$ in $V_3$. This is precisely the invariant line of the transposition of the first two children, as in \eqref{phase:mean}. The two entries therefore belong to one sheaf. Neither the trivial nor the orientation character occurs in $V_3$, so this sheaf has zero cohomology on $S^5/S_3$. Only degrees $6$ and $14$ remain globally, leaving the target degree $10$ empty.

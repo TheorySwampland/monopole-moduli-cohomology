@@ -10,10 +10,10 @@
    E(Q)&=*F_A-\dd_A\Phi, & D_Q\xi&=(\dd_A\xi,[\Phi,\xi]),\\
    L_Q&=\begin{pmatrix} *\dd_A&-\dd_A\\-\dd_A^*&0\end{pmatrix}
              +\operatorname{ad}\Phi, &
-   \mathcal X_Q&=H^1_A,\qquad \mathcal Y=L^2\cap L^{6/5}.
+   \mathcal{X}_Q&=H^1_A,\qquad \mathcal{Y}=L^2\cap L^{6/5}.
  \end{aligned}
 \end{equation}
-$L_Q$ 的两行是 $E'(Q)$ 和 $-D_Q^*$。采用范数 $\|b\|_{\mathcal X_Q}=\|b\|_2+\|\nabla_A b\|_2$，交空间取范数之和。对场对使用索伯列夫范数时，形式因子取欧氏联络。以 $\mathcal E_Q$ 表示光滑紧支撑截面在平方范数 $\|\nabla_A u\|_2^2+\|[\Phi,u]\|_2^2$ 下的完备化。无穷小规范变换也用同一记号。以下估计假设
+$L_Q$ 的两行是 $E'(Q)$ 和 $-D_Q^*$。采用范数 $\|b\|_{\mathcal{X}_Q}=\|b\|_2+\|\nabla_A b\|_2$，交空间取范数之和。对场对使用索伯列夫范数时，形式因子取欧氏联络。以 $\mathcal{E}_Q$ 表示光滑紧支撑截面在平方范数 $\|\nabla_A u\|_2^2+\|[\Phi,u]\|_2^2$ 下的完备化。无穷小规范变换也用同一记号。以下估计假设
 \begin{equation}\label{slice:energy}
  \|F_A\|_2+\|\nabla_A\Phi\|_2+\|\Phi\|_\infty\le M,\qquad
  \|E(Q)\|_{3/2}\le\epsilon_0 .
@@ -26,7 +26,7 @@ $L_Q$ 的两行是 $E'(Q)$ 和 $-D_Q^*$。采用范数 $\|b\|_{\mathcal X_Q}=\|b
 若 $\epsilon_0$ 充分小，则存在右逆 $S_Q$，其像垂直于 $\ker_{L^2}L_Q$，且
 \begin{equation}\label{slice:bound}
  \|S_Q f\|_2\le C\|f\|_{6/5},\qquad
- \|S_Q f\|_{\mathcal X_Q}\le C_M\|f\|_{\mathcal Y}.
+ \|S_Q f\|_{\mathcal{X}_Q}\le C_M\|f\|_{\mathcal{Y}}.
 \end{equation}
 在固定丛识别下，向核的正交投影 $P_Q$ 随 $Q$ 的小 $L^3$ 变化而在算子范数中光滑变化。在一个固定小球内，其导数界与单极子的位置无关。
 \end{lemma}
@@ -37,35 +37,35 @@ $L_Q$ 的两行是 $E'(Q)$ 和 $-D_Q^*$。采用范数 $\|b\|_{\mathcal X_Q}=\|b
  L_Q L_Q^*=\nabla_A^*\nabla_A-(\operatorname{ad}\Phi)^2+C(E),
  \qquad |C(E)u|\le C|E||u|.
 \end{equation}
-例如，将协变导数交换次序可得作用在 $(a,\varphi)$ 上的附加项为 $\sum_{j,l}\varepsilon_{ijl}[E_j,a_l]-[E_i,\varphi]$ 和 $\sum_i[E_i,a_i]$。在精确解处这给出 \cite[式 (2.49)]{KS}。由 Kato 不等式和标量索伯列夫不等式有 $\|u\|_6\le C\|\nabla_Au\|_2$。因此 $T_Q=L_Q^*:\mathcal E_Q\to L^2$ 有双向范数界，因为其范数平方的误差至多为 $C\epsilon_0\|\nabla_Au\|_2^2$。方程
+例如，将协变导数交换次序可得作用在 $(a,\varphi)$ 上的附加项为 $\sum_{j,l}\varepsilon_{ijl}[E_j,a_l]-[E_i,\varphi]$ 和 $\sum_i[E_i,a_i]$。在精确解处这给出 \cite[式 (2.49)]{KS}。由 Kato 不等式和标量索伯列夫不等式有 $\|u\|_6\le C\|\nabla_Au\|_2$。因此 $T_Q=L_Q^*:\mathcal{E}_Q\to L^2$ 有双向范数界，因为其范数平方的误差至多为 $C\epsilon_0\|\nabla_Au\|_2^2$。方程
 \begin{equation}\label{slice:variational}
-  (T_Q u,T_Q w)_2=(f,w)\qquad(w\in\mathcal E_Q)
+  (T_Q u,T_Q w)_2=(f,w)\qquad(w\in\mathcal{E}_Q)
 \end{equation}
-由强制型双线性形式定理有唯一解。令 $S_Q f=T_Qu$。用紧支撑截面检验即得 $L_Q S_Q f=f$。在 $\mathcal E_Q$ 中逼近给出正交性，从而证明第一个估计。
+由强制型双线性形式定理有唯一解。令 $S_Q f=T_Qu$。用紧支撑截面检验即得 $L_Q S_Q f=f$。在 $\mathcal{E}_Q$ 中逼近给出正交性，从而证明第一个估计。
 
 在 $L_Q^*L_Q$ 中，曲率项受 $C(|F_A|+|\nabla_A\Phi|)$ 控制。相应二次型的绝对值不超过
 \[
  C M\|b\|_4^2\le C M\|b\|_2^{1/2}\|\nabla_A b\|_2^{3/2}
- \le \tfrac12\|\nabla_A b\|_2^2+C_M\|b\|_2^2.
+ \le \tfrac{1}{2}\|\nabla_A b\|_2^2+C_M\|b\|_2^2.
 \]
 因此
 \begin{equation}\label{slice:graph}
- \|b\|_{\mathcal X_Q}\le C_M(\|L_Q b\|_2+\|b\|_2).
+ \|b\|_{\mathcal{X}_Q}\le C_M(\|L_Q b\|_2+\|b\|_2).
 \end{equation}
 先对紧支撑截断应用此估计，再令截断半径增大。光滑背景下的内部椭圆正则性保证这对 $L^2$ 分布解也成立。将其用于 $S_Q f$ 就得到第二个估计。
 
-对 $L^3$ 扰动 $b$，$T_Q$ 的改变量是乘法算子，从 $\mathcal E_Q$ 到 $L^2$ 的范数至多为 $C\|b\|_3$。同一估计也识别了邻近的能量完备化。此处 $T_Q$ 上的星号表示相对于固定能量空间的希尔伯特伴随，于是有
+对 $L^3$ 扰动 $b$，$T_Q$ 的改变量是乘法算子，从 $\mathcal{E}_Q$ 到 $L^2$ 的范数至多为 $C\|b\|_3$。同一估计也识别了邻近的能量完备化。此处 $T_Q$ 上的星号表示相对于固定能量空间的希尔伯特伴随，于是有
 \begin{equation}\label{slice:proj}
   P_Q=\id-T_Q(T_Q^*T_Q)^{-1}T_Q^* .
 \end{equation}
 由能量空间上的可逆性及逆算子求导公式即得结论。这里无需未加权 $L^2$ 空间中存在正谱隙。
 \end{proof}
 
-对 $b=(a,\varphi)$，以 $N(b)$ 表示 $E(Q+b)$ 中的二次项，给它补上零的第二分量。所需指数为 $4$ 和 $12/5$，故从 $\mathcal X_Q$ 到 $\mathcal Y$ 有估计 $C\|b\|_{\mathcal X_Q}^2$。极化估计只差数值常数。在 \eqref{slice:energy} 下，若 $\|E(Q)\|_{\mathcal Y}$ 充分小，则方程
+对 $b=(a,\varphi)$，以 $N(b)$ 表示 $E(Q+b)$ 中的二次项，给它补上零的第二分量。所需指数为 $4$ 和 $12/5$，故从 $\mathcal{X}_Q$ 到 $\mathcal{Y}$ 有估计 $C\|b\|_{\mathcal{X}_Q}^2$。极化估计只差数值常数。在 \eqref{slice:energy} 下，若 $\|E(Q)\|_{\mathcal{Y}}$ 充分小，则方程
 \begin{equation}\label{slice:correction}
  b=-S_Q\big((E(Q),0)+N(b)\big)
 \end{equation}
-在半径 $2C_M\|E(Q)\|_{\mathcal Y}$ 的球内给出收缩，从而得到处于背景规范的精确解。这个构造在保持标架的丛同构下自然。对固定光滑族，场的增量在局部固定的 $\mathcal X$ 空间内光滑变化时，$S_Q$ 从 $\mathcal Y$ 到该空间也光滑变化。事实上，\eqref{slice:variational} 给出到 $L^2$ 的光滑依赖，对 $L_Q S_Q f=f$ 求导再用 \eqref{slice:graph} 即得提升。$L^3$ 系数与 $H^1_A$ 截面之积属于 $L^2$。先用差商作同一估计，即可保证提升之前的求导合法。
+在半径 $2C_M\|E(Q)\|_{\mathcal{Y}}$ 的球内给出收缩，从而得到处于背景规范的精确解。这个构造在保持标架的丛同构下自然。对固定光滑族，场的增量在局部固定的 $\mathcal{X}$ 空间内光滑变化时，$S_Q$ 从 $\mathcal{Y}$ 到该空间也光滑变化。事实上，\eqref{slice:variational} 给出到 $L^2$ 的光滑依赖，对 $L_Q S_Q f=f$ 求导再用 \eqref{slice:graph} 即得提升。$L^3$ 系数与 $H^1_A$ 截面之积属于 $L^2$。先用差商作同一估计，即可保证提升之前的求导合法。
 
 \subsection{外区正则性与标架}
 
@@ -106,7 +106,7 @@ $L_Q$ 的两行是 $E'(Q)$ 和 $-D_Q^*$。采用范数 $\|b\|_{\mathcal X_Q}=\|b
 \begin{lemma}
 [一致切片]
 \label{slice:uniform}
-固定磁荷且质量为一时，\eqref{slice:chart} 在一切带标架单极子处给出共同正半径的嵌入坐标球。度量矩阵及其逆一致有界，直至二阶的导数也一致有界。特别地，存在共同的正凸性半径。若同一丛上的两个带标架精确场满足 $\|Q'-Q\|_{\mathcal X_Q}\le\eta$，其中 $\eta$ 充分小，则对代表 $V,W$ 的水平速度 $v,v'$ 有
+固定磁荷且质量为一时，\eqref{slice:chart} 在一切带标架单极子处给出共同正半径的嵌入坐标球。度量矩阵及其逆一致有界，直至二阶的导数也一致有界。特别地，存在共同的正凸性半径。若同一丛上的两个带标架精确场满足 $\|Q'-Q\|_{\mathcal{X}_Q}\le\eta$，其中 $\eta$ 充分小，则对代表 $V,W$ 的水平速度 $v,v'$ 有
 \begin{equation}\label{slice:compare}
  d_N([Q],[Q'])\le C_k\eta,\qquad
  \Delta(V,W)\le C_k\big(\|v-v'\|_2+\eta(|V|+|W|)\big).
@@ -114,7 +114,7 @@ $L_Q$ 的两行是 $E'(Q)$ 和 $-D_Q^*$。采用范数 $\|b\|_{\mathcal X_Q}=\|b
 反过来，若 $d_N([Q],[Q'])$ 小，可选择保持标架的识别，使得
 \begin{equation}\label{slice:converse}
  \begin{aligned}
- \|Q'-Q\|_{\mathcal X_Q}&\le C_k d_N([Q],[Q']),\\
+ \|Q'-Q\|_{\mathcal{X}_Q}&\le C_k d_N([Q],[Q']),\\
  \|v-v'\|_2&\le C_k\big(\Delta(V,W)+d_N([Q],[Q'])(|V|+|W|)\big).
  \end{aligned}
 \end{equation}
@@ -122,31 +122,31 @@ $L_Q$ 的两行是 $E'(Q)$ 和 $-D_Q^*$。采用范数 $\|b\|_{\mathcal X_Q}=\|b
 \end{lemma}
 
 \begin{proof}
-在精确场 $Q$ 处，令 $\mathcal U_Q$ 由满足 $D_Q\xi\in\mathcal X_Q$ 的 $\xi\in\mathcal E_Q$ 组成，赋予范数 $\|D_Q\xi\|_{\mathcal X_Q}$。对 $\xi$ 和 $D_Q\xi$ 使用索伯列夫不等式，对 $|\xi|$ 使用 $L^6$ 与 $\dot W^{1,6}$ 之间的标量插值不等式，得到
+在精确场 $Q$ 处，令 $\mathcal{U}_Q$ 由满足 $D_Q\xi\in\mathcal{X}_Q$ 的 $\xi\in\mathcal{E}_Q$ 组成，赋予范数 $\|D_Q\xi\|_{\mathcal{X}_Q}$。对 $\xi$ 和 $D_Q\xi$ 使用索伯列夫不等式，对 $|\xi|$ 使用 $L^6$ 与 $\dot{W}^{1,6}$ 之间的标量插值不等式，得到
 \begin{equation}\label{slice:gauge}
- \|\xi\|_6+\|\xi\|_\infty+\|D_Q\xi\|_6\le C\|\xi\|_{\mathcal U_Q}.
+ \|\xi\|_6+\|\xi\|_\infty+\|D_Q\xi\|_6\le C\|\xi\|_{\mathcal{U}_Q}.
 \end{equation}
-由范数的一致连续性及 $L^6$ 可积性，这样的 $\xi$ 在无穷远一致趋于零。在 $\mathcal E_Q$ 中弱解 $D_Q^*D_Q\xi=D_Q^*a$，解满足 $\|D_Q\xi\|_2\le\|a\|_2$。因 $L_QD_Q\xi=(0,-D_Q^*a)$，由 \eqref{slice:graph} 得
+由范数的一致连续性及 $L^6$ 可积性，这样的 $\xi$ 在无穷远一致趋于零。在 $\mathcal{E}_Q$ 中弱解 $D_Q^*D_Q\xi=D_Q^*a$，解满足 $\|D_Q\xi\|_2\le\|a\|_2$。因 $L_QD_Q\xi=(0,-D_Q^*a)$，由 \eqref{slice:graph} 得
 \[
- \|\xi\|_{\mathcal U_Q}\le C_k\|a\|_{\mathcal X_Q}.
+ \|\xi\|_{\mathcal{U}_Q}\le C_k\|a\|_{\mathcal{X}_Q}.
 \]
-将 $\exp\xi$ 作用于 $Q+a$，相对 $Q$ 的改变量为 $a+D_Q\xi$ 加上至少二阶的项。乘积在 $\mathcal X_Q$ 中有一致控制，因为
+将 $\exp\xi$ 作用于 $Q+a$，相对 $Q$ 的改变量为 $a+D_Q\xi$ 加上至少二阶的项。乘积在 $\mathcal{X}_Q$ 中有一致控制，因为
 \[
- \|\xi b\|_{\mathcal X_Q}\le
- C\big(\|\xi\|_\infty\|b\|_{\mathcal X_Q}
+ \|\xi b\|_{\mathcal{X}_Q}\le
+ C\big(\|\xi\|_\infty\|b\|_{\mathcal{X}_Q}
          +\|\nabla_A\xi\|_3\|b\|_6\big).
 \]
-同一估计也适用于指数级数中的重交换子。将上面的规范求解算子用于 $-a$ 再减去非线性项，当 $a$ 很小时就得到半径 $C_k'\|a\|_{\mathcal X_Q}$ 的球上的收缩。所得场处于背景 Coulomb 规范。解在一个固定的 $\mathcal U_Q$ 小球内唯一，并光滑依赖于 $a$。
+同一估计也适用于指数级数中的重交换子。将上面的规范求解算子用于 $-a$ 再减去非线性项，当 $a$ 很小时就得到半径 $C_k'\|a\|_{\mathcal{X}_Q}$ 的球上的收缩。所得场处于背景 Coulomb 规范。解在一个固定的 $\mathcal{U}_Q$ 小球内唯一，并光滑依赖于 $a$。
 
 还须排除两个小切片代表之间存在大的保标架规范变换。若 $Q+a$ 和 $Q+b$ 由 $g$ 关联，则在自同态丛上，联络与希格斯场的变换式合起来给出（适当选取 $g$ 的方向）
 \begin{equation}\label{slice:gaugediff}
  D_Q(g-1)=g b-a g .
 \end{equation}
-若两个扰动的 $\mathcal X_Q$ 范数均至多为 $\eta$，就有 $\|D_Q(g-1)\|_2\le C\eta$ 和 $\|g-1\|_6\le C\eta$。因 $g$ 趋于恒等，这里可先对 $\max(|g-1|-\sigma,0)$ 使用齐次索伯列夫不等式，再令 $\sigma\downarrow0$。对 \eqref{slice:gaugediff} 求导至多付出 $C\eta+C(\|a\|_3+\|b\|_3)\|\nabla_A g\|_6$。仅用 \eqref{slice:gaugediff} 的联络部分及 $a,b$ 的 $L^6$ 界，已知最后一个因子至多为 $C\eta$。因此 $D_Q(g-1)$ 的整个 $\mathcal X_Q$ 范数为 $O(\eta)$。插值得 $\|g-1\|_\infty=O(\eta)$。由乘积估计，其对数落在 $\mathcal U_Q$ 的小球内。因恒等变换已将第一个代表送到 Coulomb 规范，唯一性迫使 $g=1$。
+若两个扰动的 $\mathcal{X}_Q$ 范数均至多为 $\eta$，就有 $\|D_Q(g-1)\|_2\le C\eta$ 和 $\|g-1\|_6\le C\eta$。因 $g$ 趋于恒等，这里可先对 $\max(|g-1|-\sigma,0)$ 使用齐次索伯列夫不等式，再令 $\sigma\downarrow0$。对 \eqref{slice:gaugediff} 求导至多付出 $C\eta+C(\|a\|_3+\|b\|_3)\|\nabla_A g\|_6$。仅用 \eqref{slice:gaugediff} 的联络部分及 $a,b$ 的 $L^6$ 界，已知最后一个因子至多为 $C\eta$。因此 $D_Q(g-1)$ 的整个 $\mathcal{X}_Q$ 范数为 $O(\eta)$。插值得 $\|g-1\|_\infty=O(\eta)$。由乘积估计，其对数落在 $\mathcal{U}_Q$ 的小球内。因恒等变换已将第一个代表送到 Coulomb 规范，唯一性迫使 $g=1$。
 
-在上述论证中，当两端为光滑带标架解时，由 $\mathcal U_Q$ 中元素给出的规范变换实现通常的保标架等价。由 $g$ 的一阶方程得到内部光滑性，其无穷远极限为恒等。在外区标架中，相对 Dirac 联络取径向规范，$g$ 的径向方程的系数有从 $s^{-2}$ 开始的光滑可积展开。亦即以 $1/s$ 为变量时，它是以零点值为初值的正则输运方程。这给出所需的标架正则性。若起初只有解的弱 Coulomb 代表，则先由切片方程和引理~\ref{slice:tails} 的正则性论证得到光滑性及同样的外区估计。
+在上述论证中，当两端为光滑带标架解时，由 $\mathcal{U}_Q$ 中元素给出的规范变换实现通常的保标架等价。由 $g$ 的一阶方程得到内部光滑性，其无穷远极限为恒等。在外区标架中，相对 Dirac 联络取径向规范，$g$ 的径向方程的系数有从 $s^{-2}$ 开始的光滑可积展开。亦即以 $1/s$ 为变量时，它是以零点值为初值的正则输运方程。这给出所需的标架正则性。若起初只有解的弱 Coulomb 代表，则先由切片方程和引理~\ref{slice:tails} 的正则性论证得到光滑性及同样的外区估计。
 
-对核中的元素，\eqref{slice:graph} 将 $\mathcal X_Q$ 范数控制在其 $L^2$ 范数的 $C_k$ 倍之内。因此 \eqref{slice:chart} 有统一的定义域，对收缩方程求导即知解在较小球内的各阶导数在 $\mathcal X_Q$ 中有界。每个小 Coulomb 解都位于此图像上。上述唯一性证明了取商后的单射性。在此图像上任一点重新选取以该点为中心的切片，由规范求解算子和引理~\ref{slice:tails} 的局部识别得到光滑局部坐标。变分的水平代表为
+对核中的元素，\eqref{slice:graph} 将 $\mathcal{X}_Q$ 范数控制在其 $L^2$ 范数的 $C_k$ 倍之内。因此 \eqref{slice:chart} 有统一的定义域，对收缩方程求导即知解在较小球内的各阶导数在 $\mathcal{X}_Q$ 中有界。每个小 Coulomb 解都位于此图像上。上述唯一性证明了取商后的单射性。在此图像上任一点重新选取以该点为中心的切片，由规范求解算子和引理~\ref{slice:tails} 的局部识别得到光滑局部坐标。变分的水平代表为
 \begin{equation}\label{slice:velocity}
    P_{Q+b(h)}\,\partial_h b(h).
 \end{equation}

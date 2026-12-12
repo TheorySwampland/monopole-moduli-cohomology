@@ -1,0 +1,43 @@
+\lead{The proposed result}
+For smooth finite-energy $\SU(2)$ monopoles on Euclidean $\R^3$, fix a positive asymptotic Higgs norm and magnetic charge $k\ge4$. Divide the framed moduli space by translations and the total phase, then take the universal cover $X_k$. Its complete metric is induced by the $L^2$ pairing of field variations. For electric charge $p$ modulo $k$, let $\cH_p$ be the space of square-integrable harmonic forms in the middle degree $2k-2$ transforming by the character $\alpha_\zeta^*\omega=\zeta^p\omega$. The accompanying paper proposes that
+\[
+ \boxed{\quad \cH_p=0 \quad
+      (0\le p<k,\ \gcd(k,p)>1).\quad}
+\]
+This includes $p=0$. The assertion concerns every smooth closed and coclosed complex form. In \href{https://arxiv.org/abs/hep-th/9402032v3}{Sen's semiclassical description} it would exclude additional normalisable BPS bound states in these sectors. Cancellation in a signed count would leave that possibility open.
+
+\notehead{What a common divisor changes}
+In the moduli space description of a supersymmetric bound state, a normalisable wavefunction must remain square integrable as constituents move arbitrarily far apart. Write $k=qd$, $p=rd$ with $d=\gcd(k,p)$. The system can separate into $d$ groups with charges $(q,r)$ and the same ratio $r/q$. Relative phase rotation kills contributions from a splitting if one cluster has magnetic charge indivisible by $q$. It leaves the equal-ratio configurations available. At $k=4$, $p=2$ the only surviving proper splitting is $2+2$. For $p=0$ all splittings survive this first test.
+
+\notehead{Why ordinary cohomology does not settle the question}
+The \href{https://doi.org/10.1007/BF02099547}{Segal--Selby calculation} makes the ordinary class zero in the degree in question. But a primitive $\eta$ with $\dd\eta=\omega$ may grow at infinity. The paper computes the unreduced cohomology after scaling the metric by the inverse square of a proper radius. The middle-degree norm and Hodge star stay unchanged. For $d>1$ only the first and last degrees in the following table carry classes of the rescaled complex.
+\begin{center}
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$(k,p)$ & $d$ & Lower $2k-2d$ & \textcolor{gem}{Middle $2k-2$} & Upper $2k+2d-4$\\
+\midrule
+$(4,0)$ & $4$ & $0$ & $\mathbf{6}$ & $12$\\
+$(4,2)$ & $2$ & $4$ & $\mathbf{6}$ & $8$\\
+$(6,3)$ & $3$ & $6$ & $\mathbf{10}$ & $14$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The gap gives a primitive in the rescaled $L^2$ space. Integration against a logarithmic cutoff now proves $\|\omega\|_2^2=0$ with no assumed rate of decay of $\omega$.
+
+\clearpage
+\notehead{What has to be proved at infinity}
+\lead{The analytic part}
+Each new cluster introduces a relative phase. With one common scale, keeping a circle covector shifts the weight up by $1/2$, while keeping only a circle constant shifts it down by $1/2$. This matters even at charge two. For a cusp variable $x$ the weighted squared norm of a nonzero constant contains
+\[
+      \int_0^\delta x^{1-2u}\frac{\dd x}{x}.
+\]
+It converges exactly for $u<1/2$. This excludes part of the range printed in \href{https://arxiv.org/html/2103.16655v3#S6}{Kottke--Rochon, version 3, (6.1)}. Under the comparison specified in the paper, the shifted calculation gives zero for the charge-three degree-five source in their Lemma~6.6. The proof does not infer higher-charge vanishing simply by removing that obstruction.
+
+At $(6,3)$ three charge-two clusters can separate. Integration in the logarithmic radius $s$ encounters a real obstruction. The function $(1+s)^{-1}$ is square integrable, but its primitive grows logarithmically. Here that obstruction carries the two-dimensional representation of the permutations of three clusters on the plane $\sum z_i=0$. The angular space is a quotient of $S^5$. Its two possible contributions require the trivial or the sign representation, neither of which occurs. The paper proves that this argument persists across collisions and works for general $d$.
+
+\lead{The geometric part}
+In \href{https://arxiv.org/abs/1811.00601v2}{Fritzsch--Kottke--Singer, Part I} the proof of a smooth compactification is deferred. The charge-three application of Kottke and Rochon retains that premise. Here a separate construction aims at two-sided metric bounds on open cluster charts. Matching at a different radius for each core permits very different separation scales. When a group of centres at bounded separation is described in two ways, comparison is made on the full framed space before removing translations. A proper local identification at infinity is then shown to have one sheet by recovering every phase of a separated configuration of unit charges.
+
+\notehead{What an independent review can separate}
+Theorems 6.1 and 7.1 establish a conditional implication from the explicit comparison in Definition 3.1. The proposed application to the actual monopole metric depends on the additional geometric argument in Theorems 13.2 and 14.1, especially the control of differentials on overlapping charts in Lemmas 10.2 and 12.2. This is a proposed proof for review. The argument claims neither the smooth metric expansion announced in Part I nor a proof of full physical S-duality. No machine verification of the monopole theorem is claimed.

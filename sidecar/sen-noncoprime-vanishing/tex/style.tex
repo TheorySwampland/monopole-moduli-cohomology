@@ -1,0 +1,123 @@
+\usepackage[a4paper,top=27mm,bottom=27mm,left=28mm,right=28mm,headheight=27pt,headsep=6mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[
+ BoldFont=STIXTwoText-Bold.otf,
+ ItalicFont=STIXTwoText-Italic.otf,
+ BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+ BoldFont=LibertinusSans-Bold.otf,
+ ItalicFont=LibertinusSans-Italic.otf,
+ Scale=MatchLowercase]
+\ifChinese
+  \usepackage{xeCJK}
+  \setCJKmainfont{FandolSong-Regular.otf}[
+    BoldFont=FandolSong-Bold.otf,
+    ItalicFont=FandolKai-Regular.otf,
+    BoldItalicFont=FandolHei-Bold.otf,Script=Default]
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf,Script=Default]
+  \xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+\fi
+\usepackage{amsmath,unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{etoolbox,enumitem,booktabs,tabularx}
+\usepackage{xcolor,needspace,fancyhdr,titlesec,microtype}
+\usepackage{tikz-cd}
+\newcommand{\bilingual}[2]{\ifChinese#1\else#2\fi}
+\definecolor{deep}{HTML}{172F45}
+\definecolor{gem}{HTML}{116568}
+\definecolor{muted}{HTML}{456075}
+\definecolor{linecolor}{HTML}{B3C2C7}
+\usepackage[unicode,colorlinks=true,linkcolor=gem,citecolor=gem,urlcolor=gem,bookmarksnumbered=true,pdfdisplaydoctitle=true]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={\TitleText},pdfsubject={\SubjectText},pdfauthor={},pdfcreator={XeLaTeX},pdfkeywords={}}
+\ifChinese
+  \hypersetup{pdflang=zh-CN}
+  \renewcommand{\contentsname}{目录}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\tablename}{表}
+  \renewcommand{\figurename}{图}
+\else
+  \hypersetup{pdflang=en-GB}
+\fi
+
+\newif\ifLocalTheorem
+\ifdefined\PortableTheorem\else
+  \IfFileExists{yurie-thm.sty}{\LocalTheoremtrue}{}
+\fi
+\ifLocalTheorem
+  \usepackage{yurie-thm}
+\else
+  \usepackage{amsthm}
+  \newtheoremstyle{paperplain}
+    {\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+  \newtheoremstyle{paperremark}
+    {\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+  \theoremstyle{paperplain}
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{lemma}[definition]{Lemma}
+  \newtheorem{statement}[definition]{Statement}
+  \theoremstyle{paperremark}
+  \newtheorem*{remark}{Remark}
+  \newtheorem*{fact}{Fact}
+\fi
+\ifChinese
+  \patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{paper}{Definition heading}{}}
+  \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{paper}{Theorem heading}{}}
+  \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{paper}{Lemma heading}{}}
+  \patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{paper}{Remark heading}{}}
+  \patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{paper}{Fact heading}{}}
+  \patchcmd{\statement}{{Statement}}{{命题}}{}{\PackageError{paper}{Statement heading}{}}
+  \renewcommand{\proofname}{证明}
+\fi
+\numberwithin{equation}{section}
+\input{notation}
+\makeatletter
+\renewcommand{\proof}[1][\proofname]{%
+  \par\pushQED{\qed}\normalfont
+  \topsep 4\p@ \@plus 2\p@\relax
+  \trivlist
+  \item[\hskip\labelsep{\bfseries\color{deep}#1\ifChinese 。\else\@addpunct{.}\fi}]\ignorespaces}
+\makeatother
+\newcommand{\claimspace}{\par\addvspace{5pt}\Needspace{4\baselineskip}}
+\AddToHook{env/theorem/before}{\claimspace}
+\AddToHook{env/lemma/before}{\claimspace}
+\AddToHook{env/definition/before}{\claimspace}
+\setlist{leftmargin=*,topsep=4pt,itemsep=3pt,parsep=1pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.2pt plus 1pt minus .5pt}
+\setlength{\emergencystretch}{1.9em}
+\ifChinese\linespread{1.22}\else\linespread{1.065}\fi
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 1pt}%
+  \setlength{\belowdisplayshortskip}{5pt plus 1pt minus 1pt}%
+  \setlength{\jot}{4pt}}
+\allowdisplaybreaks[1]
+\raggedbottom
+\widowpenalty=9000
+\clubpenalty=9000
+\displaywidowpenalty=8000
+\titleformat{\section}{\normalfont\Large\bfseries\color{deep}}{\textcolor{gem}{\thesection}}{0.65em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\color{deep}}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{17pt plus 4pt minus 3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 3pt minus 2pt}{3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}\ShortTitle}
+\fancyhead[R]{\sffamily\small\color{gem}\HeadText}
+\fancyfoot[C]{\small\color{deep}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linecolor}\leaders\hrule height .45pt\hfill}}
+\fancypagestyle{opening}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\renewcommand{\headrule}{}\fancyfoot[C]{\small\color{deep}\thepage}}
+\newcommand{\heading}[2]{%
+  \thispagestyle{opening}%
+  {\small\sffamily\bfseries\color{gem}#1\par}
+  \vspace{6pt}%
+  {\fontsize{24pt}{28pt}\selectfont\bfseries\color{deep}#2\par}
+  \vspace{4pt}{\color{linecolor}\hrule height 0.7pt}\vspace{9pt}}
+\newcommand{\lead}[1]{{\bfseries\color{gem}#1}\enspace}
+\newcommand{\notehead}[1]{\par\addvspace{10pt}{\large\bfseries\color{deep}#1\par}\nobreak}

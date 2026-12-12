@@ -6,13 +6,13 @@ We first state the geometry used in the cohomology calculation. This separates a
 
 Consider a product of centred framed spaces with charges $n_1,\ldots,n_\ell$. Call the $\ell$ factors parents. Split each $n_i$ into positive charges $a_{ij}$, allowing the one-part splitting. Write $\lambda$ for these data, omit $i$ from the notation within one parent, and set
 \begin{equation}\label{framework:position}
-  e=\sum_i(\#\{j\text{ in }i\}-1),\qquad
+  e=\sum_{i,j}1-\ell,\qquad
   \sum_j a_{ij}c_{ij}=0,\qquad
   R_0^2=\sum_{i,j}a_{ij}|c_{ij}|^2 .
 \end{equation}
-Here $c_{ij}\in\R^3$. An angular point of type $\lambda$ has $e>0$ and is the normalized array $\omega_{ij}=c_{ij}/R_0$, with distinct entries within each parent, modulo permutations of equal children in that parent. Including coincidences by adding multiplicities gives the compact angular space
+Here $c_{ij}\in\R^3$. An angular point of type $\lambda$ has $e>0$ and is the normalised array $\omega_{ij}=c_{ij}/R_0$, with distinct entries within each parent, modulo permutations of equal children in that parent. Including coincidences by adding multiplicities gives the compact angular space
 \begin{equation}\label{framework:angular}
- \Sigma_{\mathbf n}=
+ \Sigma_{\mathbf{n}}=
  S\!\left(\bigoplus_i
  \left\{(x_1,\ldots,x_{n_i})\in(\R^3)^{n_i}:
                        \sum_j x_j=0\right\}\right)
@@ -21,10 +21,10 @@ Here $c_{ij}\in\R^3$. An angular point of type $\lambda$ has $e>0$ and is the no
 One repeats each $\omega_{ij}$ exactly $a_{ij}$ times. The sphere of a zero vector space is empty. The stratum of $\lambda$ has dimension $3e-1$. In particular the angle for two unequal children is a sphere, whereas exchanging two equal children gives a projective plane.
 
 \begin{definition}
-We say that the centred framed spaces through charge $k$ admit a \emph{cluster comparison} if the following conditions hold for $a\leq k$ and their finite products. A uniform comparison $g\asymp g'$ means two inequalities of quadratic forms by positive constants. Constants may depend on the charges and the relatively compact angular box under consideration.
+We say that the centred framed spaces admit a \emph{cluster comparison} if the following conditions hold for $a\leq k$ and their finite products. A uniform comparison $g\asymp g'$ means two inequalities of quadratic forms by positive constants. Constants may depend on the charges and the relatively compact angular box under consideration.
 \label{framework:hyp}
 \begin{enumerate}[label=\textup{(\roman*)}]
-\item Each $M_a$ has a smooth invariant proper height $h_a\geq1$ with bounded differential in the moduli metric, with $h_1=1$. The product of the $B_{n_i}$ has a compact Hausdorff, second countable compactification with boundary \eqref{framework:angular}. The product height is $h_{\mathbf n}=(\sum_i h_{n_i}^2)^{1/2}$. Put $v=h_{\mathbf n}^{-1}$.
+\item Each $M_a$ has a smooth invariant proper height $h_a\geq1$ with bounded differential in the moduli metric, with $h_1=1$. The product of the $B_{n_i}$ has a compact Hausdorff, second countable compactification with boundary \eqref{framework:angular}. The product height is $h_{\mathbf{n}}=(\sum_i h_{n_i}^2)^{1/2}$. Put $v=h_{\mathbf{n}}^{-1}$.
 
 \item Near a point of type $\lambda$, choose a small angular box $U$ with its closure in an ordered chart of the stratum. There are open neighbourhoods, cofinal as $U$ and $\delta>0$ shrink, whose interior parts have smooth coordinates
 \begin{equation}\label{framework:star}
@@ -32,26 +32,26 @@ We say that the centred framed spaces through charge $k$ admit a \emph{cluster c
   (y,v,z),\qquad y\in U,\quad z\in F^0_\lambda,\quad 0<v<\delta w(z),\\
   F^0_\lambda=\prod_i\left(\prod_j M_{a_{ij}}\right)/\T^\ell,
   \qquad b^2=\sum_{i,j}h_{a_{ij}}(z_{ij})^2,\qquad w=b^{-1},\\
-  h_{\mathbf n}^2=R_0^2+b^2,\qquad x=v/w.
+  h_{\mathbf{n}}^2=R_0^2+b^2,\qquad x=v/w.
  \end{gathered}
 \end{equation}
 The torus divides out one diagonal circle per parent. Before this division, the charts are equivariant charts in $\prod_i M_{n_i}$ with child factors $\prod_{i,j}M_{a_{ij}}$. Over moving angles the factors are twisted by the effective framing circles of \eqref{phase:lines}, up to smooth equivariant identification. The rule is valid also for an unsplit parent, with its single centre zero. Only pairs within a parent enter the twisting. Over a fixed angular point there is a section of the radial interval over the \emph{whole} fibre. We shall use $F$ for the lift of $F^0_\lambda$ under the finite covers of interest.
 
-\item On these charts the unscaled product metric $g_{\mathrm b}$ induced by the actual moduli metrics satisfies
+\item On these charts the unscaled product metric $g_{\mathrm{b}}$ induced by the actual moduli metrics satisfies
 \begin{equation}\label{framework:metric}
- g_{\mathrm b}\asymp
+ g_{\mathrm{b}}\asymp
  \frac{\dd v^2}{v^4}+\frac{g_U}{v^2}+g_F,
  \qquad
- g_{\mathrm c}=v^2g_{\mathrm b}\asymp
+ g_{\mathrm{c}}=v^2g_{\mathrm{b}}\asymp
  (\dd\log v)^2+g_U+v^2g_F.
 \end{equation}
 Here $g_U$ is a regular angular metric and $g_F$ is the quotient of the product of the unscaled child metrics, pulled back on a cover. The same comparison is required in framed charts before division by the diagonal circles. In particular $|\dd\log w|_{w^2g_F}=|\dd b|_{g_F}$ is bounded.
 
-\item On flags the centres compose by adding the centred inner positions to their parent positions. The inverse operation takes weighted barycentres. Framing circles compose by diagonal rotation, with the balanced bundle identifications of Section~\ref{phase:bundle}. In a boundary neighbourhood, $x=b/h_{\mathbf n}$ and $y$ continue to the finer angular configurations as the square root of the normalized within-group variance and the directions of the grouped centres, respectively. At $x=0$ all internal data are collapsed. At $0<x<\delta$ a finer angular box is obtained by restricting $x$ to a relatively compact interval and resolving the inner directions in the product of the children. These identifications hold on the corresponding interior regions, with smooth changes of angular and phase coordinates that have bounded fibre derivatives on compact fibre sets as $v\to0$.
+\item On flags the centres compose by adding the centred inner positions to their parent positions. The inverse operation takes weighted barycentres. Framing circles compose by diagonal rotation, with the balanced bundle identifications of Section~\ref{phase:bundle}. In a boundary neighbourhood, $x=b/h_{\mathbf{n}}$ and $y$ continue to the finer angular configurations as the square root of the normalised within-group variance and the directions of the grouped centres, respectively. At $x=0$ all internal data are collapsed. At $0<x<\delta$ a finer angular box is obtained by restricting $x$ to a relatively compact interval and resolving the inner directions in the product of the children. These identifications hold on the corresponding interior regions, with smooth changes of angular and phase coordinates that have bounded fibre derivatives on compact fibre sets as $v\to0$.
 \end{enumerate}
 \end{definition}
 
-These are conditions on interior comparisons and on a topology at infinity. No expansion of the moduli metric to an ideal face is part of the definition. The domains and norms agree with the local quasi-fibered cusp model of \cite[\S\,3]{KR}. The ordered products of \cite{Product} explain the common scale. In particular, on a product with a flat phase torus $\T^c$ we use $v^2(g_{\mathrm b}+g_{\T^c})$, even if some child radii stay bounded.
+These are conditions on interior comparisons and on a topology at infinity. No expansion of the moduli metric to an ideal face is part of the definition. The domains and norms agree with the local quasi-fibred cusp model of \cite[\S\,3]{KR}. The ordered products of \cite{Product} explain the common scale. In particular, on a product with a flat phase torus $\T^c$ we use $v^2(g_{\mathrm{b}}+g_{\T^c})$, even if some child radii stay bounded.
 
 \subsection{The graph complex and its boundary sequence}
 
@@ -59,7 +59,7 @@ Let $Z=\prod_i X_{n_i}$ and fix a character in each factor. For a real number $u
 \begin{equation}\label{framework:norm}
  \begin{aligned}
  \|\omega\|_{u,j;V}^2
-   &=\int_V v^{-2u}|\omega|_{g_{\mathrm c}}^2\,\dd\vol_{g_{\mathrm c}},\\
+   &=\int_V v^{-2u}|\omega|_{g_{\mathrm{c}}}^2\,\dd\vol_{g_{\mathrm{c}}},\\
  \cA^j_u(V)&=\{\omega:\|\omega\|_{u,j;V}+
                  \|\dd\omega\|_{u,j+1;V}<\infty\}.
  \end{aligned}
@@ -68,9 +68,9 @@ The derivative is distributional. Cohomology $\WH^j(Z,u)$ means the selected par
 
 Sheafify \eqref{framework:norm} on the compactification of the reduced product by taking $V$ to be the preimage of the interior of each open set and applying the finite character projector. Use the same symbol $\cA_u$ for the resulting complex. Its global sections are exactly the selected graph complex, by compactness. Its stalk cohomology is computed by the filtered limit of the cohomologies on the indicated full neighbourhoods. This follows from exactness of filtered colimits of vector spaces and does not impose an integrability condition at the artificial edge of every open set after sheafification.
 
-Each term is fine. A cutoff in an angular box can be taken to be $\beta(y)\chi(x)$, with $\beta$ compactly supported in $U$ and $\chi$ constant one near zero and supported in $x<\delta$. It extends continuously on the compressed space by the flag condition. Its differential is bounded for $g_{\mathrm c}$. Indeed, where $\chi'$ is supported, $x$ is bounded away from zero, and
+Each term is fine. A cutoff in an angular box can be taken to be $\beta(y)\chi(x)$, with $\beta$ compactly supported in $U$ and $\chi$ constant one near zero and supported in $x<\delta$. It extends continuously on the compressed space by the flag condition. Its differential is bounded for $g_{\mathrm{c}}$. Indeed, where $\chi'$ is supported, $x$ is bounded away from zero, and
 \[
- |\dd\log x|_{g_{\mathrm c}}\le C(1+x^{-1}|\dd\log w|_{w^2g_F}).
+ |\dd\log x|_{g_{\mathrm{c}}}\le C(1+x^{-1}|\dd\log w|_{w^2g_F}).
 \]
 A finite family of these functions together with interior cutoffs, divided by their positive sum, gives the required multipliers for any open cover.
 
@@ -82,12 +82,12 @@ Write $i$ and $j$ for the boundary and interior inclusions and put $\cB_u=i^{-1}
 Taking hypercohomology on the compact space gives
 \begin{equation}\label{framework:les}
  \cdots\to H_c^j(Z)\to\WH^j(Z,u)
- \to\HH^j(\Sigma_{\mathbf n},\cB_u)
+ \to\HH^j(\Sigma_{\mathbf{n}},\cB_u)
  \xrightarrow{\partial_u} H_c^{j+1}(Z)\to\cdots .
 \end{equation}
 From now on such sequences always refer to the chosen characters. Inclusion into the unrestricted complex of interior currents gives a map to the ordinary end sequence, with identity on the compact-support terms. Indeed the unrestricted current sheaves on the interior are fine on every open subset and thus compute the derived direct image under $j$. This also identifies the first map in \eqref{framework:les} as the one induced by compactly supported forms. The boundary spectral sequence
 \begin{equation}\label{framework:ss}
- H^a(\Sigma_{\mathbf n},\cH^j(\cB_u))
-       \ \Longrightarrow\ \HH^{a+j}(\Sigma_{\mathbf n},\cB_u)
+ H^a(\Sigma_{\mathbf{n}},\cH^j(\cB_u))
+       \ \Longrightarrow\ \HH^{a+j}(\Sigma_{\mathbf{n}},\cB_u)
 \end{equation}
 starts at the second page. It is a bounded-complex calculation over $\C$. No Hilbert space structure on a cohomology sheaf will be assumed.

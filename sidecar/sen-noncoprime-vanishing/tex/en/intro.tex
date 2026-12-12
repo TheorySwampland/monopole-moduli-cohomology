@@ -1,0 +1,40 @@
+\section{The question and the proof}\label{sec:intro}
+
+Sen's prediction relates normalisable bound states of magnetic monopoles to harmonic forms on their moduli spaces \cite{Sen}. Fix the magnetic charge $k$. Removing the centre of mass and the total framing phase leaves a relative motion problem. Its wavefunctions can carry a character of a cyclic group of order $k$. The electric charge modulo $k$ specifies that character. A nontrivial common divisor of the two charges permits separation into clusters carrying the same electric-to-magnetic ratio. Precisely these separations survive the usual phase contraction at infinity. The question is whether they can support extra square-integrable harmonic forms.
+
+\begin{theorem}
+[Noncoprime sector]
+\label{intro:main}
+Let $N_k$ be the framed moduli space of smooth finite-energy $\SU(2)$ Bogomolny monopoles on $\R^3$ of charge $k$ and fixed positive asymptotic Higgs norm. Let $X_k$ be the universal cover of $N_k/(\R^3\times S^1)$ with the induced complete $L^2$ metric $g_k$. Use the deck action $\alpha_\zeta$ of \cite[(1.1) and \S\,4.1]{FKS}. For every $k\ge4$ and $0\le p<k$ with $\gcd(k,p)>1$, a smooth complex $(2k-2)$-form $\omega$ on $X_k$ satisfying
+\begin{equation}\label{intro:problem}
+ \|\omega\|_{L^2(g_k)}<\infty,\qquad
+ \dd\omega=\dd^*_{g_k}\omega=0,\qquad
+ \alpha_\zeta^*\omega=\zeta^p\omega\quad(\zeta\in\mu_k)
+\end{equation}
+vanishes identically. In particular this holds for $p=0$.
+\end{theorem}
+
+\subsection{Earlier results and the missing implication}
+
+This is the high-charge middle-degree part of \cite[Conjecture~1.1, (S.2)]{FKS}. Sen constructed the two-monopole form in the primitive sector \cite{Sen}. Hitchin established middle-degree concentration and treated charge two \cite{Hit}. Segal and Selby computed the ordinary groups and the image from compact supports \cite{SS}. Their result makes the ordinary class of a form in \eqref{intro:problem} zero. On a noncompact space a smooth primitive can grow too fast to be paired with a coclosed form by integration by parts. Vanishing of the ordinary class therefore leaves the central analytic question open.
+
+Fritzsch, Kottke and Singer describe a compactification with iterated boundary fibrations. Their coprime argument in \cite[\S\,6]{FKS} uses this geometry. The proof of the metric compactification in their Theorem~1.4 is deferred to Part~II, and their Theorem~4.6 is followed by an explicit deferral. The Gibbons--Manton metric \cite{GM} models well-separated unit charges. The partial compactification of Kottke and Singer \cite{KS} treats configurations with comparable separations and compact ideal data. Bielawski's cluster metrics \cite{Biel} give refined asymptotics in particular regions. None of these local comparisons is used below as a uniform chart for every ratio of separations. A recent toric result of Rochon \cite[Corollaries~1.9 and 5.5]{Rochon} concerns centred monopoles of type $(1,\ldots,1)$, a different family.
+
+Kottke and Rochon developed weighted cohomology for quasi-fibred boundary metrics \cite{KR}. Their charge-three application, Theorem~A and Theorem~6.5, retains the announced monopole geometry. Their Lemma~6.6 identifies a proposed obstruction in a fibre needed for charge four. We examine the shift of a weight by a circle degree in Section~\ref{sec:consequence}. The elementary integrability check \eqref{consequence:threshold} and the ensuing product calculation lead to a different answer for that fibre. All equation numbers referring to preprints are for the versions listed in the bibliography.
+
+\subsection{Two parts of the argument}
+
+First, assume just the interior comparison in Definition~\ref{framework:hyp}. Put $d=\gcd(k,p)$, $t=d-1$ and $I=2k-2d$. At the noncoprime characters our calculation on the conformal metric gives the values at three distinguished degrees.
+\begin{equation}\label{intro:degrees}
+ \begin{array}{c|ccc}
+  j&I&I+2t&I+4t\\
+  \hline
+  \WH^j(X_k,0)_p&\C&0&\C
+ \end{array}
+ \qquad I+2t=2k-2 .
+\end{equation}
+The outer two classes correspond to ordinary and compactly supported cohomology. The middle zero is unreduced. To obtain it we keep one common conformal factor on products of cluster spaces, including their phase circles. When $t$ is even a critical radial quotient can occur locally. It is invisible in ordinary cohomology. Its angular coefficient is an exterior power of a reduced permutation representation. Its cohomology on the sphere quotient vanishes because it contains neither the trivial nor the orientation character. Theorem~\ref{induction:theorem} proves the full weighted statement, and Theorem~\ref{consequence:vanish} is a separate implication from the stated geometry to \eqref{intro:problem}.
+
+Second, Sections~\ref{sec:slice}--\ref{sec:boundary} give our proposed proof of the comparison on the actual moduli spaces. The crucial issue is uniformity at a collision within a cluster that is itself moving outwards. We match each core at a radius of the order of the square root of its nearest separation. On a sequence going to infinity the variational inverse then converges in the groups of centres remaining at bounded distance. This gives an estimate for overlaps with constants independent of the compact sets used to take those limits. On the parameter side the phase identifications agree on open overlaps before taking a limit. The resulting map is shown to have one sheet by retaining the framing at every unit core. The conclusion is a two-sided comparison on the interior and a topology at infinity. We do not claim smooth extension of the actual metric to a manifold with corners, or any uniformity as $k$ tends to infinity.
+
+Thus the geometric assertion to be assessed independently is Theorem~\ref{degree:theorem} together with its product consequence, Theorem~\ref{boundary:theorem}. Neither the postponed compactification nor an estimate for decay of higher-charge harmonic forms is a premise of that assertion.

@@ -1,14 +1,14 @@
 \section{The weighted product theorem}\label{sec:induction}
 
-Throughout this section we assume the cluster comparison of Definition~\ref{framework:hyp}. We compute the cohomology for every real weight. Keeping track of the two endpoint weights makes the induction at weight zero possible.
+Throughout this section we assume the cluster comparison of Definition~\ref{framework:hyp} through a fixed charge $k$. We allow all finite lists with $qm_i\le k$ for each entry. This bound is preserved by refinement. We compute the cohomology for every real weight. Keeping track of the two endpoint weights makes the induction at weight zero possible.
 
 \subsection{The common scale}
 
-Fix $q\geq1$, $0\leq r<q$ and $\gcd(q,r)=1$. This includes $q=1$, $r=0$. For a list $\mathbf m=(m_1,\ldots,m_\ell)$ of positive integers use
+Fix $q\geq1$, $0\leq r<q$ and $\gcd(q,r)=1$. This includes $q=1$, $r=0$. For a list $\mathbf{m}=(m_1,\ldots,m_\ell)$ of positive integers use
 \begin{equation}\label{induction:data}
  \begin{aligned}
-   Z_{\mathbf m}&=\prod_i X_{qm_i},&
-   P_{\mathbf m,c}&= Z_{\mathbf m}\times\T^c,&
+   Z_{\mathbf{m}}&=\prod_i X_{qm_i},&
+   P_{\mathbf{m},c}&= Z_{\mathbf{m}}\times\T^c,&
    p_i&=rm_i,\\
    D&=\sum_i m_i,& t&=D-\ell,& I&=2(q-1)D.
  \end{aligned}
@@ -21,10 +21,10 @@ The product without the torus has dimension $2I+4t$. Its selected ordinary and c
 \begin{theorem}
 [Weighted cohomology]
 \label{induction:theorem}
-For $t=0$ both comparison maps $H_c^*\to\WH^*(Z_{\mathbf m},u)\to H^*$ are isomorphisms for every $u$. For $t>0$, the following table gives all nonzero groups. A row contributes only under its indicated condition.
+Assume Definition~\ref{framework:hyp} through charge $\max_i qm_i$. For $t=0$ both comparison maps $H_c^*\to\WH^*(Z_{\mathbf{m}},u)\to H^*$ are isomorphisms for every $u$. For $t>0$, the following table gives all nonzero groups. A row contributes only under its indicated condition.
 \begin{equation}\label{induction:table}
  \begin{array}{ccl}
-\text{degree}&\text{condition}&\WH^j(Z_{\mathbf m},u)\\
+\text{degree}&\text{condition}&\WH^j(Z_{\mathbf{m}},u)\\
  \hline
  I & L>0 & \C\\
  I+1 & L=0 & \cD\\
@@ -35,9 +35,9 @@ For $t=0$ both comparison maps $H_c^*\to\WH^*(Z_{\mathbf m},u)\to H^*$ are isomo
 \end{equation}
 The degree-$I$ comparison to ordinary cohomology is an isomorphism when present. The copy of $\C$ in degree $I+4t$ comes from compact support. In degree $I+1$ at $L=0$ the identification is by restriction to any finest resonant stalk, using the generator fixed in Lemma~\ref{phase:ordinary}. The quotient $\cD$ is defined in \eqref{cone:quotient}. With any $c\geq0$ one has
 \begin{equation}\label{induction:warp}
- \WH^j(P_{\mathbf m,c},u)=
+ \WH^j(P_{\mathbf{m},c},u)=
  \bigoplus_{b=0}^c
-  \WH^{j-b}(Z_{\mathbf m},u+b-c/2)\otimes\Lambda^b\C^c .
+  \WH^{j-b}(Z_{\mathbf{m}},u+b-c/2)\otimes\Lambda^b\C^c .
 \end{equation}
 \end{theorem}
 
@@ -50,7 +50,7 @@ We prove \eqref{induction:table} by induction on $t$, simultaneously for all lis
 
 Only resonant points need be considered. Suppose the number of children has increased by $e$. The fibre in \eqref{phase:product} has internal parameter $t'=t-e$ and $e$ circle factors. Its $I$ is unchanged. Its real dimension and outer cone cutoff are
 \begin{equation}\label{induction:cut}
- f=2I+4t'+e,\qquad J=f/2-u=I+L+\tfrac32t'.
+ f=2I+4t'+e,\qquad J=f/2-u=I+L+\tfrac{3}{2}t'.
 \end{equation}
 For the component with $b$ circle covectors the inner parameter in \eqref{induction:L} is
 \begin{equation}\label{induction:invariant}
@@ -78,7 +78,7 @@ We claim that on the closed resonant set $Y$ in \eqref{phase:sphere} the boundar
 \end{equation}
 Here and below a vector space tensoring a sheaf is constant, and the sheaves are extended by zero from the closed subset. The first line follows from the map to the ordinary boundary complex. It is an isomorphism on the stated stalks by the low-degree comparison in the induction hypothesis and Lemma~\ref{cone:local}. For the second line ordinary comparison in degree $I+L+1$ would lose the radial term altogether.
 
-On the finest resonant stratum $U\subset Y$ the second line follows from \eqref{cone:residue} and Lemma~\ref{cone:natural} with the ordinary coefficient line of Lemma~\ref{phase:ordinary}. Consider a collision with $t'>0$. Its putative radial stalk is zero if $L>e$. Otherwise use the finite presentation of its fibre, with the old torus of dimension $e$. This stalk is the pullback in the outer cone of the lower endpoint of $Z_{\mathbf m'}$ at weight $u+L-e/2$, tensored with an old torus form $\xi$ of degree $L$. By the inductive endpoint identification, restriction to a finest inner angular box gives a sum of representatives of the form
+On the finest resonant stratum $U\subset Y$ the second line follows from \eqref{cone:residue} and Lemma~\ref{cone:natural} with the ordinary coefficient line of Lemma~\ref{phase:ordinary}. Consider a collision with $t'>0$. Its putative radial stalk is zero if $L>e$. Otherwise use the finite presentation of its fibre, with the old torus of dimension $e$. This stalk is the pullback in the outer cone of the lower endpoint of $Z_{\mathbf{m}'}$ at weight $u+L-e/2$, tensored with an old torus form $\xi$ of degree $L$. By the inductive endpoint identification, restriction to a finest inner angular box gives a sum of representatives of the form
 \begin{equation}\label{induction:restrict}
    \alpha(\tau)\,\dd\tau\wedge\phi\wedge\xi,\qquad
    \tau=-\log w ,
@@ -87,11 +87,11 @@ up to graph differentials. Here $\phi$ is a closed compact representative of the
 
 To verify the assertion about graph differentials, restrict $x=v/w$ to an open interval with closure in $(0,\delta)$. The metric on this part of the outer chart is equivalent to
 \[
-  g_U+(\dd\log x)^2+w^2 g_{Z_{\mathbf m'}}+w^2g_{\T^e}.
+  g_U+(\dd\log x)^2+w^2 g_{Z_{\mathbf{m}'}}+w^2g_{\T^e}.
 \]
-Here $g_U$ denotes the outer angular term only, and $g_{Z_{\mathbf m'}}$ is unscaled. The estimate follows by writing $\dd\log v=\dd\log x+\dd\log w$ and using \eqref{framework:metric}. Also $v\asymp w$. By the same norm calculation as in \eqref{induction:warp}, wedging an inner graph primitive with $\xi$ and pulling back over this bounded interval and an outer box gives a graph primitive of the required weight. We can shrink the inner box to compute its germ before doing so. The finite maps introduce only fixed degree factors in the norms.
+Here $g_U$ denotes the outer angular term only, and $g_{Z_{\mathbf{m}'}}$ is unscaled. The estimate follows by writing $\dd\log v=\dd\log x+\dd\log w$ and using \eqref{framework:metric}. Also $v\asymp w$. By the same norm calculation as in \eqref{induction:warp}, wedging an inner graph primitive with $\xi$ and pulling back over this bounded interval and an outer box gives a graph primitive of the required weight. We can shrink the inner box to compute its germ before doing so. The finite maps introduce only fixed degree factors in the norms.
 
-The resulting box meets the finest resonant stratum of the full product. In its coordinates $|\tau+\log v|$ is bounded. The purely fibre components of the pulled-back $\phi\wedge\xi$ are bounded on compact tests by the flag condition. Lemma~\ref{cone:natural} therefore identifies restriction of \eqref{induction:restrict} with the identity on $\cD$ times the ordinary degree-$(I+L)$ restriction. In particular this is true for the actual finite identifications, even if one changes the local choice of a sheet. By \eqref{phase:mean} its image is the tensor product of $\cD$ with the stabilizer invariants in $\Lambda^L W$, and restriction is injective. If $L>e$ those invariants also vanish. The adjunction to direct image from $U$ is thus an isomorphism on every stalk, proving the second line of \eqref{induction:sheaf}. This verifies the attachments as well as the dimensions.
+The resulting box meets the finest resonant stratum of the full product. In its coordinates $|\tau+\log v|$ is bounded. The purely fibre components of the pulled-back $\phi\wedge\xi$ are bounded on compact tests by the flag condition. Lemma~\ref{cone:natural} therefore identifies restriction of \eqref{induction:restrict} with the identity on $\cD$ times the ordinary restriction in degree $I+L$. In particular this is true for the actual finite identifications, even if one changes the local choice of a sheet. By \eqref{phase:mean} its image is the tensor product of $\cD$ with the stabiliser invariants in $\Lambda^L W$, and restriction is injective. If $L>e$ those invariants also vanish. The adjunction to direct image from $U$ is thus an isomorphism on every stalk, proving the second line of \eqref{induction:sheaf}. This verifies the attachments as well as the dimensions.
 
 \subsection*{The end sequence}
 
@@ -111,14 +111,14 @@ No differential can connect coexisting entries, since it must increase $a$ and d
 The first and second rows, whenever present, map isomorphically to the corresponding ordinary end groups. Indeed the maps on these rows are induced by the first line of \eqref{induction:sheaf} and \eqref{phase:sheaves}, and the ordinary spectral sequence has precisely these two entries. For $L>t$, the square
 \begin{equation}\label{induction:square}
 \begin{tikzcd}[column sep=large]
- \HH^{I+4t-1}(\Sigma_{\mathbf n},\cB_u)
+ \HH^{I+4t-1}(\Sigma_{\mathbf{n}},\cB_u)
      \arrow[r,"\partial_u"]\arrow[d,"\sim"'] &
- H_c^{I+4t}(Z_{\mathbf m})\arrow[d,equal]\\
- \HH^{I+4t-1}(\Sigma_{\mathbf n},\mathscr R)
-     \arrow[r,"\partial"] & H_c^{I+4t}(Z_{\mathbf m})
+ H_c^{I+4t}(Z_{\mathbf{m}})\arrow[d,equal]\\
+ \HH^{I+4t-1}(\Sigma_{\mathbf{n}},\mathscr{R})
+     \arrow[r,"\partial"] & H_c^{I+4t}(Z_{\mathbf{m}})
 \end{tikzcd}
 \end{equation}
-shows that $\partial_u$ is an isomorphism. The ordinary connecting map is an isomorphism because the two adjacent ordinary groups of $Z_{\mathbf m}$ are zero. Thus the upper compact class is killed in precisely this open range of weights. For $L=t$ the entry immediately preceding $H_c^{I+4t}$ vanishes and the next boundary entry is $\cD$, giving the extension in \eqref{induction:table}. For $L<t$ the upper compact class survives alone. At the lower end the compact groups vanish through degree $I+2$, so restriction gives the stated isomorphisms, including the edge identification at $L=0$. This proves all claims of the induction.
+shows that $\partial_u$ is an isomorphism. The ordinary connecting map is an isomorphism because the two adjacent ordinary groups of $Z_{\mathbf{m}}$ are zero. Thus the upper compact class is killed in precisely this open range of weights. For $L=t$ the entry immediately preceding $H_c^{I+4t}$ vanishes and the next boundary entry is $\cD$, giving the extension in \eqref{induction:table}. For $L<t$ the upper compact class survives alone. At the lower end the compact groups vanish through degree $I+2$, so restriction gives the stated isomorphisms, including the edge identification at $L=0$. This proves all claims of the induction.
 \end{proof}
 
 \begin{remark}

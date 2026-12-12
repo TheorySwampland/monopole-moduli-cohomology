@@ -44,7 +44,7 @@ There is no boundary condition at the finite end. Restriction to any tail identi
  \leq 2c\int_{R-c}^{R+c}|\alpha(r)|^{2}\,\dd r
  \qquad (|\tau-R|\leq c).
 \end{equation}
-The right hand side is integrable in $R$ on a tail. We may extend $\alpha$ by zero to the left. In particular translations act trivially on $\cD$, since the translated function and the original one differ by the derivative of an $H^{1}$ function.
+The right hand side is integrable in $R$ on a tail. We may extend $\alpha$ by zero to the left. The image of $\partial_s$ is dense, since it contains every square-integrable function of bounded support. It is proper, since $(1+s)^{-1}$ has no square-integrable primitive. Taking its closure would lose the entire critical term. Translations act trivially on $\cD$, since the translated function and the original one differ by the derivative of an $H^{1}$ function.
 
 \subsection{Local cohomology}
 
@@ -92,7 +92,7 @@ in distributions. One can test against compactly supported forms on $F$ and appl
 
 For $j<J$, the constant extension of a closed element of $E^{j}$ is square integrable by \eqref{cone:norm}. This also holds in degree $j-1$, so pullback is defined on cohomology and \eqref{cone:average} gives surjectivity. If the constant extension is exact, averaging the tangential part of a graph primitive in $s$ gives a primitive in $E^{j-1}$. This proves injectivity. Projection of the product onto $F$ gives the ordinary identification.
 
-If $j-1<J\leq j$, the ordinary class of $A_{0}$ must vanish. Pair it with any compactly supported smooth closed form on $F$ of complementary degree and dual coefficients. On a neighborhood of its support all sufficiently large constant $R$ slices are defined. By \eqref{cone:average} the pairing with the tangential part of $\omega$ on these slices equals the pairing with $A_{0}$ for almost every $R$. Indeed, the tangential differential of the restriction of $P$ pairs to zero, as is also seen by testing with a smooth function of $R$. On this compact set the first term of \eqref{cone:norm} bounds the square integral of the pairing in $R$, since $j\geq J$ and $\log w$ is bounded there. A constant in this space is zero. Poincaré duality and the assumed injection give $A_{0}=\dd_{F}\eta$ for some $\eta\in E^{j-1}$. The constant extension of $\eta$ is square integrable, and $P+\eta$ is now a graph primitive.
+If $j-1<J\leq j$, the ordinary class of $A_{0}$ must vanish. Pair it with any compactly supported smooth closed form on $F$ of complementary degree and dual coefficients. On a neighbourhood of its support all sufficiently large constant $R$ slices are defined. By \eqref{cone:average} the pairing with the tangential part of $\omega$ on these slices equals the pairing with $A_{0}$ for almost every $R$. Indeed, the tangential differential of the restriction of $P$ pairs to zero, as is also seen by testing with a smooth function of $R$. On this compact set the first term of \eqref{cone:norm} bounds the square integral of the pairing in $R$, since $j\geq J$ and $\log w$ is bounded there. A constant in this space is zero. Poincaré duality and the assumed injection give $A_{0}=\dd_{F}\eta$ for some $\eta\in E^{j-1}$. The constant extension of $\eta$ is square integrable, and $P+\eta$ is now a graph primitive.
 
 If $j-1>J$, put $P(s)=-\int_{s}^{\infty}B(r)\,\dd r$. The second integral estimate gives square integrability in degree $j-1$. By \eqref{cone:norm}, $e^{(j-1-J)s}A$ is square integrable in $E^{j}$ as well. The distribution $A-\dd_{F}P$ is independent of $s$ by \eqref{cone:closed}. Its pairing with each compactly supported test form lies in $L^{2}(e^{2(j-1-J)s}\dd s)$ and hence is zero. Thus $\dd P=\omega$.
 
@@ -126,7 +126,7 @@ This lies in the degree $J$ cone space, since \eqref{cone:norm} only requires it
 \end{equation}
 To justify the fibre identities, convolve $A,B$ in $s$ on any relatively compact subinterval. The smoothed $B$ lies in the fibre graph domain by \eqref{cone:closed}, and the resulting identities pass to distributions by boundedness of $K_{i},\Pi_{i}$ on $E^{i}$. This avoids a separate domain assumption on $\dd_{F}B$.
 
-Write $\Pi_{J}B=\sum_{l}\alpha_{l}(s)\phi_{J,l}$, with $\alpha_{l}\in L^{2}(\dd s)$, and take $G_{l}'=\alpha_{l}$ after extension by zero to the left. The right hand side of \eqref{cone:homotopy} need not have finite cone norm in the $s$ coordinate. On each support of $\phi_{J,l}$ the difference $R-s$ is bounded. By \eqref{cone:shift}, the form
+Write $\Pi_{J}B=\sum_{l}\alpha_{l}(s)\phi_{J,l}$, with $\alpha_{l}\in L^{2}(\dd s)$, and take $G_{l}'=\alpha_{l}$ after extending $\alpha_{l}$ by zero to the left. The right hand side of \eqref{cone:homotopy} need not have finite cone norm in the $s$ coordinate. On each support of $\phi_{J,l}$ the difference $R-s$ is bounded. By \eqref{cone:shift}, the form
 \[
  P_{1}=\sum_{l}\bigl(G_{l}(s)-G_{l}(R)\bigr)\phi_{J,l}
 \]
@@ -143,7 +143,7 @@ For injectivity we give a test that will also identify the transition maps. Rest
  T_{\psi}(\omega)(R)=
  \int_{U}\left(\int_{F} B_{R}(y,z)\wedge\psi(z)\right)\dd\mu(y).
 \end{equation}
-Only a compact part of $F$ is needed. This function belongs to $L^{2}$ by \eqref{cone:norm}. If $\omega=\dd\eta$ with a graph primitive, the test equals the $R$ derivative of the same pairing with the purely fibre component of $\eta$ at fixed $R$. The term differentiated in the fibre pairs to zero. The pairing with $\eta$ lies in $L^{2}$ by the degree $J$ norm, hence in $H^{1}$. Thus \eqref{cone:test} descends to $\cD$. Taking $\psi=\psi_{J,l}$ recovers precisely $[\alpha_{l}]$ on the displayed representatives, proving injectivity. The formulas for the representatives and restriction to tails also give the asserted compatibility under shrinking.
+Only a compact part of $F$ is needed. This function belongs to $L^{2}$ by \eqref{cone:norm}. If $\omega=\dd\eta$ with $\eta$ in the graph domain, the test equals the $R$ derivative of the same pairing with the purely fibre component of $\eta$ at fixed $R$. The term differentiated in the fibre pairs to zero. The pairing with $\eta$ lies in $L^{2}$ by the degree $J$ norm, hence in $H^{1}$. Thus \eqref{cone:test} descends to $\cD$. Taking $\psi=\psi_{J,l}$ recovers precisely $[\alpha_{l}]$ on the displayed representatives, proving injectivity. The formulas for the representatives and restriction to tails also give the asserted compatibility under shrinking.
 \end{proof}
 
 \subsection{Change of collar}

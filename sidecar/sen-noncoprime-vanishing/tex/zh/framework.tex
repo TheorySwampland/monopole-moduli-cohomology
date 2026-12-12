@@ -6,13 +6,13 @@
 
 考虑磁荷为 $n_1,\ldots,n_\ell$ 的去平移带标架空间的乘积。称这 $\ell$ 个因子为母簇。把每个 $n_i$ 分拆为正整数 $a_{ij}$，允许只含一项。以 $\lambda$ 表示这些数据，在单个母簇内省略指标 $i$，并记
 \begin{equation}\label{framework:position}
-  e=\sum_i(\#\{j\text{ in }i\}-1),\qquad
+  e=\sum_{i,j}1-\ell,\qquad
   \sum_j a_{ij}c_{ij}=0,\qquad
   R_0^2=\sum_{i,j}a_{ij}|c_{ij}|^2 .
 \end{equation}
 这里 $c_{ij}\in\R^3$。类型 $\lambda$ 的角点要求 $e>0$，由归一化数组 $\omega_{ij}=c_{ij}/R_0$ 给出。同一母簇内各点互异，等荷子簇之间取置换商。允许各点重合并相加其重数，便得到紧角空间
 \begin{equation}\label{framework:angular}
- \Sigma_{\mathbf n}=
+ \Sigma_{\mathbf{n}}=
  S\!\left(\bigoplus_i
  \left\{(x_1,\ldots,x_{n_i})\in(\R^3)^{n_i}:
                        \sum_j x_j=0\right\}\right)
@@ -24,7 +24,7 @@
 若下列条件对 $a\leq k$ 的去平移带标架空间及其有限乘积成立，就称它们允许\emph{簇比较}。一致比较 $g\asymp g'$ 指两个二次型之间有正常数给出的双向不等式。常数可以依赖磁荷和所用的相对紧角坐标盒。
 \label{framework:hyp}
 \begin{enumerate}[label=\textup{(\roman*)}]
-\item 每个 $M_a$ 上有光滑、相位不变的真高度函数 $h_a\geq1$，微分在模空间度量下有界，且 $h_1=1$。各 $B_{n_i}$ 的乘积有紧 Hausdorff 且第二可数的紧化，边界为 \eqref{framework:angular}。乘积高度为 $h_{\mathbf n}=(\sum_i h_{n_i}^2)^{1/2}$。记 $v=h_{\mathbf n}^{-1}$。
+\item 每个 $M_a$ 上有光滑、相位不变的真高度函数 $h_a\geq1$，微分在模空间度量下有界，且 $h_1=1$。各 $B_{n_i}$ 的乘积有紧 Hausdorff 且第二可数的紧化，边界为 \eqref{framework:angular}。乘积高度为 $h_{\mathbf{n}}=(\sum_i h_{n_i}^2)^{1/2}$。记 $v=h_{\mathbf{n}}^{-1}$。
 
 \item 在类型 $\lambda$ 的点附近，取小角坐标盒 $U$，其闭包落在该层的一个有序图内。存在开邻域，随 $U$ 和 $\delta>0$ 缩小构成邻域基，其内部具有如下光滑坐标
 \begin{equation}\label{framework:star}
@@ -32,26 +32,26 @@
   (y,v,z),\qquad y\in U,\quad z\in F^0_\lambda,\quad 0<v<\delta w(z),\\
   F^0_\lambda=\prod_i\left(\prod_j M_{a_{ij}}\right)/\T^\ell,
   \qquad b^2=\sum_{i,j}h_{a_{ij}}(z_{ij})^2,\qquad w=b^{-1},\\
-  h_{\mathbf n}^2=R_0^2+b^2,\qquad x=v/w.
+  h_{\mathbf{n}}^2=R_0^2+b^2,\qquad x=v/w.
  \end{gathered}
 \end{equation}
 该环面在每个母簇内除去一个对角圆。取商之前，这些图是 $\prod_i M_{n_i}$ 内的等变图，子簇因子为 $\prod_{i,j}M_{a_{ij}}$。随角变量移动，各因子按 \eqref{phase:lines} 的有效标架圆丛扭转，这里允许光滑等变识别。未分裂的母簇只有一个中心，取为零，亦适用此规则。扭转只用到同一母簇内的点对。固定角点时，径向区间在\emph{整个}纤维上有截面。以下以 $F$ 表示 $F^0_\lambda$ 在所考虑的有限覆盖中的提升。
 
-\item 在上述图内，实际模空间度量诱导的未缩放乘积度量 $g_{\mathrm b}$ 满足
+\item 在上述图内，实际模空间度量诱导的未缩放乘积度量 $g_{\mathrm{b}}$ 满足
 \begin{equation}\label{framework:metric}
- g_{\mathrm b}\asymp
+ g_{\mathrm{b}}\asymp
  \frac{\dd v^2}{v^4}+\frac{g_U}{v^2}+g_F,
  \qquad
- g_{\mathrm c}=v^2g_{\mathrm b}\asymp
+ g_{\mathrm{c}}=v^2g_{\mathrm{b}}\asymp
  (\dd\log v)^2+g_U+v^2g_F.
 \end{equation}
 这里 $g_U$ 为正则角度量，$g_F$ 为未缩放子簇度量之积的商度量，在覆盖上取拉回。在除去对角圆之前的带标架图中也要求同样的比较。特别地，$|\dd\log w|_{w^2g_F}=|\dd b|_{g_F}$ 有界。
 
-\item 沿分层的旗标，子簇的去平移内坐标与母簇位置相加得到细层位置，逆变换取加权重心。标架圆按对角旋转复合，使用第~\ref{phase:bundle} 节的平衡丛识别。在边界邻域内，$x=b/h_{\mathbf n}$ 和 $y$ 分别延拓为较细角构形的归一化组内方差的平方根与分组中心的方向。$x=0$ 时压缩全部内部数据。在 $0<x<\delta$ 处，把 $x$ 限于相对紧的区间，再在子簇乘积中分解内部方向，就得到较细的角坐标盒。这些识别在对应的内部区域成立，角变量和相位的光滑坐标变换在纤维紧集上的纤维方向导数随 $v\to0$ 保持有界。
+\item 沿分层的旗标，子簇的去平移内坐标与母簇位置相加得到细层位置，逆变换取加权重心。标架圆按对角旋转复合，使用第~\ref{phase:bundle} 节的平衡丛识别。在边界邻域内，$x=b/h_{\mathbf{n}}$ 和 $y$ 分别延拓为较细角构形的归一化组内方差的平方根与分组中心的方向。$x=0$ 时压缩全部内部数据。在 $0<x<\delta$ 处，把 $x$ 限于相对紧的区间，再在子簇乘积中分解内部方向，就得到较细的角坐标盒。这些识别在对应的内部区域成立，角变量和相位的光滑坐标变换在纤维紧集上的纤维方向导数随 $v\to0$ 保持有界。
 \end{enumerate}
 \end{definition}
 
-定义所要求的是内部比较和无穷远处的拓扑，并未要求模空间度量在理想面上有渐近展开。这里的区域和范数与 \cite[第~3 节]{KR} 的局部拟纤维尖点模型一致。\cite{Product} 的有序乘积说明了共同尺度的来源。特别地，在与平坦相位环面 $\T^c$ 的乘积上，即使部分子簇半径保持有界，也使用 $v^2(g_{\mathrm b}+g_{\T^c})$。
+定义所要求的是内部比较和无穷远处的拓扑，并未要求模空间度量在理想面上有渐近展开。这里的区域和范数与 \cite[第~3 节]{KR} 的局部拟纤维尖点模型一致。\cite{Product} 的有序乘积说明了共同尺度的来源。特别地，在与平坦相位环面 $\T^c$ 的乘积上，即使部分子簇半径保持有界，也使用 $v^2(g_{\mathrm{b}}+g_{\T^c})$。
 
 \subsection{图复形和边界正合列}
 
@@ -59,7 +59,7 @@
 \begin{equation}\label{framework:norm}
  \begin{aligned}
  \|\omega\|_{u,j;V}^2
-   &=\int_V v^{-2u}|\omega|_{g_{\mathrm c}}^2\,\dd\vol_{g_{\mathrm c}},\\
+   &=\int_V v^{-2u}|\omega|_{g_{\mathrm{c}}}^2\,\dd\vol_{g_{\mathrm{c}}},\\
  \cA^j_u(V)&=\{\omega:\|\omega\|_{u,j;V}+
                  \|\dd\omega\|_{u,j+1;V}<\infty\}.
  \end{aligned}
@@ -68,9 +68,9 @@
 
 在约化乘积的紧化上，把每个开集内部的原像取为 $V$，并施以有限群特征投影，对 \eqref{framework:norm} 层化。所得复形仍记为 $\cA_u$。由紧性，它的整体截面恰为所选图复形。茎的上同调由上述整邻域的上同调取滤过余极限得到。这里用到了向量空间的滤过余极限正合，层化后并不要求截面在每个开集的人为边缘都可积。
 
-复形的每一项都是细层。角坐标盒内可取截断 $\beta(y)\chi(x)$，其中 $\beta$ 紧支撑于 $U$，$\chi$ 在零附近恒为一，支撑于 $x<\delta$。由旗标条件，该函数在压缩空间上连续延拓。其微分在 $g_{\mathrm c}$ 下有界。事实上，在 $\chi'$ 的支集上，$x$ 与零有正距离，并且
+复形的每一项都是细层。角坐标盒内可取截断 $\beta(y)\chi(x)$，其中 $\beta$ 紧支撑于 $U$，$\chi$ 在零附近恒为一，支撑于 $x<\delta$。由旗标条件，该函数在压缩空间上连续延拓。其微分在 $g_{\mathrm{c}}$ 下有界。事实上，在 $\chi'$ 的支集上，$x$ 与零有正距离，并且
 \[
- |\dd\log x|_{g_{\mathrm c}}\le C(1+x^{-1}|\dd\log w|_{w^2g_F}).
+ |\dd\log x|_{g_{\mathrm{c}}}\le C(1+x^{-1}|\dd\log w|_{w^2g_F}).
 \]
 把有限个这样的函数与内部截断一起除以它们处处为正的总和，就得到了从属于任意给定开覆盖的乘子。
 
@@ -82,12 +82,12 @@
 在紧空间上取超上同调得到
 \begin{equation}\label{framework:les}
  \cdots\to H_c^j(Z)\to\WH^j(Z,u)
- \to\HH^j(\Sigma_{\mathbf n},\cB_u)
+ \to\HH^j(\Sigma_{\mathbf{n}},\cB_u)
  \xrightarrow{\partial_u} H_c^{j+1}(Z)\to\cdots .
 \end{equation}
 下文此类正合列均取指定特征。嵌入内部不受增长限制的流复形，得到到普通端正合列的态射，在紧支撑项上为恒等。事实上，内部的流层在每个开集上都是细层，因此可计算 $j$ 的导出直像。这也将 \eqref{framework:les} 的第一张映射识别为紧支撑形式诱导的映射。边界谱序列
 \begin{equation}\label{framework:ss}
- H^a(\Sigma_{\mathbf n},\cH^j(\cB_u))
-       \ \Longrightarrow\ \HH^{a+j}(\Sigma_{\mathbf n},\cB_u)
+ H^a(\Sigma_{\mathbf{n}},\cH^j(\cB_u))
+       \ \Longrightarrow\ \HH^{a+j}(\Sigma_{\mathbf{n}},\cB_u)
 \end{equation}
 从第二页开始。这里计算的是 $\C$ 上有界复形的超上同调，不对上同调层预设任何希尔伯特空间结构。
