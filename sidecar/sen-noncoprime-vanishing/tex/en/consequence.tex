@@ -1,0 +1,83 @@
+\section{The middle degree and the first higher charge}\label{sec:consequence}
+
+\begin{theorem}
+[Vanishing from the comparison]
+\label{consequence:vanish}
+Under Definition~\ref{framework:hyp} through charge $k$, let $0\le p<k$ and $d=\gcd(k,p)>1$. Then
+\begin{equation}\label{consequence:zero}
+ \WH^{2k-2}(X_k,0)_p=0,\qquad
+ \cH^{2k-2}_{(2)}(X_k,g_k)_p=0 .
+\end{equation}
+The first assertion concerns the unreduced graph complex of the conformal metric. The second concerns the harmonic forms of the actual quotient metric.
+\end{theorem}
+
+\begin{proof}
+Use one parent with $q=k/d$, $r=p/d$, $m_1=d$. Then
+\[
+   t=d-1,\qquad I=2k-2d,\qquad h_*=2k-2=I+2t .
+\]
+At zero weight $L=t/2$ is strictly between zero and $t$. Only degrees $I$ and $I+4t$ survive in \eqref{induction:table}, proving the first assertion.
+
+Write $\rho=h_k$ lifted to $X_k$ and $g'=\rho^{-2}g_k$. The function $\log\rho$ is proper and has bounded $g'$-gradient, so $g'$ is complete. In dimension $2h_*$ the Hodge star on $h_*$-forms and their $L^2$ inner product are unchanged by this conformal rescaling. Let $\omega$ be a smooth form in the second space of \eqref{consequence:zero}. Then $\omega\in L^2(g')$, $\dd\omega=0$ and $\dd^*_{g'}\omega=0$, the last equality following from $\dd(*_{g_k}\omega)=0$. The first assertion supplies an actual primitive
+\[
+ \eta\in L^2\Omega^{h_*-1}(X_k,g'),\qquad
+ \dd\eta=\omega\quad\text{in }\mathcal D'(X_k).
+\]
+Choose $0\le\chi\le1$ smooth on $[0,\infty)$, equal to one on $[0,1]$ and supported in $[0,2]$. Put $\chi_T=\chi(\log\rho/T)$. Then $|\dd\chi_T|_{g'}\le C/T$. Test the distributional identity against $\chi_T\omega$. All pairings in the next display use $g'$.
+\begin{equation}\label{consequence:cutoff}
+ \begin{aligned}
+  0\le\langle\omega,\chi_T\omega\rangle
+    &=\langle\eta,\dd^*_{g'}(\chi_T\omega)\rangle
+     =-\langle\eta,\iota_{\nabla^{g'}\chi_T}\omega\rangle\\
+    &\le (C/T)\|\eta\|_2\|\omega\|_2 .
+ \end{aligned}
+\end{equation}
+Dominated convergence gives $\|\omega\|_2^2=0$. This argument requires neither a weighted gain for the harmonic form nor a comparison of codifferentials under a change to an equivalent metric.
+\end{proof}
+
+\subsection{A check on the weight convention}
+
+The following comparison concerns the specific formulas of \cite[\S\,6]{KR}, version 3. We distinguish a direct integrability test from consequences of the product calculation. At charge two the known circle-fibred end of the Atiyah--Hitchin metric \cite{AH,HHM} gives, for an inverse radius $x$, a conformal cusp metric comparable to
+\[
+ \frac{\dd x^2}{x^2}+g_{\mathrm{ang}}+x^2\theta^2,
+ \qquad \dim_{\R}(\text{angular base})=2 .
+\]
+Here $\theta$ is a connection form. The volume is comparable to $x\,\dd x/x$ times a smooth measure on the cross section. A closed function on a connected space is constant. Its weighted norm is finite precisely when
+\begin{equation}\label{consequence:threshold}
+   \int_0^\delta x^{1-2u}\frac{\dd x}{x}<\infty
+       \quad\Longleftrightarrow\quad u<\tfrac12 .
+\end{equation}
+This test is unaffected by passage to the double cover. With the norm of \cite[(3.2)--(3.3)]{KR} it excludes the full claimed range $0<\epsilon<1$ in \cite[(6.1)]{KR}, for example at $u=3/4$. It also affects the next calculation even when $\epsilon$ is small. For $M_a$ (denoted $\mathcal N_a$ in that article), Lemma~\ref{cover:phase} and \eqref{induction:warp} give
+\begin{equation}\label{consequence:phase}
+ \WH^j(M_a,u)=
+ \WH^j(X_a,u-1/2)_0\oplus
+ \WH^{j-1}(X_a,u+1/2)_0 .
+\end{equation}
+In particular the phase term for $j=1$, $u=\epsilon>0$, uses weight $\epsilon+1/2$. Replacing that degree-zero group by $\C$ in the second line of \cite[(6.4)]{KR} violates \eqref{consequence:threshold}. On the invariant charge-two sector, the resulting nonzero degrees of $M_2$ for $0<\epsilon<1/2$ are
+\[
+  +\epsilon:\quad 0,4,5,\qquad
+  -\epsilon:\quad 0,1,5.
+\]
+Each indicated group is a line. Indeed, in \eqref{induction:table} take $I=0$, $t=1$ and then use the two shifts of \eqref{consequence:phase}.
+
+Under the cluster comparison in charge three the same calculation gives
+\begin{equation}\label{consequence:three}
+ \WH^5(M_3,\epsilon)=
+ \WH^5(X_3,\epsilon-1/2)_0\oplus
+ \WH^4(X_3,\epsilon+1/2)_0=0 .
+\end{equation}
+Both weights have absolute value less than one and the invariant groups of $X_3$ occur only in degrees zero and eight. The map in \cite[Lemma~6.6, (6.33)]{KR} therefore has zero source in this geometry. This difference from the stated noninjectivity is independent of the question of decay of harmonic forms. The calculation does not use that lemma or the charge-three harmonic comparison as an induction hypothesis.
+
+\subsection{Charge four}
+
+For $k=4$ the two target characters give the following check of the common scale at $u=0$.
+\[
+\begin{array}{ccccccl}
+ p & d & q & I & t & L &
+    \text{nonzero degrees on }X_4\\
+ \hline
+ 0 & 4 & 1 & 0 & 3 & 3/2 & 0,12\\
+ 2 & 2 & 2 & 4 & 1 & 1/2 & 4,8
+\end{array}
+\]
+In the second row only the $(2,2)$ splitting is resonant. The two factors carry the odd charge-two character. Their ordinary lines already use up four degrees. At the exchange of the two clusters the relative circle covector changes sign, and at zero weight that covector is above the local cutoff. In the first row, the same splitting has two nonprimitive factors and a circle. Formula \eqref{induction:warp} on its fibre has $t'=2$ and gives degrees $0,1,8,9$. In particular a class of degree four on just one factor cannot be counted as an independent weighted class on that product. Neither row has a degree-six class.

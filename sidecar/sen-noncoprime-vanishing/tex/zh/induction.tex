@@ -1,0 +1,126 @@
+\section{加权乘积定理}\label{sec:induction}
+
+本节假设定义~\ref{framework:hyp} 中的簇比较成立。我们计算每个实权下的上同调。记录两个端点权的情形，是在零权处闭合归纳的关键。
+
+\subsection{共同尺度}
+
+固定 $q\geq1$、$0\leq r<q$ 及 $\gcd(q,r)=1$，其中包括 $q=1$、$r=0$。对正整数列 $\mathbf m=(m_1,\ldots,m_\ell)$，记
+\begin{equation}\label{induction:data}
+ \begin{aligned}
+   Z_{\mathbf m}&=\prod_i X_{qm_i},&
+   P_{\mathbf m,c}&= Z_{\mathbf m}\times\T^c,&
+   p_i&=rm_i,\\
+   D&=\sum_i m_i,& t&=D-\ell,& I&=2(q-1)D.
+ \end{aligned}
+\end{equation}
+不带环面的乘积维数为 $2I+4t$。由引理~\ref{cover:ordinary}，所选普通和紧支撑上同调分别是位于次数 $I$ 和 $I+4t$ 的一维空间。对 $u\in\R$，令
+\begin{equation}\label{induction:L}
+ L=t/2-u.
+\end{equation}
+
+\begin{theorem}
+[加权上同调]
+\label{induction:theorem}
+当 $t=0$ 时，对每个 $u$，两张比较映射 $H_c^*\to\WH^*(Z_{\mathbf m},u)\to H^*$ 都是同构。当 $t>0$ 时，下表列出全部非零群。每行只在所列条件下出现。
+\begin{equation}\label{induction:table}
+ \begin{array}{ccl}
+\text{次数}&\text{条件}&\WH^j(Z_{\mathbf m},u)\\
+ \hline
+ I & L>0 & \C\\
+ I+1 & L=0 & \cD\\
+ I+4t & L<t & \C\\
+ I+4t & L=t & 0\longrightarrow\C\longrightarrow\WH^{I+4t}
+                            \longrightarrow\cD\longrightarrow0 .
+ \end{array}
+\end{equation}
+次数 $I$ 的群出现时，到普通上同调的比较映射为同构。次数 $I+4t$ 中的 $\C$ 来自紧支撑上同调。$L=0$ 时，次数 $I+1$ 的识别由向任一最细共振茎的限制给出，所用生成元取自引理~\ref{phase:ordinary}。商空间 $\cD$ 的定义见 \eqref{cone:quotient}。对任意 $c\geq0$，有
+\begin{equation}\label{induction:warp}
+ \WH^j(P_{\mathbf m,c},u)=
+ \bigoplus_{b=0}^c
+  \WH^{j-b}(Z_{\mathbf m},u+b-c/2)\otimes\Lambda^b\C^c .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+先按引理~\ref{phase:selection} 在平坦环面上平均。其生成元在缩放度量下长度有界，故即使在极大定义域上也得到有界链变形。含 $b$ 个圆周协向量的不变分量，其范数平方多出因子 $v^{-2b}$，体积多出因子 $v^c$。微分只作用于另一因子，因此也有这两个因子。这就证明了 \eqref{induction:warp} 及其与普通和紧支撑比较映射的相容性。该分解在同一图范数下只涉及有限个次数。
+
+对 $t$ 作归纳，同时对所有正整数列和所有权证明 \eqref{induction:table}。当 $t=0$ 时，由引理~\ref{phase:selection}，加权与普通复形的边界茎均消失。两条边界正合列即给出结论，紧空间的情形也包括在内。设 $t>0$，定理已对所有更小的参数成立。
+
+\subsection*{能延伸到锥上的纤维类}
+
+只需考虑共振点。设子簇数增加了 $e$。\eqref{phase:product} 中纤维的内部参数为 $t'=t-e$，另有 $e$ 个圆因子，$I$ 保持不变。纤维的实维数和外锥截断值为
+\begin{equation}\label{induction:cut}
+ f=2I+4t'+e,\qquad J=f/2-u=I+L+\tfrac32t'.
+\end{equation}
+含 $b$ 个圆周协向量的分量在 \eqref{induction:L} 中的内层参数为
+\begin{equation}\label{induction:invariant}
+ \frac{t'}{2}-(u+b-e/2)=L-b.
+\end{equation}
+
+若 $t'>0$，由归纳假设和 \eqref{induction:warp}，纤维中只有以下三种可能。
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item 在普通上同调中像非零的类次数为 $I+b$，出现的充要条件是 $b<L$。
+\item 低端点项次数为 $I+L+1$，要求 $b=L$，系数为 $\cD\otimes\Lambda^b\C^e$。
+\item 高次项包括等号处的扩张，次数为 $I+4t'+b$，且 $b\geq L-t'$。因此它们的次数至少是 $I+L+3t'$。
+\end{enumerate}
+因 $1<3t'/2$，前两项都严格低于 $J$，第三项则严格高于 $J+1$。特别地，引理~\ref{cone:local} 第~3 项中例外次数的比较映射源空间为零，若 $J$ 为整数，第~4 项中的两个群也都为零。这里必须知道权移后整个乘积的上同调。只看未缩放纤维的上同调无法得到这一间隔。
+
+当 $t'=0$ 时，由归纳起点与 \eqref{induction:warp}，纤维类全是有紧支撑代表的普通类，次数为 $I+b$，$0\leq b\leq e=t$。此时 $J=I+L$。引理~\ref{cone:local} 保留 $b<L$ 的类，且若 $L$ 是 $[0,t]$ 中的整数，就直接由径向商给出第 (b) 项。因此两种情形有相同的茎描述。
+
+\subsection*{端点项的限制映射}
+
+我们断言，边界上同调层在 \eqref{phase:sphere} 的闭共振集 $Y$ 上恰为
+\begin{equation}\label{induction:sheaf}
+ \begin{aligned}
+   \cH^{I+b}(\cB_u)&=\cE_b&& (0\leq b\leq t,\ b<L),\\
+   \cH^{I+L+1}(\cB_u)&=\cD\otimes\cE_L&& (L\in\Z,\ 0\leq L\leq t).
+ \end{aligned}
+\end{equation}
+张量积中的向量空间按常值层理解，各层从闭子集作零延拓。第一行来自到普通边界复形的映射。由归纳假设中低次项的比较结论和引理~\ref{cone:local}，此映射在所列各茎上是同构。对于第二行，若在次数 $I+L+1$ 直接与普通上同调比较，径向项将全部丢失。
+
+在最细共振层 $U\subset Y$ 上，第二行来自 \eqref{cone:residue}、引理~\ref{cone:natural} 及引理~\ref{phase:ordinary} 中的普通系数线。考虑 $t'>0$ 的碰撞点。若 $L>e$，该点的径向茎为零。否则使用纤维的有限覆盖表示，其中原有环面的维数为 $e$。这个茎是 $Z_{\mathbf m'}$ 在权 $u+L-e/2$ 下的低端点项与原环面上 $L$ 次形式 $\xi$ 的张量积向外锥的拉回。由归纳假设对低端点的识别，在最细内角坐标盒上，其限制是下列代表之和
+\begin{equation}\label{induction:restrict}
+   \alpha(\tau)\,\dd\tau\wedge\phi\wedge\xi,\qquad
+   \tau=-\log w ,
+\end{equation}
+等式在相差图域微分的意义下成立。这里 $\phi$ 为内部 $I$ 次系数线的闭紧支撑代表。原环面形式放在外积的末尾，普通限制也取同样的顺序。
+
+为验证图域微分仍可忽略，把 $x=v/w$ 限于闭包包含在 $(0,\delta)$ 中的开区间。外图中这一部分的度量等价于
+\[
+  g_U+(\dd\log x)^2+w^2 g_{Z_{\mathbf m'}}+w^2g_{\T^e}.
+\]
+这里 $g_U$ 只表示外角项，$g_{Z_{\mathbf m'}}$ 未缩放。将 $\dd\log v$ 写为 $\dd\log x+\dd\log w$ 再用 \eqref{framework:metric} 即得此估计，并且 $v\asymp w$。按 \eqref{induction:warp} 中的范数计算，把内层图域原像与 $\xi$ 作外积，再向此有界区间和外角坐标盒拉回，所得原像仍在所需权的图域内。可先缩小内角坐标盒来计算其芽。有限覆盖只给范数带来固定的次数因子。
+
+所得坐标盒与整个乘积的最细共振层相交。在其坐标下，$|\tau+\log v|$ 有界。由旗标条件，拉回的 $\phi\wedge\xi$ 的纯纤维分量在紧支撑检验范围内有界。因此，引理~\ref{cone:natural} 将 \eqref{induction:restrict} 的限制识别为 $\cD$ 上的恒等映射与普通 $I+L$ 次限制映射的张量积。特别地，即使改变局部覆盖片的选择，对实际有限识别也成立。由 \eqref{phase:mean}，其像是 $\cD$ 与 $\Lambda^L W$ 的稳定子不变部分的张量积，并且限制映射为单射。若 $L>e$，这个不变部分也为零。到从 $U$ 取直像所得层的伴随映射遂在每个茎上都是同构，证明了 \eqref{induction:sheaf} 的第二行。这样也就确定了各层间的黏合映射。
+
+\subsection*{端正合列}
+
+引理~\ref{phase:angular} 也适用于以 $\cD$ 为常值张量因子的情形。事实上，有限直像的论证将问题化为以任意向量空间为系数的球面上同调，可用有限胞腔复形计算。由 \eqref{framework:ss}，第二页可能出现的项及其总次数只有
+\begin{equation}\label{induction:boundary}
+ \begin{array}{ccl}
+   (a,j) & a+j & E_2^{a,j}\\
+   \hline
+   (0,I)& I & \C \quad (L>0)\\
+   (3t-1,I+t)& I+4t-1 & \C \quad (L>t)\\
+   (0,I+1)& I+1 & \cD \quad (L=0)\\
+   (3t-1,I+t+1)& I+4t & \cD \quad (L=t).
+ \end{array}
+\end{equation}
+能同时出现的项之间没有微分，因为微分要求 $a$ 增大而 $j$ 减小。各项的总次数互异。特别地，当 $0<L<t$ 为整数时，\eqref{induction:sheaf} 中的径向商在第二页已经消失。这是层上同调的消失，全程没有对微分的像取闭包。
+
+第一、二行只要出现，就同构地映到相应的普通端上同调群。事实上，各行上的映射由 \eqref{induction:sheaf} 第一行及 \eqref{phase:sheaves} 诱导，普通谱序列恰有这两项。当 $L>t$ 时，交换图
+\begin{equation}\label{induction:square}
+\begin{tikzcd}[column sep=large]
+ \HH^{I+4t-1}(\Sigma_{\mathbf n},\cB_u)
+     \arrow[r,"\partial_u"]\arrow[d,"\sim"'] &
+ H_c^{I+4t}(Z_{\mathbf m})\arrow[d,equal]\\
+ \HH^{I+4t-1}(\Sigma_{\mathbf n},\mathscr R)
+     \arrow[r,"\partial"] & H_c^{I+4t}(Z_{\mathbf m})
+\end{tikzcd}
+\end{equation}
+说明 $\partial_u$ 为同构。普通连接映射为同构，是因为 $Z_{\mathbf m}$ 的两个相邻普通群均为零。故高次紧支撑类恰在这段开权区间内被消去。当 $L=t$ 时，$H_c^{I+4t}$ 前一个边界项为零，后一个边界项是 $\cD$，给出 \eqref{induction:table} 中的扩张。当 $L<t$ 时，高次紧支撑类独自保留。在低次端，紧支撑群直至次数 $I+2$ 都为零，故限制映射给出所述同构，包括 $L=0$ 处的边缘识别。这就闭合了归纳。
+\end{proof}
+
+\begin{remark}
+临界行确有必要。例如 $(1+s)^{-1}$ 在半直线上平方可积，但它的任何原像 $\log(1+s)+C$ 都不平方可积。单个母簇且 $t=2$、权为零时，这类局部项带表示 $V_3$。$V_3$ 既不含平凡表示，也不含符号表示。因此尽管在开层上能看到这个项，它对整体上同调没有贡献。
+\end{remark}

@@ -1,0 +1,177 @@
+\section{The weighted complex on a truncated cone}\label{sec:cone}
+
+The local calculation of Kottke and Rochon \cite[Theorem~3.9]{KR} uses a radial cutoff. When the cutoff is an integer, a radial primitive can fail to be square integrable. We include this case by working directly on the maximal graph domain. The distinction between the radial variable of the whole space and the defining function of a single face matters even on the interior of a face.
+
+\subsection{The two radial variables}
+
+Let $F$ be the interior of the fiber, of dimension $f$, and put $h=w^{2}g_{F}$, where $w$ is its inverse radius. Assume that $a=\dd\log w$ has bounded $h$-norm. On a bounded open angular box $U$ consider the model
+\begin{equation}\label{cone:model}
+\begin{aligned}
+\cV&=\{(y,v,z)\in U\times(0,\infty)\times F\mid 0<v<\delta w(z)\},\\
+g_{\mathrm{c}}&=g_{U}+(\dd\log v)^{2}+v^{2}g_{F},\qquad
+J=\frac{f}{2}-u .
+\end{aligned}
+\end{equation}
+We use the weight $v^{u}$. The angular metric is uniformly equivalent to a Euclidean metric. Flat coefficients are understood, and one may take a fixed character summand on a finite cover. All degrees outside the range of the relevant complex are zero.
+
+The angular box can be removed by a bounded homotopy. In one box coordinate $y$, write a form as $\gamma+\dd y\wedge\beta$. Average $\int_{b}^{y}\beta(r)\,\dd r$ against a smooth compactly supported probability density in $b$. This operator is bounded by the length of the interval times a fixed constant, independently of the other variables. Its graded commutator with $\dd$ equals the identity minus the pullback of the average of $\gamma$. The identity holds distributionally by integration against interior test forms, so the homotopy preserves the maximal graph domain. Iterating in the box coordinates proves the assertion. In particular, the isomorphism in cohomology induced by pullback is independent of the averaging densities.
+
+Set
+\[
+ x=\frac{v}{w},\qquad s=-\log x,\qquad R=-\log v=s-\log w,\qquad s_{0}=-\log\delta .
+\]
+Suppress the angular box and write $E^{i}=w^{u}L^{2}\Omega^{i}(F,h)$. The differential $\dd_{F}$ acting on the $E^{i}$ has its maximal domain. In the product coordinates $(s,z)$ the metric is $(\dd s-a)^{2}+e^{-2s}h$. A degree $j$ form $\omega=A+\dd s\wedge B$ has squared norm
+\begin{equation}\label{cone:norm}
+ \int_{s_{0}}^{\infty}
+ \left(
+ e^{2(j-J)s}\|A+a\wedge B\|_{E^{j}}^{2}
+ + e^{2(j-1-J)s}\|B\|_{E^{j-1}}^{2}
+ \right)\,\dd s .
+\end{equation}
+Indeed, $\dd s=\dd R+a$ and $v^{-2u}=e^{2us}w^{-2u}$. The tangential component on a slice of fixed $R$ is $A+a\wedge B$ evaluated at $s=R+\log w$. Closedness means
+\begin{equation}\label{cone:closed}
+ \dd_{F}A=0,\qquad \partial_{s}A=\dd_{F}B
+\end{equation}
+in distributions in the product coordinates.
+
+We shall use the algebraic quotient
+\begin{equation}\label{cone:quotient}
+ \cD=L^{2}(0,\infty)/\partial_{s}H^{1}(0,\infty).
+\end{equation}
+There is no boundary condition at the finite end. Restriction to any tail identifies the corresponding quotients. In fact a square integrable function supported in a bounded interval has a square integrable primitive obtained by integrating from infinity, and a function on a tail can be extended by zero. A primitive on a tail can be continued constantly over a bounded interval. Whenever $G'=\alpha\in L^{2}$, the locally absolutely continuous primitive $G$ satisfies
+\begin{equation}\label{cone:shift}
+ |G(\tau)-G(R)|^{2}
+ \leq 2c\int_{R-c}^{R+c}|\alpha(r)|^{2}\,\dd r
+ \qquad (|\tau-R|\leq c).
+\end{equation}
+The right hand side is integrable in $R$ on a tail. We may extend $\alpha$ by zero to the left. In particular translations act trivially on $\cD$, since the translated function and the original one differ by the derivative of an $H^{1}$ function.
+
+\subsection{Local cohomology}
+
+\begin{lemma}[Cone calculation]\label{cone:local}
+Write $\WH^{j}(F,u)$ for the unreduced cohomology of the complex $E^{*}$. The following statements apply to \eqref{cone:model} and commute with restriction to smaller boxes and shorter collars.
+\begin{enumerate}
+\item If $j<J$, pullback from $F$ induces an isomorphism $\WH^{j}(F,u)\to\WH^{j}(\cV,u)$. The map to ordinary cohomology is the usual comparison on $F$.
+\item If $j-1>J$, then $\WH^{j}(\cV,u)=0$.
+\item If $j-1<J\leq j$ and $\WH^{j}(F,u)\to H^{j}(F)$ is injective, then $\WH^{j}(\cV,u)=0$.
+\item Suppose $j=J+1$. In the two degrees $i=J,J+1$, assume either that both groups $\WH^{i}(F,u)$ vanish or that the natural maps
+\[
+ H^{i}_{c}(F)\longrightarrow\WH^{i}(F,u)\longrightarrow H^{i}(F)
+\]
+are isomorphisms of finite dimensional spaces. Then the map
+\begin{equation}\label{cone:residue}
+\begin{aligned}
+ \cD\otimes\WH^{J}(F,u)&\longrightarrow \WH^{J+1}(\cV,u),\\
+ {}[\alpha]\otimes[\phi]&\longmapsto
+ [\alpha(R)\,\dd R\wedge\phi]
+\end{aligned}
+\end{equation}
+is an isomorphism. In the second case $\phi$ is a compactly supported closed representative. For use on the whole collar extend $\alpha$ by zero to the left.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Fix a smooth probability density $\nu$ supported in a compact subinterval of $(s_{0},\infty)$. The operators
+\[
+ b\longmapsto\int\left(\int_{\sigma}^{s}b(r)\,\dd r\right)\dd\nu(\sigma),
+ \qquad
+ b\longmapsto-\int_{s}^{\infty}b(r)\,\dd r
+\]
+are bounded on $L^{2}(e^{2\lambda s}\dd s)$ for $\lambda<0$ and $\lambda>0$, respectively, also for Hilbert space valued functions. After multiplication by $e^{\lambda s}$ the first integral on $s\geq\sigma$ and the second integral are convolutions with one-sided exponential kernels of $L^{1}$ norm $1/|\lambda|$, with the appropriate truncation. The part $s<\sigma$ of the first integral lies in a bounded interval and is bounded by Cauchy--Schwarz.
+
+Suppose first that $j-1<J$ and that $\omega$ is closed. Set
+\[
+ P(s)=\int\left(\int_{\sigma}^{s}B(r)\,\dd r\right)\dd\nu(\sigma),
+ \qquad A_{0}=\int A(\sigma)\,\dd\nu(\sigma).
+\]
+Then $P$ is square integrable in the degree $j-1$ cone norm by \eqref{cone:norm} with $\lambda=j-1-J$. The average $A_{0}$ lies in $E^{j}$ since $a$ is bounded and the averaging interval is compact. Equations \eqref{cone:closed} give
+\begin{equation}\label{cone:average}
+ \omega=\dd P+A_{0},\qquad \dd_{F}A_{0}=0
+\end{equation}
+in distributions. One can test against compactly supported forms on $F$ and apply the fundamental theorem of calculus to the resulting scalar distributions in $s$. At this point $\dd P$ need only be locally square integrable.
+
+For $j<J$, the constant extension of a closed element of $E^{j}$ is square integrable by \eqref{cone:norm}. This also holds in degree $j-1$, so pullback is defined on cohomology and \eqref{cone:average} gives surjectivity. If the constant extension is exact, averaging the tangential part of a graph primitive in $s$ gives a primitive in $E^{j-1}$. This proves injectivity. Projection of the product onto $F$ gives the ordinary identification.
+
+If $j-1<J\leq j$, the ordinary class of $A_{0}$ must vanish. Pair it with any compactly supported smooth closed form on $F$ of complementary degree and dual coefficients. On a neighborhood of its support all sufficiently large constant $R$ slices are defined. By \eqref{cone:average} the pairing with the tangential part of $\omega$ on these slices equals the pairing with $A_{0}$ for almost every $R$. Indeed, the tangential differential of the restriction of $P$ pairs to zero, as is also seen by testing with a smooth function of $R$. On this compact set the first term of \eqref{cone:norm} bounds the square integral of the pairing in $R$, since $j\geq J$ and $\log w$ is bounded there. A constant in this space is zero. Poincaré duality and the assumed injection give $A_{0}=\dd_{F}\eta$ for some $\eta\in E^{j-1}$. The constant extension of $\eta$ is square integrable, and $P+\eta$ is now a graph primitive.
+
+If $j-1>J$, put $P(s)=-\int_{s}^{\infty}B(r)\,\dd r$. The second integral estimate gives square integrability in degree $j-1$. By \eqref{cone:norm}, $e^{(j-1-J)s}A$ is square integrable in $E^{j}$ as well. The distribution $A-\dd_{F}P$ is independent of $s$ by \eqref{cone:closed}. Its pairing with each compactly supported test form lies in $L^{2}(e^{2(j-1-J)s}\dd s)$ and hence is zero. Thus $\dd P=\omega$.
+
+It remains to consider $j=J+1$. Formula \eqref{cone:norm} now controls $B$ and $e^{s}(A+a\wedge B)$ in unweighted $L^{2}$ in $s$, and hence also controls $A$ in $L^{2}(\dd s,E^{j})$. We construct the part of a bounded fiber homotopy needed in these two degrees.
+
+Let $Z^{i}=\ker\dd_{F}$ and $M^{i}=\im\dd_{F}$ in degree $i$. For $i=J,J+1$, the range $M^{i}$ is closed. Indeed, adjoining finitely many representatives of a basis of the unreduced cohomology to $\dd_{F}$ gives a bounded surjection from the preceding graph domain direct sum a finite dimensional space onto $Z^{i}$. The finite dimensional coordinates are unique, so the open mapping theorem makes them continuous on $Z^{i}$. Their common kernel is $M^{i}$.
+
+In the comparison case choose compactly supported smooth closed representatives $\phi_{i,l}$ of the basis and compactly supported smooth closed forms $\psi_{i,l}$ with dual coefficients giving the dual basis under integration. This is possible by the two comparison isomorphisms and Poincaré duality, using the contragredient sector for the dual. Put
+\[
+ \Pi_{i}\xi=\sum_{l}\phi_{i,l}\int_{F}\xi\wedge\psi_{i,l}.
+\]
+In the vanishing case set $\Pi_{i}=0$. These bounded projections have closed forms as values, kill boundaries, and represent the identity on cohomology. Let $Q_{i}$ denote orthogonal projection onto $Z^{i}$, and let $S_{i}$ be the bounded inverse of $\dd_{F}$ from $M^{i}$ to the preceding graph domain perpendicular in $E^{i-1}$ to $Z^{i-1}$. The operators
+\[
+ K_{J}=S_{J}(\id-\Pi_{J})Q_{J},\qquad
+ K_{j}=(\id-\Pi_{J})S_{j}(\id-\Pi_{j})Q_{j}
+\]
+are well defined since $(\id-\Pi_{i})Z^{i}=M^{i}$. They satisfy
+\[
+ \dd_{F}K_{j}A=(\id-\Pi_{j})A\quad(A\in Z^{j}),\qquad
+ \dd_{F}K_{J}B+K_{j}\dd_{F}B=(\id-\Pi_{J})B
+\]
+for $B$ in the domain of $\dd_{F}$. For the second equality use $S_{j}\dd_{F}B=(\id-Q_{J})B$.
+
+By \eqref{cone:closed}, $\Pi_{j}A$ is independent of $s$, hence zero by square integrability. Define
+\[
+ P_{0}=K_{j}A-\dd s\wedge K_{J}B .
+\]
+This lies in the degree $J$ cone space, since \eqref{cone:norm} only requires its tangential coefficient in the $\dd R$ decomposition and $e^{-s}K_{J}B$ to be square integrable. We have the distributional identity
+\begin{equation}\label{cone:homotopy}
+ \omega-\dd P_{0}=\dd s\wedge\Pi_{J}B .
+\end{equation}
+To justify the fiber identities, convolve $A,B$ in $s$ on any relatively compact subinterval. The smoothed $B$ lies in the fiber graph domain by \eqref{cone:closed}, and the resulting identities pass to distributions by boundedness of $K_{i},\Pi_{i}$ on $E^{i}$. This avoids a separate domain assumption on $\dd_{F}B$.
+
+Write $\Pi_{J}B=\sum_{l}\alpha_{l}(s)\phi_{J,l}$, with $\alpha_{l}\in L^{2}(\dd s)$, and take $G_{l}'=\alpha_{l}$ after extension by zero to the left. The right hand side of \eqref{cone:homotopy} need not have finite cone norm in the $s$ coordinate. On each support of $\phi_{J,l}$ the difference $R-s$ is bounded. By \eqref{cone:shift}, the form
+\[
+ P_{1}=\sum_{l}\bigl(G_{l}(s)-G_{l}(R)\bigr)\phi_{J,l}
+\]
+has finite degree $J$ norm. Consequently
+\[
+ \omega-\dd(P_{0}+P_{1})=\sum_{l}\alpha_{l}(R)\,\dd R\wedge\phi_{J,l}.
+\]
+The new right hand side is square integrable by \eqref{cone:norm} since it has zero tangential component at fixed $R$. Thus $P_{0}+P_{1}$ is in the graph domain. This proves surjectivity in \eqref{cone:residue}.
+
+If $\alpha=G'$ with $G\in H^{1}$, then $G(R)\phi$ is a square integrable primitive. Here one can extend $G$ to the left as an $H^{1}$ function. If the representative changes by $\dd_{F}\xi$ with $\xi$ compactly supported, the change in the form is the differential of $-\alpha(R)\,\dd R\wedge\xi$, square integrable by the factor $e^{-s}$ in degree $J$. Changes of extension on a bounded interval have square integrable primitives on the relevant half-line by integration from infinity. The comparison hypotheses ensure that equal classes with compact representatives differ by such a compactly supported differential. This proves well-definedness.
+
+For injectivity we give a test that will also identify the transition maps. Restore the angular box and choose a smooth compactly supported probability density $\mu$ on it. For a compactly supported closed dual form $\psi$ of degree $f-J$, write the part of $\omega$ free of angular differentials as $A_{R}+\dd R\wedge B_{R}$ in $(R,z)$ coordinates. On a sufficiently far tail put
+\begin{equation}\label{cone:test}
+ T_{\psi}(\omega)(R)=
+ \int_{U}\left(\int_{F} B_{R}(y,z)\wedge\psi(z)\right)\dd\mu(y).
+\end{equation}
+Only a compact part of $F$ is needed. This function belongs to $L^{2}$ by \eqref{cone:norm}. If $\omega=\dd\eta$ with a graph primitive, the test equals the $R$ derivative of the same pairing with the purely fiber component of $\eta$ at fixed $R$. The term differentiated in the fiber pairs to zero. The pairing with $\eta$ lies in $L^{2}$ by the degree $J$ norm, hence in $H^{1}$. Thus \eqref{cone:test} descends to $\cD$. Taking $\psi=\psi_{J,l}$ recovers precisely $[\alpha_{l}]$ on the displayed representatives, proving injectivity. The formulas for the representatives and restriction to tails also give the asserted compatibility under shrinking.
+\end{proof}
+
+\subsection{Change of collar}
+
+\begin{lemma}[Naturality of the radial quotient]\label{cone:natural}
+In the comparison case of Lemma~\ref{cone:local} at $j=J+1$, the coefficient $\cD$ is constant under changes of collar with comparable inverse radii. More precisely, let a representative in another chart pull back to
+\[
+ \alpha(\tau)\,\dd\tau\wedge\eta,
+\]
+where $\tau$ is the other logarithmic radius and $\eta$ is the pullback of a closed smooth degree $J$ form. Assume that this pullback belongs to the cone complex, and on compact subsets of the angle and fiber variables that $\tau-R$ and the purely fiber components of $\eta$ are uniformly bounded on a tail. Then the transition on \eqref{cone:residue} is the identity on $\cD$ tensored with ordinary restriction in degree $J$.
+\end{lemma}
+
+\begin{proof}
+Fix a test \eqref{cone:test}, and denote by $\eta_{F}$ the purely fiber component at fixed $(R,y)$. The number
+\[
+ c_{\psi}=\int_{F}\eta_{F}(R,y,z)\wedge\psi(z)
+\]
+is independent of $R,y$ on a smaller connected box and a sufficiently far tail. Indeed, the derivatives of $\eta_{F}$ in these variables are fiber differentials by closedness, and $\psi$ is closed with compact support. This number is the ordinary restriction coefficient paired with $\psi$.
+
+Let $G'=\alpha$. In distributions the representative is $\dd(G(\tau)\eta)$, an identity which uses only local integrability. Applying \eqref{cone:test} gives
+\[
+ T_{\psi}\bigl(\alpha(\tau)\,\dd\tau\wedge\eta\bigr)
+ =c_{\psi}\alpha(R)+\partial_{R}E(R),
+\]
+where
+\[
+ E(R)=\int_{U}\left(\int_{F}
+ \bigl(G(\tau)-G(R)\bigr)\eta_{F}\wedge\psi\right)\dd\mu .
+\]
+The function $E$ lies in $L^{2}$ by \eqref{cone:shift} and the assumed bounds on the compact supports. Its derivative is in $L^{2}$ by the preceding identity, so it gives no contribution to $\cD$. Taking the basis of dual tests proves the lemma, including when the bounded radial shift depends on both angle and fiber. In particular no global primitive of $\alpha$ in $L^{2}$ was used.
+\end{proof}

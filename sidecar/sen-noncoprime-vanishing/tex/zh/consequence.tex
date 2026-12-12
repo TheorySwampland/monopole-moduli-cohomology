@@ -1,0 +1,83 @@
+\section{中间次数与首个高磁荷情形}\label{sec:consequence}
+
+\begin{theorem}
+[由比较推出消失]
+\label{consequence:vanish}
+设定义~\ref{framework:hyp} 对不超过 $k$ 的磁荷成立，且 $0\le p<k$、$d=\gcd(k,p)>1$。则
+\begin{equation}\label{consequence:zero}
+ \WH^{2k-2}(X_k,0)_p=0,\qquad
+ \cH^{2k-2}_{(2)}(X_k,g_k)_p=0 .
+\end{equation}
+第一式针对共形度量下的未约化图复形，第二式针对实际商度量下的调和形式。
+\end{theorem}
+
+\begin{proof}
+取单个母簇，令 $q=k/d$、$r=p/d$、$m_1=d$。此时
+\[
+   t=d-1,\qquad I=2k-2d,\qquad h_*=2k-2=I+2t .
+\]
+零权下 $L=t/2$ 严格介于零和 $t$ 之间。\eqref{induction:table} 只保留 $I$ 与 $I+4t$ 两个次数，第一式得证。
+
+将 $h_k$ 提升到 $X_k$，记为 $\rho$，并令 $g'=\rho^{-2}g_k$。函数 $\log\rho$ 为真函数且其 $g'$ 梯度有界，故 $g'$ 完备。在 $2h_*$ 维上，共形缩放保持 $h_*$ 次形式的霍奇星算子和 $L^2$ 内积。取 \eqref{consequence:zero} 第二个空间中的光滑形式 $\omega$。则 $\omega\in L^2(g')$、$\dd\omega=0$，且由 $\dd(*_{g_k}\omega)=0$ 知 $\dd^*_{g'}\omega=0$。第一式给出实际原像
+\[
+ \eta\in L^2\Omega^{h_*-1}(X_k,g'),\qquad
+ \dd\eta=\omega\quad\text{in }\mathcal D'(X_k).
+\]
+取 $[0,\infty)$ 上的光滑函数 $0\le\chi\le1$，在 $[0,1]$ 上恒为一，支撑于 $[0,2]$。置 $\chi_T=\chi(\log\rho/T)$，则 $|\dd\chi_T|_{g'}\le C/T$。用 $\chi_T\omega$ 检验分布恒等式。下式的配对均用 $g'$。
+\begin{equation}\label{consequence:cutoff}
+ \begin{aligned}
+  0\le\langle\omega,\chi_T\omega\rangle
+    &=\langle\eta,\dd^*_{g'}(\chi_T\omega)\rangle
+     =-\langle\eta,\iota_{\nabla^{g'}\chi_T}\omega\rangle\\
+    &\le (C/T)\|\eta\|_2\|\omega\|_2 .
+ \end{aligned}
+\end{equation}
+由控制收敛得 $\|\omega\|_2^2=0$。这一步无需给调和形式另证正权衰减，也无需比较两个一致等价度量下的余微分。
+\end{proof}
+
+\subsection{权约定的检验}
+
+以下比较针对 \cite[第~6 节]{KR} 第三版的具体公式。直接的可积性检验和乘积计算的推论需要区分。磁荷为二时，由 Atiyah--Hitchin 度量已知的圆纤维端 \cite{AH,HHM}，取逆半径 $x$，共形尖点度量可比于
+\[
+ \frac{\dd x^2}{x^2}+g_{\mathrm{ang}}+x^2\theta^2,
+ \qquad \dim_{\R}(\text{angular base})=2 .
+\]
+这里 $\theta$ 是联络形式。体积可比于 $x\,\dd x/x$ 乘横截面上的光滑测度。连通空间上的闭函数是常数。非零常数的加权范数有限当且仅当
+\begin{equation}\label{consequence:threshold}
+   \int_0^\delta x^{1-2u}\frac{\dd x}{x}<\infty
+       \quad\Longleftrightarrow\quad u<\tfrac12 .
+\end{equation}
+转到二重覆盖并不改变该检验。按 \cite[式 (3.2)--(3.3)]{KR} 的范数，\cite[式 (6.1)]{KR} 所列的整个范围 $0<\epsilon<1$ 不能成立，例如取 $u=3/4$。这也会影响随后的计算，即使 $\epsilon$ 很小。对 $M_a$（该文记作 $\mathcal N_a$），由引理~\ref{cover:phase} 与 \eqref{induction:warp} 得
+\begin{equation}\label{consequence:phase}
+ \WH^j(M_a,u)=
+ \WH^j(X_a,u-1/2)_0\oplus
+ \WH^{j-1}(X_a,u+1/2)_0 .
+\end{equation}
+特别地，$j=1$、$u=\epsilon>0$ 时相位项用的是权 $\epsilon+1/2$。\cite[式 (6.4)]{KR} 第二行将这个零次群替为 $\C$，与 \eqref{consequence:threshold} 不符。取磁荷二的不变扇区，当 $0<\epsilon<1/2$ 时，$M_2$ 的非零次数为
+\[
+  +\epsilon:\quad 0,4,5,\qquad
+  -\epsilon:\quad 0,1,5.
+\]
+所列各群均为一维。只需在 \eqref{induction:table} 取 $I=0$、$t=1$，再作 \eqref{consequence:phase} 的两次权移。
+
+在磁荷三的簇比较下，同一计算给出
+\begin{equation}\label{consequence:three}
+ \WH^5(M_3,\epsilon)=
+ \WH^5(X_3,\epsilon-1/2)_0\oplus
+ \WH^4(X_3,\epsilon+1/2)_0=0 .
+\end{equation}
+两个权的绝对值均小于一，而 $X_3$ 的不变群只出现在零次和八次。因此在这里的几何条件下，\cite[引理~6.6，式 (6.33)]{KR} 中映射的源空间为零。这一结果与该处所述的非单射性不同，分歧与调和形式的衰减问题无关。本计算也没有把那条引理或磁荷三的调和比较当作归纳假设。
+
+\subsection{磁荷四}
+
+对 $k=4$ 的两个目标特征，在 $u=0$ 下可作如下共同尺度检验。
+\[
+\begin{array}{ccccccl}
+ p & d & q & I & t & L &
+    X_4\text{ 上的非零次数}\\
+ \hline
+ 0 & 4 & 1 & 0 & 3 & 3/2 & 0,12\\
+ 2 & 2 & 2 & 4 & 1 & 1/2 & 4,8
+\end{array}
+\]
+第二行只有 $(2,2)$ 分拆共振。两个因子都取磁荷二的奇特征，它们的普通系数线已经占去四个次数。交换两个簇时相对圆周协向量变号，在零权下该协向量也高于局部截断值。第一行的同一分拆则有两个非本原因子和一个圆。其纤维在 \eqref{induction:warp} 中取 $t'=2$，得到次数 $0,1,8,9$。特别地，不能把只在一个因子上的四次类独立计为这个乘积的加权类。两行都没有六次类。

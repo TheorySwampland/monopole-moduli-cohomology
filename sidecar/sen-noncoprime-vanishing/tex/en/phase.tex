@@ -1,0 +1,162 @@
+\section{Phase and the ordinary end}\label{sec:phase}
+
+We use the framed face and flag identifications of Section~\ref{sec:framework}. First consider a single charge $k$ with a splitting $\lambda=(a_1,\ldots,a_n)$, $\sum_j a_j=k$. We keep the children ordered until the action of permutations has been determined. Write $\zeta_k=\exp(2\pi i/k)$.
+
+\subsection{The phase bundle}\label{phase:bundle}
+
+Let $L\to S^2$ be the positive eigenline for a unit Dirac monopole and let $L_{ij}$ be its pullback along the direction of $c_i-c_j$. To fix signs, take $\dd_A=\dd+A$ and $\Phi|_L=i\phi$. Then $F_L=i*\dd\phi$ and the unit magnetic flux is $\int F_L/(2\pi i)=1$. With $c_1=[iF/(2\pi)]$ this line has degree $-1$. The external eigenline at $c_i$ and the effective framing line are respectively
+\begin{equation}\label{phase:lines}
+  E_i=\bigotimes_{j\ne i}L_{ij}^{\otimes a_j},
+  \qquad P_i=(E_i^*)^{\otimes 2}.
+\end{equation}
+Here and below unit vectors in the lines specify the circle bundles. Indeed, a unit vector $w_i$ in $E_i$ identifies the core eigenline with its tensor product with $E_i$. Under this identification the upper off-diagonal entry of a field acquires the factor $w_i^2$. By pullback, a framing rotation $T_\theta$ multiplies that entry at the matching frame by $e^{-i\theta}$. Thus replacing $w_i$ by $e^{is}w_i$ has the effect of rotating the core by $-2s$. With the balanced convention $(y,z)\sim(T_\theta y,e^{-i\theta}z)$, the corresponding circle coordinate is $z=w_i^{-2}$. Changing $w_i$ to $-w_i$ is absorbed by the bundle isomorphism which is the identity outside and the central $-1$ on the core. This accounts for the factor two in the Gibbons--Manton curvature of \cite[\S\,4.3]{FKS}. In the notation $\dd\alpha_i=2\pi i\,2\sum_{j\ne i}a_j\pi_{ij}^*\omega$ for the connection of $P_i$, $\pi_{ij}$ is the direction map and our curvature convention takes $\int_{S^2}\omega=-1$.
+
+The unit pair line $(L^*)^{\otimes 2}$ can be realized as the complex tangent line of the oriented sphere. Reversing the direction conjugates the complex structure on the same real plane. The metric identifies the conjugate with the dual, and reversal twice is the identity. Equivalently the alternating pairing of opposite Hopf lines is squared. Thus
+\begin{equation}\label{phase:pairing}
+  \bigotimes_i P_i^{\otimes a_i}\cong\underline{\C}
+\end{equation}
+by pairing the two directions of each unordered pair with equal multiplicity $a_i a_j$. The trivialization is parallel for the induced Dirac connections and is invariant under relabelling. In particular the weighted sum of connection terms cancels in compatible gauges. On a flag the pair is used where its labels first separate, and $\sum_{i\in A,j\in B}a_i a_j=(\sum_{i\in A}a_i)(\sum_{j\in B}a_j)$. This gives the same pairing after any sequence of groupings.
+
+\subsection{The induced finite cover}
+
+\begin{lemma}[Framing periods]\label{phase:lift}
+On an ordered reduced fibre $(\prod_j M_{a_j})/S^1_{\diag}$ the restriction of the actual cover is
+\begin{equation}\label{phase:finite}
+  \begin{aligned}
+    G_\lambda&=\left\{z\in(S^1)^n:\prod_j z_j^{a_j}=1\right\},\\
+    F_\lambda&=\left(\prod_j X_{a_j}\times G_\lambda\right)
+        \bigg/\prod_j\mu_{a_j},\\
+    \xi\cdot(x_j,z_j)_j&=(\alpha_{\xi_j}^{-1}x_j,\xi_j z_j)_j .
+  \end{aligned}
+\end{equation}
+The positive deck transformation multiplies every $z_j$ by $\zeta_k$. In local angular frames the changes of coordinates include the phase bundle in \eqref{phase:lines}. Over the open unordered angular stratum the finite cover is obtained by the same balanced construction with the relabelling action.
+\end{lemma}
+
+\begin{proof}
+Let $\gamma_k=[\dd\arg\tau_k/(2\pi)]\in H^1(M_k;\Z)$. We evaluate it on fibres inside the open charts, choosing a section of the radial interval. The interval is contractible and motion outwards through it does not change a period. On an ordered all-unit fibre, let $b_i$ be its value on the $i$th circle. The ordered configuration base is connected, and circle translations act trivially on first homology. Hence each value is constant along the base including along paths approaching a finer or coarser regime as long as the entries remain distinct. Permutations identify all $b_i$ since the class comes from the unordered face. The diagonal circle has period $k$ by \eqref{cover:phase-character} and the framing action on the collar. It follows that $b_i=1$.
+
+In a chart of type $\lambda$, move the full framing circle of child $j$ along a path of internal configurations until every nonsingleton child is in its all-unit chart. The child spaces are connected, and the outer radius can be increased along the path so that the configurations also lie in the fine chart. Equivalently take an inner angular box with all units distinct and a small positive ratio of inner to outer radii, then let both radii grow. The flag identifications take that circle to the diagonal in the $a_j$ corresponding unit circles. Its period is $a_j$. Within $M_{a_j}$ the same circle is $a_j$ times the positive generator by \eqref{cover:resultant}. Since the periods are integral this proves
+\begin{equation}\label{phase:sum}
+  \gamma_k|_{\prod_j M_{a_j}}=\sum_j\pr_j^*\gamma_{a_j}.
+\end{equation}
+The argument also covers an unchanged unit child, or the all-unit face itself. The flags are taken before the finite quotient, so no ordering of equal children along a closed path is needed.
+
+Here is the relation of \eqref{phase:sum} to the deck action. A loop in a reduced fibre lifts to a closed loop in its framed fibre after appending a path in the diagonal circle. If the resultant windings of the closed lift are $n_j$, the monodromy of the strong cover is
+\begin{equation}\label{phase:holonomy}
+  \alpha_{\zeta_k^{-\sum_j n_j}} .
+\end{equation}
+Indeed choose the radial section equivariantly, using the invariant heights. A real argument $\beta$ of the total phase along it changes by $2\pi\sum_j n_j$. Multiplication by $\exp(-i\beta/k)$ places the lift in the level of phase one. A different closing arc changes the sum by a multiple of $k$. This explains the inverse in \eqref{phase:holonomy} with the positive deck convention of \eqref{cover:balanced}.
+
+In each framed fibre the product $\prod_j\tau_{a_j}$ has weight $k$ for the diagonal circle. Using \eqref{phase:pairing} and the angular bundle identification in Definition~\ref{framework:hyp}, it defines a phase over the entire open angular stratum, including the quotient by equal-child permutations. Its degree-one class agrees with $\gamma_k$ by \eqref{phase:sum} on the fibres. The radial intervals retract onto a continuous section over the stratum (one may choose a continuous positive collar width below all local bounds by a partition of unity). Thus the difference factors through the fundamental group of the angular base, by the homotopy sequence of the fibration. This group is finite. Indeed the ordered sphere with collision subspaces removed is simply connected by general position in codimension three, and the permutations act freely there. Thus the difference has zero integral periods everywhere. The level of this product phase has exactly the monodromy just computed, also on loops exchanging equal children. Its expression by \eqref{cover:balanced} is \eqref{phase:finite}. The monodromy is surjective by \eqref{phase:sum}, so on a connected chart the identification is unique up to a constant deck transformation.
+\end{proof}
+
+\subsection{Selection of the character}
+
+Write $k=qd$, $p=rd$ with $\gcd(q,r)=1$, including $(q,r)=(1,0)$. We call a splitting \emph{resonant} if $q$ divides every $a_j$. For an ordered product $Z_{\mathbf m}=\prod_{i=1}^{\ell} X_{qm_i}$ use character $rm_i$ in the $i$th factor, and split any collection of factors. Each unchanged factor counts as one child. A refinement is resonant when the condition holds in each factor. If the total number of children is $\ell+e$, write $\mathbf m'$ for their charges divided by $q$ in the resonant case.
+
+\begin{lemma}[Phase reduction]\label{phase:selection}
+On a nonresonant angular chart the selected ordinary complex and the selected weighted maximal graph complex contract along relative phases. This holds on the fibre and on its local cone, for every real weight. At a resonant point, the selected cohomology of the fibre $F$ is that of
+\begin{equation}\label{phase:product}
+  P_{\mathbf m',e}=Z_{\mathbf m'}\times\T^e
+\end{equation}
+with the indicated child characters. This holds both for ordinary cohomology and for $\WH^*(F,u)$ with the common conformal factor $w$ on the whole product. The identifications commute with the map to ordinary cohomology.
+\end{lemma}
+
+\begin{proof}
+For one parent set $g=\gcd_j a_j$. The primitive integer vector $(a_j/g)_j$ extends to a basis of $\Z^n$, so the map
+\[
+  s:G_\lambda\longrightarrow\mu_g,\qquad
+  s(z)=\prod_j z_j^{a_j/g}
+\]
+labels the components and has kernel a torus of dimension $n-1$. The diagonal $\zeta_k$ multiplies $s$ by $\exp(2\pi i/g)$. Choose integers $l_j$ with $\sum_j a_jl_j=g$. The path
+\[
+  z_j(t)=\exp\bigl(2\pi it(g/k-l_j)\bigr),\qquad 0\le t\le1,
+\]
+lies in $G_\lambda^0$ and ends at the diagonal $\zeta_k^g$. Its translation action $\rho_t$ on \eqref{phase:finite} commutes with the finite identifications and with the deck action. With $V$ its generator, Cartan's formula gives
+\begin{equation}\label{phase:cartan}
+  K=\int_0^1\rho_t^*\iota_V\,\dd t,\qquad
+  \dd K+K\dd=\alpha_{\zeta_k^g}^*-\id .
+\end{equation}
+The scalar on the selected subcomplex is $\zeta_k^{pg}-1$, nonzero exactly when $q\nmid g$. In a product one such parent suffices. When ordering is only local, choose the path on the ordered chart and average its operator over the finite relabelling group. The endpoint is the same for all its conjugates.
+
+To see boundedness use \eqref{cover:balanced} on fibre interiors and the uniform comparisons of Section~\ref{sec:framework}. The unscaled fibre metric is uniformly equivalent, on the finite presentation, to the lower product metric plus a flat torus metric. Indeed the diagonal quotient uses the infimum over the diagonal vector, whose orthogonal complement in the circle variables is $\sum_j a_j\dd\theta_j=0$ by \eqref{cover:flat-norm}. We may take the lower inverse radius $w$ independent of the relative phases, replacing it by a comparable function. In the local cone $0<v<\delta w$ the same torus acts at fixed $v$ and fixed base point. Thus pullbacks are uniformly bounded in every weighted degree. The vector $V$ has bounded length before scaling, and length $O(w)$ on the conformally rescaled fibre or $O(v)$ on the cone. Consequently $K$ is bounded between the corresponding weighted $L^2$ spaces. Formula \eqref{phase:cartan} holds for distributions by testing in interior coordinate patches, or by local smoothing on compact subsets swept out by the paths. Its right side and $K\dd$ are bounded in the graph norm as maps to weighted $L^2$. Hence $K$ preserves the maximal domain. Division by the nonzero scalar proves contraction without passing to a closure of the exact forms.
+
+In the resonant case, averaging over $G_\lambda^0$ is chain homotopic to the identity. To obtain the homotopy, write the torus as a quotient of its Lie algebra by a lattice and integrate the straight-path version of \eqref{phase:cartan} over a bounded fundamental parallelepiped with normalized measure. All bounds above are uniform for these paths. This also works on the product in \eqref{phase:product}. It remains to identify the invariant complexes.
+
+In the left-invariant exterior frame of the torus the coefficients are constant on each component. The deck condition forces their dependence on the component to be the factor $s^{pg/k}$. This exponent is integral, since $q\mid g$. For $\xi_j=\exp(2\pi i b_j/a_j)$ the change $z_j\mapsto\xi_jz_j$ multiplies that factor by $\exp(2\pi i p\sum_j b_j/k)$. The action on $x_j$ in \eqref{phase:finite} is inverse. Thus invariance under the full finite group is equivalent to the individual pullback characters
+\begin{equation}\label{phase:child}
+  p_j=\frac{p a_j}{k}=r\,\frac{a_j}{q}\pmod{a_j}.
+\end{equation}
+Restriction to the identity component and extension by $s^{pg/k}$ are bounded inverse chain maps on these invariant complexes. Taking the product over the parents proves the assertion. All operations apply to ordinary forms or currents as well, giving the comparison statement.
+\end{proof}
+
+\subsection{Restriction to a finer angular stratum}
+
+Put $D=\sum_i m_i$, $t=D-\ell$ and $I=2(q-1)D$. By Lemma~\ref{cover:ordinary} and Künneth, the selected ordinary and compactly supported groups of $Z_{\mathbf m}$ are each one-dimensional, in degrees $I$ and $I+4t$ respectively. In what follows all groups and direct images for this product are taken in the selected summand. For an interior inclusion $j$ into the space with the boundary fibres collapsed and the boundary inclusion $i$, write
+\[
+  \mathscr R=i^{-1}Rj_*\C .
+\]
+Equivalently one first pushes forward by the finite cover and takes the character projector over the reduced space. The hypercohomology of $\mathscr R$ is ordinary cohomology of the end. Locally a contractible angular patch and the interval $0<v<\delta w(z)$ retract in the interior onto a copy of the fibre, using $v=\delta w(z)/2$. The ordinary stalks are therefore the fibre groups of Lemma~\ref{phase:selection}.
+
+When $t>0$ put
+\begin{equation}\label{phase:sphere}
+  \begin{aligned}
+    V_m&=\{z\in\C^m:\ \textstyle\sum_j z_j=0\},\quad
+    W=\bigoplus_i V_{m_i},\quad H=\prod_i S_{m_i},\\
+    S&=S(\R^3\otimes W_{\R}),\qquad \pi:S\longrightarrow Y=S/H,\\
+    \cE_b&=(\pi_*\C_S\otimes\Lambda^b W)^H .
+  \end{aligned}
+\end{equation}
+Here $W_{\R}$ is the real form of $W$. The closed union of resonant strata is $Y$. Indeed, in the angular configuration of each parent repeat each of its $m_i$ points $q$ times and normalize the common radius. The unordered image is exactly the configuration with all multiplicities divisible by $q$ within each parent. Division of the multiplicities by $q$ recovers the point of $Y$. This continuous bijection onto its image is a homeomorphism by compactness. Denote by $U\subset Y$ the open stratum with distinct points within each parent. Its ordered preimage is connected, since only subspaces of codimension three have been removed from $S^{3t-1}$. The same holds locally in small balls about a collision after lifting to $S$.
+
+\begin{lemma}[Ordinary restriction]\label{phase:ordinary}
+If $t=0$, the selected ordinary end complex is acyclic and the compact-support map to ordinary cohomology is an isomorphism. If $t>0$, a generator of $H^I(Z_{\mathbf m})$ restricts to a nonzero class in every resonant stalk. With this generator fixed, and extending sheaves by zero from $Y$, one has
+\begin{equation}\label{phase:sheaves}
+  \cH^{I+b}(\mathscr R)\cong\cE_b,\qquad 0\le b\le t,
+\end{equation}
+with all other cohomology sheaves zero.
+\end{lemma}
+
+\begin{proof}
+For $t=0$ every proper refinement splits a parent of charge $q$ and is nonresonant. For $q=1$ the product in this case is a point. The assertion follows from Lemma~\ref{phase:selection} and the exact sequence of the end. For $t>0$ each resonant stratum with $e$ extra children has $t'=t-e$ and the same $I$. By Lemmas~\ref{cover:ordinary} and \ref{phase:selection}, the stalk in degree $I+b$ is a line tensored with $\Lambda^b\C^e$, and all stalks below $I$ vanish. The line is the tensor product of the selected ordinary classes of the children. At a nonresonant point every stalk vanishes.
+
+We first prove the assertion about the line by induction on $t$. The end sequence gives an isomorphism $H^I(Z_{\mathbf m})\to\HH^I(\mathscr R)$ because $H_c^I$ and $H_c^{I+1}$ vanish. Since $I$ is the lowest possible stalk degree, the edge map gives a second isomorphism
+\begin{equation}\label{phase:edge}
+  H^I(Z_{\mathbf m})\xrightarrow{\ \sim\ }\HH^I(\mathscr R)
+       \xrightarrow{\ \sim\ }H^0(Y,\cH^I(\mathscr R)).
+\end{equation}
+We must check that a nonzero section in \eqref{phase:edge} cannot be supported entirely on collisions.
+
+Fix a point $y$ of a coarser resonant stratum. Choose a branch towards $U$ by resolving the coincident groups at a second scale, with distinct points in each group and positive relative sizes for the groups that split. On the ordered angular patch, trivialize the outer circle bundles. Pull back its fibre to the finite presentation $Z_{\mathbf m'}\times\T^e$ obtained by choosing the identity phase components in \eqref{phase:finite}. This presentation covers the fibre because the finite changes in \eqref{phase:finite} act transitively on the components. In degree $I$ the pullback of a generator is a nonzero ordinary class of $Z_{\mathbf m'}$ times the constant torus class, by the proof of Lemma~\ref{phase:selection}.
+
+In this presentation restriction towards the chosen branch restricts the $Z_{\mathbf m'}$ class to its finest resonant angular fibre. To see this, take the two-level flag chart. The first projection forgets the inner directions and the second reads off the relative configurations in the children. In the product of the children the latter is precisely the angular chart of $Z_{\mathbf m'}$. One can take a section of the two open radial intervals and fix the outer phase coordinates when testing the class pulled back from $Z_{\mathbf m'}$. Shrinking the intervals or varying their sections gives homotopic maps. The balanced identifications only translate phase coordinates and identify the finite sheets. Thus restriction followed by pullback to this test fibre is the lower product restriction, up to a deck scalar. This argument uses the interior of the flag chart, so it requires no boundary values of $\tau_{a_j}$.
+
+Since $0<t'=t-e<t$ at a collision in $Y$, the induction hypothesis makes the test class nonzero. Thus restriction from every such line to a nearby point of $U$ is injective. If there are no collisions the step is vacuous. A nonzero global section must now be nonzero somewhere on $U$. There it is locally constant and $U$ is connected, so it is nowhere zero on $U$. A zero germ at any remaining point would give a neighborhood of zeros meeting $U$, which is impossible. This proves the induction and trivializes the line on all resonant strata. In particular the actual permutation action on the primitive product line has no additional character. This agrees with the even degrees $2q-2$ of the primitive factors and the symmetric pairing in \eqref{phase:pairing}.
+
+It remains to determine all higher attachments. On each fibre, cup product with the chosen degree-$I$ class identifies the exterior algebra of the relative phase covectors with the selected stalks. This follows on the finite presentation by Künneth and descends by transfer. Write $\eta_A$ for the normalized angular covector of a child of charge $a_A$, given on its framed space by $\dd\arg\tau_{a_A}/(2\pi a_A)$. Only combinations annihilating the parent diagonal are used on the quotient. If $A$ splits into children $j$, formula \eqref{phase:sum} at that lower charge gives the restriction
+\begin{equation}\label{phase:mean}
+   \eta_A\longmapsto\sum_{j\subset A}\frac{a_j}{a_A}\eta_j .
+\end{equation}
+These maps compose by cancellation of the intermediate charges. On $U$ the covectors are $W$, using the permutation-invariant inner product to identify the standard representations with their duals. At $y$ the stabilizer $H_y$ of an ordered lift is the product of symmetric groups on coincident sets within the parents. The image in $W$ in \eqref{phase:mean} is exactly the subspace of block-constant covectors $W^{H_y}$. Moreover
+\[
+  (\Lambda^b W)^{H_y}=\Lambda^b(W^{H_y}).
+\]
+Indeed the complementary summands of $W$ are the reduced permutation representations inside the blocks. In a full permutation representation the only invariant exterior powers with nonzero invariants are degrees zero and one, since a transposition negates the coefficient of any wedge containing both its entries. Removing the constant line leaves invariants only in degree zero. Taking the product over blocks proves the equality.
+
+For $j_U:U\hookrightarrow Y$, the stalk of $(j_U)_*j_U^{-1}\cH^{I+b}(\mathscr R)$ at $y$ is $(\Lambda^bW)^{H_y}$ by connectedness of the ordered local complement. This direct image is precisely $\cE_b$, as seen on the same balls. The adjunction map from $\cH^{I+b}(\mathscr R)$ to the direct image is an isomorphism on every stalk by \eqref{phase:mean} and the nonvanishing of the line. This proves \eqref{phase:sheaves} without a splitting assertion for $\mathscr R$ in the derived category.
+\end{proof}
+
+\begin{lemma}[Angular cohomology]\label{phase:angular}
+For $t>0$ one has
+\begin{equation}\label{phase:angular-groups}
+  H^a(Y,\cE_b)\cong
+  \begin{cases}
+    \C & (a,b)=(0,0),\ (3t-1,t),\\
+    0 & \text{otherwise}.
+  \end{cases}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Finite proper pushforward and exactness of averaging identify the left side with $(H^a(S)\otimes\Lambda^bW)^H$. In degree zero the preceding invariant calculation leaves only $b=0$. In degree $3t-1$ the sphere has orientation character $(\det W)^3=\det W$. Exterior duality then leaves only $b=t$.
+\end{proof}

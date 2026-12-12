@@ -1,0 +1,95 @@
+\section{The strong cover and its ordinary cohomology}\label{sec:cover}
+
+\subsection{The effective circle}
+
+Use the conventions of \cite[\S\S\,1 and 4.1]{FKS}. The space $N_k$ consists of smooth finite-energy $\SU(2)$ monopoles on $\R^3$ of charge $k>0$, with fixed framing at infinity, modulo gauge transformations equal to the identity there. The equation is $F_A=*\dd_A\Phi$. Write $M_k=N_k/\R^3$, $B_k=M_k/S^1$ and $X_k\to B_k$ for the universal cover. All forms have complex coefficients. We use the complete quotient metric lifted to $X_k$, denoted by $g_k$. The standard moduli space facts used here are the smooth complete hyperkähler structure on $N_k$, the identification of the translation quotient with the zero level of the framing moment map, and the rational map description below \cite{AH,Don,FKS}. In particular $\dim_{\R}X_k=4k-4$.
+
+Let $m>0$ be the asymptotic Higgs norm, using $\langle U,V\rangle=-\tfrac{1}{2}\operatorname{tr}(UV)$ on $\mathfrak{su}(2)$. Gauge transformations act by pullback. The rotation $T_\theta$ of the framing is represented by $\exp(\theta\Phi/(2m))$. At $\theta=2\pi$ its value at infinity is $-1$. Multiplication by the central constant $-1$ makes this a based gauge transformation with the same action. Thus $\theta$ parametrizes the effective circle, of period $2\pi$. In the rational map convention below $T_\theta$ acts by multiplication of the numerator by $e^{i\theta}$.
+
+The generator $T$ and the infinitesimal translation through $b\in\R^3$ have horizontal representatives
+\begin{equation}\label{cover:flat-modes}
+  T=\left(\frac{\dd_A\Phi}{2m},0\right),
+  \qquad U_b=(-\iota_b F_A,-\nabla_{A,b}\Phi).
+\end{equation}
+Indeed the first is the gauge derivative and the second is the covariant derivative of translation of the centre. The Coulomb condition follows from the Bianchi identity and the Bogomolny equation for the first field, and from the Yang--Mills--Higgs equation for the second. Substitution of $F_A=*\dd_A\Phi$ gives pointwise orthogonality. Integration of $\dd\langle\Phi,F_A\rangle$ gives $\|\dd_A\Phi\|_2^2=2\pi mk$, using the asymptotic Higgs norm $m-k/(2|x|)+O(|x|^{-2})$. Consequently
+\begin{equation}\label{cover:flat-norm}
+  |U_b|^2=2\pi mk|b|^2,\qquad |T|^2=\frac{\pi k}{2m}.
+\end{equation}
+The factor $1/(2m)$ in \eqref{cover:flat-modes} matters when converting the norm of the mode $(\dd_A\Phi,0)$ into an angular coefficient. Each field is Killing of constant length on a Ricci-flat manifold. The pointwise Bochner identity implies that each is parallel. Rescaling $(A,\Phi)(x)$ to $m(A,\Phi)(mx)$ takes mass one to mass $m$ and multiplies the moduli metric by $m^{-1}$ under pullback. Henceforth the mass is one unless indicated.
+
+\subsection{Two descriptions of the cover}
+
+Choose a spatial direction. In Donaldson's description, $N_k$ is the space $\operatorname{Rat}_k$ of coprime pairs $(P,Q)$ with $Q$ monic of degree $k$ and $\deg P<k$. Write
+\begin{equation}\label{cover:resultant}
+  R(P,Q)=\prod_{Q(\beta)=0}P(\beta),\qquad
+  R(\lambda P,Q)=\lambda^kR(P,Q),
+\end{equation}
+with roots counted with multiplicity. The conditions defining $M_k$ are $[z^{k-1}]Q=0$ and $|R|=1$. Imposing $R=1$ gives the simply connected model of $X_k$ \cite[\S\,4.1]{FKS}. Its deck transformation $\alpha_\zeta$ sends $(P,Q)$ to $(\zeta P,Q)$ for $\zeta\in\mu_k$. The subscript $p$ always means the eigenspace of \emph{pullback} with eigenvalue $\zeta^p$ for every $\zeta$. Homogeneity gives local trivializations of $R:M_k\to S^1$ by taking local $k$th roots. Thus $R_*$ identifies $\pi_1(M_k)$ with $\Z$, and the positive framing orbit represents $k$.
+
+\begin{lemma}[Geometric total phase]\label{cover:phase}
+On $M_k$ the form $\vartheta_k=g(T,\cdot)/|T|^2$ is parallel. There is a map $\tau_k:M_k\to S^1$, unique up to a constant phase, with
+\begin{equation}\label{cover:phase-character}
+  \tau_k^{-1}\dd\tau_k=ik\vartheta_k,\qquad
+  \tau_k(T_\theta y)=e^{ik\theta}\tau_k(y).
+\end{equation}
+Its level $\tau_k=1$ realizes $X_k$ isometrically over $B_k$, with $\alpha_{e^{i\theta}}=T_\theta$ for $e^{ik\theta}=1$. The map $(x,e^{i\theta})\mapsto T_\theta x$ gives
+\begin{equation}\label{cover:balanced}
+  M_k\cong (X_k\times S^1)/\mu_k,\qquad
+  \xi\cdot(x,z)=(\alpha_{\xi}^{-1}x,\xi z).
+\end{equation}
+The metric before the finite quotient is $g_k+|T|^2\dd\theta^2$.
+\end{lemma}
+
+\begin{proof}
+Parallelness descends through the translation factor by orthogonality. The integral of $\vartheta_k$ on the positive framing orbit is $2\pi$, so $k\vartheta_k$ has periods $2\pi\Z$. Exponentiation of its integral times $i$ defines $\tau_k$. Its ratio to $R$ descends to $B_k$. Since $\pi_1(B_k)=\mu_k$ is finite, this ratio has a real argument on $B_k$. Rotating by minus that argument divided by $k$ takes the resultant-one fibre to the geometric fibre and commutes with the deck action. The latter fibre is orthogonal to $T$, so its projection to $B_k$ is locally isometric. The quotient relation in \eqref{cover:balanced} and the product metric follow from the circle action and orthogonality.
+\end{proof}
+
+\subsection{The ordinary character calculation}
+
+\begin{lemma}[Segal--Selby {\cite{SS}}]\label{cover:ordinary}
+For $0\le p<k$ put $d=\gcd(k,p)$, with $\gcd(k,0)=k$. Then
+\begin{equation}\label{cover:degrees}
+  H^j(X_k)_p=
+  \begin{cases}
+    \C & j=2k-2d,\\
+    0 & \text{otherwise},
+  \end{cases}
+  \qquad
+  H_c^j(X_k)_p=
+  \begin{cases}
+    \C & j=2k+2d-4,\\
+    0 & \text{otherwise}.
+  \end{cases}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We give the calculation to specify the action and the support convention. First consider the complement $\Delta$ of $\operatorname{Rat}_k$ in the affine space $\C^{2k}$ of pairs. Let $\pi_a:E_a\to\Delta$ adjoin an ordered list of $a$ common roots, allowing repetitions. These maps are finite and proper since $Q$ is monic. Put $\mathscr A_a=(\pi_{a*}\C)_{\sgn}$ for the alternating summand under $S_a$. Alternating omission of a root gives a resolution
+\[
+  0\longrightarrow\C_\Delta\longrightarrow\mathscr A_1
+  \longrightarrow\cdots\longrightarrow\mathscr A_k\longrightarrow0.
+\]
+Indeed each stalk is the augmented cochain complex of the simplex on the nonempty set of distinct common roots. Finite proper pushforward has no higher terms, so $H_c^*(\Delta,\mathscr A_a)=H_c^*(E_a)_{\sgn}$.
+
+For $a\ge2$ the locus with a repeated entry has no sign summand in compactly supported cohomology. Filter by the number of distinct entries. Each equality pattern in a layer has a stabilizer containing a transposition that fixes the whole piece pointwise. A sign vector therefore projects to zero on every piece. The same argument for the diagonals in $\C^a$, together with the trivial orientation character of $\C^a$, shows that the ordered configuration space of $a$ distinct complex numbers has no sign summand either. The distinct-entry locus of $E_a$ is equivariantly the product of this configuration space with $\C^{2(k-a)}$, by division of both polynomials by $\prod_{i=1}^a(z-z_i)$. This proves the vanishing for $E_a$. Only $E_1\cong\C^{2k-1}$ remains in the resolution. Hence $H_c^*(\Delta)$ is one-dimensional in degree $4k-2$ alone. Excision and duality give $H^*(\operatorname{Rat}_k)$ of rank one in degrees zero and one and zero elsewhere. By translation of the variable and scaling the numerator,
+\[
+  \operatorname{Rat}_k\cong\C\times (X_k\times\C^*)/\mu_k .
+\]
+The finite action is as in \eqref{cover:balanced} and is trivial on the cohomology of $\C^*$. Transfer and the Künneth formula give $H^*(X_k)_0=\C$ in degree zero alone.
+
+For $p\ne0$ put $q=k/d$. Stratify the centred monic denominators by root multiplicities $b_1,\ldots,b_s$. After ordering the distinct roots, evaluation of $P$ and its successive derivatives at them trivializes the fibre of the projection from the resultant-one model as
+\[
+  \C^{k-s}\times
+  \left\{(u_i)\in(\C^*)^s:\prod_{i=1}^s u_i^{b_i}=1\right\}.
+\]
+The second factor has component group $\mu_g$, $g=\gcd_i b_i$, labelled by $\prod_i u_i^{b_i/g}$. For $\zeta_k=e^{2\pi i/k}$ the transformation $\alpha_{\zeta_k}^g$ acts by a translation in the identity component and by scalar multiplication on the affine factor. This action is properly isotopic to the identity. Thus the $p$ summand vanishes unless $k\mid pg$, equivalently $q\mid b_i$ for every $i$. Finite transfer removes the ordering of the roots. Filtering by strata and using compactly supported excision gives
+\[
+  H_c^*(X_k)_p\cong H_c^*(Y_q)_p,\qquad
+  Y_q=\{(P,Q)\in X_k:Q=B^q\}.
+\]
+Here $B$ is monic, centred and of degree $d$. Its coefficients are recovered successively from the first $d$ lower coefficients of $Q$ by triangular equations, so this is a closed locus. Write $P=AB+C$ with $\deg C<d$. Then $R(P,Q)=R(C,B)^q$, and the components labelled by $R(C,B)\in\mu_q$ are transitively permuted by $\mu_k$. The piece with label one is $X_d\times\C^{k-d}$, with stabilizer $\mu_d$ acting on both $C$ and $A$ by multiplication. A $p$ eigenvector is determined by its restriction to this piece, where its character is trivial since $d\mid p$. Conversely every invariant class there extends uniquely with character $p$ by translation. The invariant calculation and duality give the sole compactly supported degree
+\[
+  4d-4+2(k-d)=2k+2d-4 .
+\]
+The group is one-dimensional. The duality pairing for the oriented $X_k$ pairs character $p$ with $-p$. Their greatest common divisors with $k$ agree, which gives the ordinary degree in \eqref{cover:degrees}.
+\end{proof}
