@@ -41,18 +41,17 @@
 
 * 原始路径提交 `551a6a3a24c663a2a409b1875fcdded507e5e861` 与 `dc33a511ad0fb8279bde089218736a2b6b95d9b8` 分别保存分析和几何论证。完整的 41 份 TeX 源文件在 `e482805db080b94bb8af0910875980faf302a66e`。四份 PDF 的散列在 [SHA256SUMS](../output/pdf/SHA256SUMS)。
 * 在本目录的上级即稿件根使用 `uv run --no-project python -B check.py --poppler`、`uv run --no-project python -B example.py`。本机既有编译日志可用 `--aux tex/.aux` 选项检查。独立包按[重现入口](../README.md)处理。打包脚本为 [package.py](package.py)，运行 `uv run --no-project python -B review/package.py` 可从明确的文件清单重建匿名包。脚本只从样式前言选取标准 `amsthm` 分支，正文、公式、排版源文件和 PDF 不经再加工。工作日志、临时材料、本页和打包脚本均不进包。
-* 本机四份文档分别使用同一把共享锁。下面在稿件根执行，单次只编译一份，绝不把整批再包进锁。全局配置读 TeX 文件首行并切换到 `tex/`，产物位于 `tex/.aux/`。
+* 下面在稿件根执行，单次只编译一份。全局配置读 TeX 文件首行并切换到 `tex/`，产物位于 `tex/.aux/`。
 
 ```sh
-root="$(cd ../../../.. && pwd)"
 export SOURCE_DATE_EPOCH=1797033600 TZ=UTC
 for doc in paper-en paper-zh significance-en significance-zh
 do
-    /usr/bin/lockf -k "$root/research-task/.state/lock/tex.lock" /usr/bin/nice -n 12 latexmk -interaction=nonstopmode -halt-on-error -file-line-error "tex/$doc.tex" || exit 1
+    /usr/bin/nice -n 12 latexmk -interaction=nonstopmode -halt-on-error -file-line-error "tex/$doc.tex" || exit 1
 done
 ```
 
-* 若在本机独立复现，先从稿件根算出上式 `root`，再为解包目录的 `sh build.sh` 设置 `TEX_BUILD_LOCK="$root/research-task/.state/lock/tex.lock"`。不要另加外层锁。脚本逐次调用同一前缀，禁用用户配置及本地定理样式。
+* 若在本机独立复现，在解包目录运行 `sh build.sh`，脚本禁用用户配置及本地定理样式。
 * 实测两套构建的英文论文 49 页、中文论文 43 页，两份说明各 2 页。四份终轮日志均无溢出、缺字、未定义引用或排版警告。正式稿与独立版的 `pdftotext -raw` 输出去除空白后逐字符相同。PDF 二进制散列可能不同，发行散列只标识包中原件。未逐页目检。
 * 比对每种语言的 16 个分章文件，逐行匹配 1,666 个行内数学片段与引用，逐式匹配 148 个展示公式，核对 136 个编号及 16 个引文键。两篇论文各有 24 个外部目标，两份说明各有 4 个。有限检查含 2,568 个相位情形、542 组置换特征多项式和 20,046 个权移与次数条件。
 
