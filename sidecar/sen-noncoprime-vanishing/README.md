@@ -34,7 +34,7 @@ python3 check.py --aux tex/.aux/portable --poppler
 python3 example.py
 ```
 
-* [build.sh](build.sh) builds the four documents in succession under `tex/.aux/portable/`. To build a single paper use `sh build.sh paper-en` or `sh build.sh paper-zh`. It leaves the supplied PDFs untouched and ignores user latexmk configuration. A shared system with BSD `lockf` can set `TEX_BUILD_LOCK` to a lock file for one low-priority invocation per document.
+* [build.sh](build.sh) builds the four documents in succession under `tex/.aux/portable/`. To build a single paper use `sh build.sh paper-en` or `sh build.sh paper-zh`. It leaves the supplied PDFs untouched and ignores user latexmk configuration.
 * [check.py](check.py) checks the [four supplied PDF digests](output/pdf/SHA256SUMS), parallel formulae and references. With `--aux` it also checks all four final logs and compares the numbered labels across the papers. To check only the sources and supplied digests, use `python3 check.py`. In the extracted archive, `shasum -a 256 -c SHA256SUMS` checks its full inventory.
 * [example.py](example.py) tests the character rule, exterior powers by cycle types and the degree inequalities on finite ranges by exact arithmetic. These checks do not verify the analytic or geometric proofs.
 
