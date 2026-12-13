@@ -13,7 +13,7 @@
 * [原研究单元](../../../research/sen-noncoprime-vanishing/output/proof.md)取自 `d6ffd4d11c4bbac21f0e1182c7100bad4d9f99d0`。研究单元树为 `ac0ea5fcc720a73cd0522d8d5f30817279b70fc2`，主稿路径提交后仍相同。原件标记日期为 2026-11-15。与 [Atlas 固定版](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/18-sen-noncoprime-vanishing.md) 的题面差异仅涉及相对链接的地址前缀。外部版本、检索时间和可核对的散列见 [PRIOR](../PRIOR.md)。
 * [控制面](../../../../../research-task/problem/sen-vanishing-18/status.toml) 在读取时的仓提交为 `04c8d54a0360cb69a1a367f75580c1c4d5343076`。已提交版本指向原稿。另有工作树修订指向本次几何和零权计算，其文件 SHA-256 为 `d29e0c684b9da98d18ad31e3a45dc7e96540509d649e3f75fcca5afc0e389e49`。两者的 `Proof` 解释为本地研究判断。工作树修订由其他工作维护，不在本次提交内。
 * [Comparator 原题](../../../../../research-atlas-comparator/problem/0018-sen-noncoprime-vanishing/statement.md) 与[状态](../../../../../research-atlas-comparator/problem/0018-sen-noncoprime-vanishing/status.toml) 在 `e9f369ec3c7d63978e6af2a16a0481c44c794d27` 和 `7ef5dba19eafb45ca622c236980032d7e76ab6a7` 下的原题目录树均为 `9e65a792276f0568310c3f6063bee44d88e4d280`。登记为 `Blocked`。题面描述的复核通过只评价缺失对象的说明。未建立实际解空间、诱导度量和覆叠作用的原题 Lean 表述。
-* 已对读[基础筛查](../../../../../research-discussion/zoo/lean/screen/foundation.md)及[受阻题复核](../../../../../research-discussion/zoo/lean/review/solved-blocked.md)。读取时文件 SHA-256 分别为 `24d0f9db169005645e78a07eec2cde3f7695b3dcfab7c4ed291f39093f1e3bee`、`6e0e6876aab8bc8720cfd7668cdd28becd12d2482756be813d78c1b925162350`。复用建议落实在式 (7.2) 的弱原像检验。新版不再把正权衰减列为前置结论。
+* 已对读[基础筛查](../../../../../research-task/task/research-swarm/lean/screen/foundation.md)及[受阻题复核](../../../../../research-task/task/research-swarm/lean/review/solved-blocked.md)。读取时文件 SHA-256 分别为 `24d0f9db169005645e78a07eec2cde3f7695b3dcfab7c4ed291f39093f1e3bee`、`6e0e6876aab8bc8720cfd7668cdd28becd12d2482756be813d78c1b925162350`。复用建议落实在式 (7.2) 的弱原像检验。新版不再把正权衰减列为前置结论。
 
 ## 从原稿到正文
 
@@ -48,11 +48,11 @@ root="$(cd ../../../.. && pwd)"
 export SOURCE_DATE_EPOCH=1797033600 TZ=UTC
 for doc in paper-en paper-zh significance-en significance-zh
 do
-    /usr/bin/lockf -k "$root/research-discussion/zoo/resource/tex.lock" /usr/bin/nice -n 12 latexmk -interaction=nonstopmode -halt-on-error -file-line-error "tex/$doc.tex" || exit 1
+    /usr/bin/lockf -k "$root/research-task/.state/lock/tex.lock" /usr/bin/nice -n 12 latexmk -interaction=nonstopmode -halt-on-error -file-line-error "tex/$doc.tex" || exit 1
 done
 ```
 
-* 若在本机独立复现，先从稿件根算出上式 `root`，再为解包目录的 `sh build.sh` 设置 `TEX_BUILD_LOCK="$root/research-discussion/zoo/resource/tex.lock"`。不要另加外层锁。脚本逐次调用同一前缀，禁用用户配置及本地定理样式。
+* 若在本机独立复现，先从稿件根算出上式 `root`，再为解包目录的 `sh build.sh` 设置 `TEX_BUILD_LOCK="$root/research-task/.state/lock/tex.lock"`。不要另加外层锁。脚本逐次调用同一前缀，禁用用户配置及本地定理样式。
 * 实测两套构建的英文论文 49 页、中文论文 43 页，两份说明各 2 页。四份终轮日志均无溢出、缺字、未定义引用或排版警告。正式稿与独立版的 `pdftotext -raw` 输出去除空白后逐字符相同。PDF 二进制散列可能不同，发行散列只标识包中原件。未逐页目检。
 * 比对每种语言的 16 个分章文件，逐行匹配 1,666 个行内数学片段与引用，逐式匹配 148 个展示公式，核对 136 个编号及 16 个引文键。两篇论文各有 24 个外部目标，两份说明各有 4 个。有限检查含 2,568 个相位情形、542 组置换特征多项式和 20,046 个权移与次数条件。
 
