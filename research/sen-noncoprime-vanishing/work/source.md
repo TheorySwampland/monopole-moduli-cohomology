@@ -23,12 +23,12 @@ Line numbers refer to the unchanged author sources supplied with this unit. TeX 
 
 | Claim or tool | Source locator |
 | --- | --- |
-| Definition of the strongly centered cover and Sen character sectors | [FKS source](../input/arxiv-1811.00601v2/source/mcasc.tex), lines 338–371 |
+| Definition of the strongly centered cover and Sen character sectors | [FKS source](../input/arxiv-1811.00601v2/README.md), lines 338–371 |
 | Geometric proof deferred to Part II | FKS introduction, lines 323–332 and 604–608 |
 | Controlled cluster cover and bounded phase action | FKS §6, label `sen:cover` |
 | Phase group \(G_\lambda\), its component group, and bounded homotopy | FKS §6, lines 2400–2420 |
 | Compactly supported, harmonic, and ordinary comparison maps | FKS §6; Kottke–Rochon introduction, lines 277–285 |
-| Local QFC cohomology and the exceptional-degree injection requirement | [KR source](../input/arxiv-2103.16655v3/source/QFBL2.tex), labels `sa.1`, `sa.2`, `sa.3`, `wl2.26` |
+| Local QFC cohomology and the exceptional-degree injection requirement | [KR source](../input/arxiv-2103.16655v3/README.md), labels `sa.1`, `sa.2`, `sa.3`, `wl2.26` |
 | Unweighted QFC comparison when fibers have odd dimension | KR, label `l2qfc.1` |
 | Conditional charge-3 result | KR Theorem 6.5, label `mms.30` |
 | Claimed obstruction to an unfiltered charge-4 extension | KR Lemma 6.6, labels `ce.1` and `ce.2`; now subject to the specific weight recalculation below |

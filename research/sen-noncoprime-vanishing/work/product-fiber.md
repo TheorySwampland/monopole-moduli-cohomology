@@ -184,7 +184,7 @@ This calculation also explains the failure of the separated marked-pair represen
 
 ## Local cone calculation and the coefficient attachment
 
-Apply Kottke–Rochon's local weighted cone theorem, source label [wl2.26](../input/arxiv-2103.16655v3/source/QFBL2.tex), to (3).
+Apply Kottke–Rochon's local weighted cone theorem, source label [wl2.26](../input/arxiv-2103.16655v3/README.md), to (3).
 
 At a side face, the cutoff is $j<3\mp\epsilon$. Equation (12) leaves precisely degrees zero and one, of ranks one and two. The exceptional comparison hypothesis is automatic because the relevant source group is zero.
 

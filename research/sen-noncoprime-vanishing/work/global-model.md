@@ -10,7 +10,7 @@ The desired result is weaker than smooth asymptotics of the actual metric. It wo
 
 ## What is already supplied abstractly
 
-FKS does not provide a completed abstract monopole compactification independently of its announced theorem. In [the local source](../input/arxiv-1811.00601v2/source/mcasc.tex), §4.4, label `cpct.conj`, existence of the compactification and its IBF structure are included in the theorem whose proof is deferred. The paragraph at source lines 1993–1998 explicitly reaches only a formal boundary, assuming the lower products have already been compactified.
+FKS does not provide a completed abstract monopole compactification independently of its announced theorem. In [the local source](../input/arxiv-1811.00601v2/README.md), §4.4, label `cpct.conj`, existence of the compactification and its IBF structure are included in the theorem whose proof is deferred. The paragraph at source lines 1993–1998 explicitly reaches only a formal boundary, assuming the lower products have already been compactified.
 
 There are nevertheless three usable constructions.
 

@@ -2,7 +2,7 @@
 
 Status on 2026-11-15: this note isolates the finite-period issue in transferring a cluster phase homotopy to the strongly centered cover. It gives a local transfer lemma once an injective equivariant gluing chart and its differential estimates are available. It does not infer chart coverage or global injectivity from those differential estimates.
 
-The global translation, framing action, moment map, and rational-map description of the deck action are fixed in [FKS §4.1](../input/arxiv-1811.00601v2/source/mcasc.tex), especially the passage identifying the strongly centered space with resultant one. The quantitative input is developed in [gluing-differential.md](gluing-differential.md). The chart reconstruction issue is treated separately in [reconstruction.md](reconstruction.md).
+The global translation, framing action, moment map, and rational-map description of the deck action are fixed in [FKS §4.1](../input/arxiv-1811.00601v2/README.md), especially the passage identifying the strongly centered space with resultant one. The quantitative input is developed in [gluing-differential.md](gluing-differential.md). The chart reconstruction issue is treated separately in [reconstruction.md](reconstruction.md).
 
 ## Geometric phase coordinate
 

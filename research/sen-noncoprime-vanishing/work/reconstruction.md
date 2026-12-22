@@ -31,7 +31,7 @@ The needed weak-field input is
 
 together with uniform local derivative bounds for \((A,\Phi)\) on fixed-radius weak-field balls. All constants depend on \(k,R\), not the position ratios.
 
-The zeroth-order exponential estimate follows from the commutator estimate in [FKS §5](../input/arxiv-1811.00601v2/source/mcasc.tex), label `eq:multipole`, since \(\varphi\) is bounded below there. Its weak-field estimates have label `eq:taubes.c.1.4`. The higher derivative version in (1) is the local elliptic upgrade: put the connection in a uniform weak-field Coulomb gauge on unit balls, differentiate the gauge-fixed Bogomolny system, and apply interior estimates to the off-diagonal equations. Equivalently, uniform higher derivative bounds and the exponentially small zeroth-order off-diagonal term give weaker exponential rates by local interpolation. A smaller positive \(c\) is sufficient throughout this note. This upgrade must be included in a formal proof; it is not an estimate for the global connection difference by itself.
+The zeroth-order exponential estimate follows from the commutator estimate in [FKS §5](../input/arxiv-1811.00601v2/README.md), label `eq:multipole`, since \(\varphi\) is bounded below there. Its weak-field estimates have label `eq:taubes.c.1.4`. The higher derivative version in (1) is the local elliptic upgrade: put the connection in a uniform weak-field Coulomb gauge on unit balls, differentiate the gauge-fixed Bogomolny system, and apply interior estimates to the off-diagonal equations. Equivalently, uniform higher derivative bounds and the exponentially small zeroth-order off-diagonal term give weaker exponential rates by local interpolation. A smaller positive \(c\) is sufficient throughout this note. This upgrade must be included in a formal proof; it is not an estimate for the global connection difference by itself.
 
 The fixed-core compactness input used later is smooth convergence modulo gauge on fixed balls after translating each core, followed by identification of the limiting finite-energy mass-one monopole. This is the standard local monopole compactness underlying FKS's use of Atiyah–Hitchin Proposition 3.8. The tail argument below verifies the mass and individual charge of such a local limit rather than assuming them from the total charge alone.
 
@@ -317,7 +317,7 @@ The most important new estimate here is (14): a ratio-independent global potenti
 
 ## Source locator
 
-* [FKS author source](../input/arxiv-1811.00601v2/source/mcasc.tex), §4.1 for framing, §5 labels `eq:taubes.c.1.4` and `eq:multipole` for weak-field and off-diagonal control, and the individual-charge decomposition.
+* [FKS author source](../input/arxiv-1811.00601v2/README.md), §4.1 for framing, §5 labels `eq:taubes.c.1.4` and `eq:multipole` for weak-field and off-diagonal control, and the individual-charge decomposition.
 * [Kottke–Singer, arXiv:1512.02979v1](https://arxiv.org/abs/1512.02979v1), author source `single.tex`, labels `e12.25.10.15`, `e11.25.10.15`, `e11a.25.10.15`, and `e19.25.10.15`, for eigenline reduction and Dirac tails; `dirac.tex`, Proposition `p1.25.10.15`, for the framed abelian connection and the independent inner-boundary phases. The retained temporary source used in this batch is `/tmp/sen-ks1512/`.
 
 The Helmholtz correction, multi-sphere layer inversion, radial homotopy potential, and their combination into (14)–(17) are derivations in this research note. They are not attributed to a published uniform multiscale reconstruction theorem.

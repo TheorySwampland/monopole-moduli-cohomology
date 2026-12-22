@@ -6,7 +6,7 @@ The proposed general-$d$ coefficient calculation at the end of this note has now
 
 ## Source and status
 
-* [FKS, §4.1 and §6](../input/arxiv-1811.00601v2/source/mcasc.tex) fixes the strongly centered cover through the resultant, the deck action, and the group $G_a$ used below. The exact locations are the resultant description around source lines 1565–1585 and the group and homotopy argument around lines 2410–2420.
+* [FKS, §4.1 and §6](../input/arxiv-1811.00601v2/README.md) fixes the strongly centered cover through the resultant, the deck action, and the group $G_a$ used below. The exact locations are the resultant description around source lines 1565–1585 and the group and homotopy argument around lines 2410–2420.
 * FKS §4.3, equation `e22.7.10.18`, defines the Gibbons–Manton circle bundles; §4.4 describes their permutation lift. These provide the bundle model for the exchange calculation. The full metric compactification remains an announced geometric input.
 * [Hitchin, Theorem 3 and §3.1](https://arxiv.org/pdf/math/9909002) supplies the linear-growth isometry principle and an explicit Taub–NUT harmonic form. The exterior calculations below are direct calculations, rather than a vanishing theorem inferred from that reference.
 

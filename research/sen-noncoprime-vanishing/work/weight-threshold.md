@@ -8,7 +8,7 @@ The issue arose while computing the weighted cohomology of the `(2,2)` fiber. It
 
 ## Definition and volume
 
-The [supplied source](../input/arxiv-2103.16655v3/source/QFBL2.tex), equation `wl2.4` near line 558, defines
+The [supplied source](../input/arxiv-2103.16655v3/README.md), equation `wl2.4` near line 558, defines
 
 \[
 \|\omega\|_{x^aL^2(g)}^2

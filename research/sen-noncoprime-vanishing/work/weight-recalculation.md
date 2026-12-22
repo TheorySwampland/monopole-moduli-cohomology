@@ -8,7 +8,7 @@ The charge-two table below follows from the known fibered-cusp geometry and topo
 
 These corrected tables now serve as the first cases of [weighted-induction.md](weighted-induction.md), which derives a common-conformal-factor product formula with explicit control of the exceptional comparison degrees.
 
-The source formulas are in [QFBL2.tex](../input/arxiv-2103.16655v3/source/QFBL2.tex): `wl2.4` for the norm, `wl2.26` for local cohomology, `sa.8` for weighted duality, and `mms.1`–`mms.4`, `mms.5`, and `ce.2` for the small-charge constructions. A targeted check of the [arXiv record](https://arxiv.org/abs/2103.16655) on 2026-11-15 still showed v3, revised 2024-04-02. No replacement version was identified in that check.
+The source formulas are in [QFBL2.tex](../input/arxiv-2103.16655v3/README.md): `wl2.4` for the norm, `wl2.26` for local cohomology, `sa.8` for weighted duality, and `mms.1`–`mms.4`, `mms.5`, and `ce.2` for the small-charge constructions. A targeted check of the [arXiv record](https://arxiv.org/abs/2103.16655) on 2026-11-15 still showed v3, revised 2024-04-02. No replacement version was identified in that check.
 
 ## The compact-circle cone
 

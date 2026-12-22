@@ -208,7 +208,7 @@ Equations (6)–(9) would imply
 \qquad \mathcal H_{k,p}=0.
 \]
 
-In particular, a finite limit in (9), together with (8), proves finiteness of the target kernel as part of the argument. The reduction avoids both the bulk curvature-integral evaluation and the physical duality input. It does not independently supply (8). Taking (8) from [Fritzsch–Kottke–Singer](../input/arxiv-1811.00601v2/source/mcasc.tex), Conjecture 1.1(S.1), Theorem 1.2 and §6, keeps the geometric condition discussed in their introduction and in the problem statement.
+In particular, a finite limit in (9), together with (8), proves finiteness of the target kernel as part of the argument. The reduction avoids both the bulk curvature-integral evaluation and the physical duality input. It does not independently supply (8). Taking (8) from [Fritzsch–Kottke–Singer](../input/arxiv-1811.00601v2/README.md), Conjecture 1.1(S.1), Theorem 1.2 and §6, keeps the geometric condition discussed in their introduction and in the problem statement.
 
 ## Cluster interpretation
 

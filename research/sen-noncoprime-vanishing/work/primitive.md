@@ -22,7 +22,7 @@ H^j(X_k;\mathbb C)_p\cong
 \tag{1}
 \]
 
-This includes \(p=0\), where \(d=k\) and the sole degree is zero. The original reference is Segal–Selby, *The cohomology of the space of magnetic monopoles*, Communications in Mathematical Physics 177 (1996), 775–787, DOI [10.1007/BF02099547](https://doi.org/10.1007/BF02099547). A primary-source corroboration with the explicit gcd formula is Farb–Wolfson, [*Topology and arithmetic of resultants, II: moduli spaces of magnetic monopoles*](https://math.uchicago.edu/~farb/papers/Monopoles.pdf), Theorem 1.1 and §4, interpreted through its comparison theorem; its introduction identifies the complex-topological computation with Segal–Selby. The relevant middle-degree consequence is also used in [Kottke–Rochon, introduction](../input/arxiv-2103.16655v3/source/QFBL2.tex), around lines 277–285.
+This includes \(p=0\), where \(d=k\) and the sole degree is zero. The original reference is Segal–Selby, *The cohomology of the space of magnetic monopoles*, Communications in Mathematical Physics 177 (1996), 775–787, DOI [10.1007/BF02099547](https://doi.org/10.1007/BF02099547). A primary-source corroboration with the explicit gcd formula is Farb–Wolfson, [*Topology and arithmetic of resultants, II: moduli spaces of magnetic monopoles*](https://math.uchicago.edu/~farb/papers/Monopoles.pdf), Theorem 1.1 and §4, interpreted through its comparison theorem; its introduction identifies the complex-topological computation with Segal–Selby. The relevant middle-degree consequence is also used in [Kottke–Rochon, introduction](../input/arxiv-2103.16655v3/README.md), around lines 277–285.
 
 Poincaré duality pairs character \(p\) with character \(-p\). Since their gcd with \(k\) agrees, (1) gives
 
@@ -170,7 +170,7 @@ H^2(\mathbb RP^2;\mathscr L)=H^2(\mathbb RP^2;\mathbb C)=0.
 
 Together with \(H_c^h(X_k)_p=0\), the QFC end sequence would give global middle-degree vanishing. Middle-degree closed-and-coclosed \(L^2\) forms are conformally invariant, so this would return the desired vanishing for the QFB monopole metric in these sectors.
 
-The relevant source statements are [Kottke–Rochon's local theorem and QFC corollary](../input/arxiv-2103.16655v3/source/QFBL2.tex), labels `wl2.26`, `sa.8`, and `l2qfc.1`, around lines 1016–1125. The published corollary assumes odd link dimensions at every stratum. Here some excluded strata have even-dimensional fibers, so a characterwise proof is required; merely quoting that corollary is insufficient.
+The relevant source statements are [Kottke–Rochon's local theorem and QFC corollary](../input/arxiv-2103.16655v3/README.md), labels `wl2.26`, `sa.8`, and `l2qfc.1`, around lines 1016–1125. The published corollary assumes odd link dimensions at every stratum. Here some excluded strata have even-dimensional fibers, so a characterwise proof is required; merely quoting that corollary is insufficient.
 
 ## Homotopy requirement
 

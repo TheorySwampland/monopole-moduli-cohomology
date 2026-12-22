@@ -6,7 +6,7 @@ Research date: 2026-11-15, fifth batch. This note develops a quantitative compar
 
 ## What the supplied geometry proves
 
-The distinction between boundary consistency and global realization matters here. In [FKS §4.4](../input/arxiv-1811.00601v2/source/mcasc.tex), Theorem `cpct.conj` asserts existence of the compactification as a manifold with corners and its iterated boundary fibration structure. The paragraph after the theorem explicitly defers its proof. Thus even the existence of the actual global fibred-corner topology is part of the announced theorem; one cannot regard it as established and supply only a metric estimate.
+The distinction between boundary consistency and global realization matters here. In [FKS §4.4](../input/arxiv-1811.00601v2/README.md), Theorem `cpct.conj` asserts existence of the compactification as a manifold with corners and its iterated boundary fibration structure. The paragraph after the theorem explicitly defers its proof. Thus even the existence of the actual global fibred-corner topology is part of the announced theorem; one cannot regard it as established and supply only a metric estimate.
 
 The preceding generalized Gibbons–Manton bundle discussion does prove a useful model identity, label `E:GM_boundary_ident`:
 

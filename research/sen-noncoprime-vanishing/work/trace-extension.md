@@ -6,7 +6,7 @@ This batch gives a concrete two-radial estimate for a degree-five fiber defect o
 
 The result does not identify the whole kernel stated in KR Lemma 6.6, and it does not prove that its trace image for the actual `N₃` fiber vanishes. A [weight-threshold issue](weight-threshold.md) found during this batch means that the precise dimension of that source kernel should be treated as pending a corrected calculation. The missing analytic step is a bounded chain reduction to the modeled primitive block through the internal collision region. Another relative-core version of the estimate is also proved below.
 
-The full [entry](../ENTRY.md) and [status](../STATUS.md) were read at the start of this batch. The relevant source is [KR](../input/arxiv-2103.16655v3/source/QFBL2.tex), especially `cs.1`, `cs.2`, and `ce.1`. The trace injection already extracted from that source is in [the critical-mode note](critical.md). The finite configuration calculation used here was developed with the cluster route.
+The full [entry](../ENTRY.md) and [status](../STATUS.md) were read at the start of this batch. The relevant source is [KR](../input/arxiv-2103.16655v3/README.md), especially `cs.1`, `cs.2`, and `ce.1`. The trace injection already extracted from that source is in [the critical-mode note](critical.md). The finite configuration calculation used here was developed with the cluster route.
 
 ## The forbidden primitive block
 

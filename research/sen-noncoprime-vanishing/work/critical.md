@@ -10,7 +10,7 @@ The spherical extension developed here for three clusters is generalized to ever
 
 The subsequent [weight-threshold calculation](weight-threshold.md) and [small-charge recalculation](weight-recalculation.md) revise the use of KR Lemma 6.6 below: its stated nonzero fiber kernel is a source claim under reconsideration, not an established input to the continuing argument. The abstract trace injection and critical half-line calculations remain independent of that claim. [trace-extension.md](trace-extension.md) adds a concrete norm estimate for a modeled trace class.
 
-The main source is [Kottke–Rochon](../input/arxiv-2103.16655v3/source/QFBL2.tex), particularly the radial inverse `wl2.27`, Lemmas `sa.1`–`sa.3`, the trace calculation `cs.1`, the ordinary-class vanishing `cs.2`, and the obstruction `ce.1`. The torus arithmetic and phase model are in [the cluster note](cluster.md). The calculations below retain the distinction between unreduced cohomology and the reduced cohomology represented by harmonic forms.
+The main source is [Kottke–Rochon](../input/arxiv-2103.16655v3/README.md), particularly the radial inverse `wl2.27`, Lemmas `sa.1`–`sa.3`, the trace calculation `cs.1`, the ordinary-class vanishing `cs.2`, and the obstruction `ce.1`. The torus arithmetic and phase model are in [the cluster note](cluster.md). The calculations below retain the distinction between unreduced cohomology and the reduced cohomology represented by harmonic forms.
 
 ## The critical half-line
 

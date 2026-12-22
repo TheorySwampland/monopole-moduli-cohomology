@@ -14,8 +14,8 @@ The third batch found a [weight-threshold mismatch](weight-threshold.md) in the 
 
 ## Source
 
-* Fritzsch–Kottke–Singer, [local source](../input/arxiv-1811.00601v2/source/mcasc.tex), §4.1 for the resultant and deck action, §4.3 for the Gibbons–Manton bundle, and §6, especially lines 2411–2419, for the bounded torus homotopy.
-* Kottke–Rochon, [local source](../input/arxiv-2103.16655v3/source/QFBL2.tex), equations with labels `wl2.2`, `wl2.13`, and `wl2.14` for conformal change; `wl2.21`–`wl2.26d` for the local sheaf and truncated product model; Theorem `wl2.26` for the local cone calculation; Corollary `l2qfc.1` for the unweighted odd-fiber case.
+* Fritzsch–Kottke–Singer, [local source](../input/arxiv-1811.00601v2/README.md), §4.1 for the resultant and deck action, §4.3 for the Gibbons–Manton bundle, and §6, especially lines 2411–2419, for the bounded torus homotopy.
+* Kottke–Rochon, [local source](../input/arxiv-2103.16655v3/README.md), equations with labels `wl2.2`, `wl2.13`, and `wl2.14` for conformal change; `wl2.21`–`wl2.26d` for the local sheaf and truncated product model; Theorem `wl2.26` for the local cone calculation; Corollary `l2qfc.1` for the unweighted odd-fiber case.
 * Segal–Selby’s character cohomology formula and middle-degree compact-support comparison are used as literature inputs. Their implications for the present problem are recorded in the unit’s topology note. No new proof of those results is attempted here.
 
 The obstruction asserted in Kottke–Rochon Lemma 6.6, source label `ce.1`, is specifically the noninjectivity of
